@@ -360,6 +360,95 @@
     }
    ],
    "by": "groq"
+  },
+  {
+   "category": "sports",
+   "title_en": "India launches first Olympic film at Pune Fit India Cycle event",
+   "title_gu": "પુણે ફિટ ઈન્ડિયા સાયકલ ઇવેન્ટમાં ભારતનું પ્રથમ ઓલિમ્પિક ફિલ્મ લોન્ચ",
+   "summary_en": "Union Minister Dr Mansukh Mandaviya unveiled a film starring Ayushmann Khurrana and top athletes, kicking off India's 2036 Olympic bid.",
+   "summary_gu": "મંત્રાલયના ડૉ. મનસુખ મંડવિયાએ આયુષ્માન ખુરાણા અને ખેલાડીઓની ફિલ્મ રજૂ કરી, 2036 ઓલિમ્પિક બિડની શરૂઆત કરી.",
+   "facts": [
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "**Ayushmann Khurrana**, **Mirabai Chanu**, **Sheetal Devi**, **Smriti Mandhana**",
+     "v_gu": "**આયુષ્માન ખુરાણા**, **મિરાબાઈ ચાણુ**, **શીતલ દેવી**, **સ્મૃતિ મંધાણા**"
+    },
+    {
+     "k_en": "Post",
+     "k_gu": "પદ",
+     "v_en": "**Union Minister Dr Mansukh Mandaviya**",
+     "v_gu": "**મંત્રાલયના ડૉ. મનસુખ મંડવિયા**"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "**Pune**, Maharashtra",
+     "v_gu": "**પુણે**, મહારાષ્ટ્ર"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "100th edition of Fit India Sundays on Cycle, 2024",
+     "v_gu": "ફિટ ઈન્ડિયા સન્ડેઝ ઓન સાયકલની 100મી આવૃત્તિ, 2024"
+    },
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "Launch of India’s **2036 Olympic Games campaign**",
+     "v_gu": "ભારતનું **2036 ઓલિમ્પિક ગેમ્સ કૅમ્પેઈન** શરૂ"
+    }
+   ],
+   "points_en": [
+    "Over 50,000 cyclists rode in Pune.",
+    "Event covered 40,000 locations across India.",
+    "More than 1 lakh volunteers participated."
+   ],
+   "points_gu": [
+    "પુણે 50,000 કરતા વધુ સાયકલિસ્ટો ભાગ લીધા.",
+    "દેશભરમાં 40,000 સ્થળો પર ઇવેન્ટ યોજાઈ.",
+    "1 લાખથી વધુ સ્વયંસેવકો જોડાયા."
+   ],
+   "context_en": "Fit India Sundays on Cycle is a nationwide fitness movement started in December 2024.",
+   "context_gu": "ફિટ ઈન્ડિયા સન્ડેઝ ઓન સાયકલ ડિસેમ્બર 2024માં શરૂ થયેલી દેશવ્યાપી ફિટનેસ ચળવળ છે.",
+   "remember_en": "Film launch signals India’s push for 2036 Olympics.",
+   "remember_gu": "ફિલ્મ લોન્ચ ભારતની 2036 ઓલિમ્પિક માટેની કોશિશ દર્શાવે છે.",
+   "why_en": "Exam may ask about the film, athletes and the 2036 Olympic bid.",
+   "why_gu": "પરીક્ષામાં ફિલ્મ, ખેલાડીઓ અને 2036 ઓલિમ્પિક બિડ વિશે પ્રશ્નો આવી શકે.",
+   "details_en": "Union Minister Dr Mansukh Mandaviya announced the first Indian Olympic film at the 100th Fit India Sundays on Cycle in Pune. The film features actor Ayushmann Khurrana and athletes Mirabai Chanu, Sheetal Devi and Smriti Mandhana. It marks the start of India’s campaign to host the 2036 Olympic Games. Over 50,000 cyclists rode in Pune, while the event spanned 40,000 locations nationwide with more than a lakh volunteers joining the fitness drive.",
+   "details_gu": "મંત્રાલયના ડૉ. મનસુખ મંડવિયાએ પુણે ફિટ ઈન્ડિયા સન્ડેઝ ઓન સાયકલની 100મી આવૃત્તિમાં ભારતનું પ્રથમ ઓલિમ્પિક ફિલ્મ જાહેર કરી. આ ફિલ્મમાં આયુષ્માન ખુરાણા અને ખેલાડીઓ મિરાબાઈ ચાણુ, શીતલ દેવી, સ્મૃતિ મંધાણા છે. તે ભારતની 2036 ઓલિમ્પિક ગેમ્સ બિડની શરૂઆત દર્શાવે છે. પુણેમાં 50,000 કરતા વધુ સાયકલિસ્ટો અને દેશભરમાં 40,000 સ્થળો પર 1 લાખથી વધુ સ્વયંસેવકો ભાગ લીધા.",
+   "mcq": {
+    "q_en": "Which athlete was NOT featured in India’s first Olympic film launched in Pune?",
+    "q_gu": "પુણે લોન્ચ થયેલી ભારતની પ્રથમ ઓલિમ્પિક ફિલ્મમાં કયા ખેલાડીનો સમાવેશ નથી?",
+    "o_en": [
+     "Mirabai Chanu",
+     "Sheetal Devi",
+     "Smriti Mandhana",
+     "PV Sindhu"
+    ],
+    "o_gu": [
+     "મિરાબાઈ ચાણુ",
+     "શીતલ દેવી",
+     "સ્મૃતિ મંધાણા",
+     "પી.વી. સિંધુ"
+    ],
+    "a": 3,
+    "e_en": "PV Sindhu was not listed among the film’s stars.",
+    "e_gu": "પી.વી. સિંધુનું નામ ફિલ્મમાં ઉલ્લેખિત નથી."
+   },
+   "id": "ca-india-launches-first-olympic-film-at-pune-fit-india-cycle-ev",
+   "source": "https://sportstar.thehindu.com/other-sports/india-launches-first-olympic-film-2036-games-campaign-sundays-on-cycle/article71757481.ece",
+   "exam": {
+    "score": 6,
+    "why": "First Olympic film, 2036 Games campaign"
+   },
+   "sources": [
+    {
+     "name": "Sportstar",
+     "url": "https://sportstar.thehindu.com/other-sports/india-launches-first-olympic-film-2036-games-campaign-sundays-on-cycle/article71757481.ece"
+    }
+   ],
+   "by": "groq"
   }
  ]
 }
