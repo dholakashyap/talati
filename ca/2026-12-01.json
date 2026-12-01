@@ -2,6 +2,93 @@
  "date": "2026-12-01",
  "items": [
   {
+   "category": "gujarat",
+   "title_en": "Prime Minister Narendra Modi to inaugurate Samrat Samprati Museum",
+   "title_gu": "પ્રધાનમંત્રી નરેન્દ્ર મોદી સમ્રાટ સમ્પ્રતી મ્યુઝિયમનું ઉદ્ઘાટન કરશે",
+   "summary_en": "Narendra Modi will open the Samrat Samprati Museum at Koba Tirth on Bhagwan Mahavir Janma Kalyanak. The museum displays Jain artefacts and India’s historic culture.",
+   "summary_gu": "નરેન્દ્ર મોદી ભગવાન મહાવીર જન્મકાલિનાક દિવસ કોબા તીર્થમાં સમ્રાટ સમ્પ્રતી મ્યુઝિયમનું ઉદ્ઘાટન કરશે. મ્યુઝિયમમાં જૈન વસ્તુઓ અને ભારતનું ઇતિહાસિક સંસ્કૃતિ દર્શાવવામાં આવશે.",
+   "facts": [
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "**Narendra Modi**",
+     "v_gu": "**નરેન્દ્ર મોદી**"
+    },
+    {
+     "k_en": "Post",
+     "k_gu": "પદ",
+     "v_en": "Prime Minister of India",
+     "v_gu": "ભારતના પ્રધાનમંત્રી"
+    },
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "Inauguration of Samrat Samprati Museum",
+     "v_gu": "સમ્રાટ સમ્પ્રતી મ્યુઝિયમનું ઉદ્ઘાટન"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "Koba Tirth, Gujarat",
+     "v_gu": "કોબા તીર્થ, ગુજરાત"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "Bhagwan Mahavir Janma Kalyanak Diwas (tomorrow)",
+     "v_gu": "ભગવાન મહાવીર જન્મકાલિનાક દિવસ (આવતીકાલે)"
+    }
+   ],
+   "points_en": [
+    "Museum has seven wings showing India’s history.",
+    "It exhibits rare Jain relics and cultural collections."
+   ],
+   "points_gu": [
+    "મ્યુઝિયમમાં ભારતનું ઇતિહાસ દર્શાવતી સાત પાંખો છે.",
+    "અહીં દુર્લભ જૈન અવશેષો અને સાંસ્કૃતિક સંગ્રહો પ્રદર્શિત થાય છે."
+   ],
+   "context_en": "The Prime Minister of India heads the Union government; Gujarat is a western Indian state.",
+   "context_gu": "ભારતના પ્રધાનમંત્રી કેન્દ્ર સરકારનું નેતૃત્વ કરે છે; ગુજરાત પશ્ચિમ ભારતમાં આવેલો રાજ્ય છે.",
+   "remember_en": "Modi inaugurates Samrat Samprati Museum at Koba Tirth.",
+   "remember_gu": "મોદી કોબા તીર્થમાં સમ્રાટ સમ્પ્રતી મ્યુઝિયમનું ઉદ્ઘાટન કરે છે.",
+   "why_en": "Shows government focus on cultural heritage and Jain tourism.",
+   "why_gu": "સંસ્કૃતિક વારસો અને જૈન પ્રવાસન પર સરકારનું ધ્યાન દર્શાવે છે.",
+   "details_en": "Prime Minister Narendra Modi announced that on Bhagwan Mahavir Janma Kalyanak Diwas he will open the Samrat Samprati Museum at Koba Tirth in Gujarat. He said the museum highlights exemplary Jain culture and the contribution of Jainism to humanity. The seven wings of the museum are dedicated to India’s glorious history and culture, and it will display numerous rare relics, Jain artefacts and traditional heritage collections.",
+   "details_gu": "પ્રધાનમંત્રી નરેન્દ્ર મોદી જણાવે છે કે ભગવાન મહાવીર જન્મકાલિનાક દિવસ કોબા તીર્થ, ગુજરાતમાં સમ્રાટ સમ્પ્રતી મ્યુઝિયમનું ઉદ્ઘાટન કરશે. તેમણે કહ્યું કે મ્યુઝિયમમાં ઉત્તમ જૈન સંસ્કૃતિ અને માનવજાત માટે જૈનિઝમનું યોગદાન દર્શાવવામાં આવશે. મ્યુઝિયમની સાત પાંખો ભારતના ગૌરવમય ઇતિહાસ અને સંસ્કૃતિને સમર્પિત છે, અને તેમાં અનેક દુર્લભ અવશેષો, જૈન વસ્તુઓ અને પરંપરાગત વારસો પ્રદર્શિત થશે.",
+   "mcq": {
+    "q_en": "Who inaugurated the Samrat Samprati Museum at Koba Tirth?",
+    "q_gu": "કોબા તીર્થમાં સમ્રાટ સમ્પ્રતી મ્યુઝિયમનું ઉદ્ઘાટન કોણે કર્યું?",
+    "o_en": [
+     "President Ram Nath Kovind",
+     "Chief Minister Bhupendra Patel",
+     "Prime Minister Narendra Modi",
+     "Governor Acharya Devvrat"
+    ],
+    "o_gu": [
+     "રામ નાથ કોવિન્દ (રાષ્ટ્રપતિ)",
+     "ભુપેન્દ્ર પટેલ (મુખ્યમંત્રી)",
+     "નરેન્દ્ર મોદી (પ્રધાનમંત્રી)",
+     "આચર્ય દેવવ્રત (ગવર્નર)"
+    ],
+    "a": 2,
+    "e_en": "Narendra Modi, the Prime Minister of India, inaugurated the museum.",
+    "e_gu": "નરેન્દ્ર મોદી, ભારતના પ્રધાનમંત્રી, મ્યુઝિયમનું ઉદ્ઘાટન કર્યું."
+   },
+   "id": "ca-prime-minister-narendra-modi-to-inaugurate-samrat-samprati-m",
+   "source": "https://newsonair.gov.in/pm-modi-to-inaugurate-samrat-samprati-museum-in-gujarat/",
+   "exam": {
+    "score": 8,
+    "why": "PM to inaugurate Samrat Samprati Museum"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://newsonair.gov.in/pm-modi-to-inaugurate-samrat-samprati-museum-in-gujarat/"
+    }
+   ],
+   "by": "groq"
+  },
+  {
    "category": "schemes",
    "title_en": "Gujarat to add 65 MW rooftop solar on 15,000 govt buildings",
    "title_gu": "ગુજરાતમાં 15,000 સરકારી ઈમારતોમાં રૂફટોપ સોલર, 65 MW વધારશે",
@@ -175,6 +262,170 @@
     {
      "name": "PIB, Government of India",
      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344039"
+    }
+   ],
+   "by": "groq"
+  },
+  {
+   "category": "gujarat",
+   "title_en": "Chief Minister Bhupendra Patel reviews 16 departments in one day",
+   "title_gu": "મુખ્યમંત્રી ભુપેન્દ્ર પટેલે એક દિવસમાં ૧૬ વિભાગોનું સમીક્ષણ કર્યું",
+   "summary_en": "Gujarat Chief Minister Bhupendra Patel examined sixteen departments in a single day to check budget targets.",
+   "summary_gu": "ગુજરાતના મુખ્યમંત્રી ભુપેન્દ્ર પટેલે બજેટ લક્ષ્યોની તપાસ માટે એક દિવસમાં ૧૬ વિભાગોનું સમીક્ષણ કર્યું.",
+   "facts": [
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "Bhupendra Patel",
+     "v_gu": "ભુપેન્દ્ર પટેલ"
+    },
+    {
+     "k_en": "Post",
+     "k_gu": "પદ",
+     "v_en": "Chief Minister of Gujarat",
+     "v_gu": "ગુજરાતના મુખ્યમંત્રી"
+    },
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "Reviewed 16 departments",
+     "v_gu": "૧૬ વિભાગોનું સમીક્ષણ કર્યું"
+    },
+    {
+     "k_en": "Why",
+     "k_gu": "કારણ",
+     "v_en": "Track budget targets",
+     "v_gu": "બજેટ લક્ષ્યોની તપાસ"
+    }
+   ],
+   "points_en": [],
+   "points_gu": [],
+   "context_en": "",
+   "context_gu": "",
+   "remember_en": "Bhupendra Patel reviewed 16 departments in one day.",
+   "remember_gu": "ભુપેન્દ્ર પટેલે એક દિવસમાં ૧૬ વિભાગોનું સમીક્ષણ કર્યું.",
+   "why_en": "Shows government focus on budget monitoring.",
+   "why_gu": "બજેટ નિરીક્ષણ માટે સરકારની દૃઢતા દર્શાવે છે.",
+   "details_en": "",
+   "details_gu": "",
+   "mcq": {
+    "q_en": "How many departments did Gujarat Chief Minister Bhupendra Patel review in a single day?",
+    "q_gu": "ગુજરાતના મુખ્યમંત્રી ભુપેન્દ્ર પટેલે એક દિવસમાં કેટલા વિભાગોનું સમીક્ષણ કર્યું?",
+    "o_en": [
+     "10",
+     "12",
+     "16",
+     "20"
+    ],
+    "o_gu": [
+     "૧૦",
+     "૧૨",
+     "૧૬",
+     "૨૦"
+    ],
+    "a": 2,
+    "e_en": "The news states he reviewed sixteen departments.",
+    "e_gu": "સમાચાર મુજબ તેમણે ૧૬ વિભાગોનું સમીક્ષણ કર્યું."
+   },
+   "id": "ca-chief-minister-bhupendra-patel-reviews-16-departments-in-one",
+   "source": "https://cmogujarat.gov.in/gu/latest-news/gujarat-cm-reviews-16-departments-performance-budget-targets",
+   "exam": {
+    "score": 6,
+    "why": "CM reviews departments, budget tracking"
+   },
+   "sources": [
+    {
+     "name": "Google News (ગુજરાતી)",
+     "url": "https://cmogujarat.gov.in/gu/latest-news/gujarat-cm-reviews-16-departments-performance-budget-targets"
+    }
+   ],
+   "by": "groq"
+  },
+  {
+   "category": "economy",
+   "title_en": "Nomura forecasts India's 2027 GDP at 6.8% amid inflation risk",
+   "title_gu": "નોમુરા એ 2027 માં ભારતનું જીડીપી 6.8% ગણાવ્યું, મહંગાઈ જોખમ સાથે",
+   "summary_en": "Nomura expects India's real GDP growth to slow to 6.8% in 2027 and warns that food price inflation may persist till mid‑2027.",
+   "summary_gu": "નોમુરા એ અંદાજ લગાવ્યો છે કે 2027 માં ભારતનું વાસ્તવિક જીડીપી વૃદ્ધિ 6.8% સુધી ધીમું પડશે અને ખાદ્યમૂલ્યની મહંગાઈ મધ્ય‑2027 સુધી ચાલુ રહી શકે છે.",
+   "facts": [
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "GDP growth forecast 6.8% for 2027",
+     "v_gu": "2027 માટે જીડીપી વૃદ્ધિનો અંદાજ 6.8%"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "Report dated 01 Dec 2026",
+     "v_gu": "રિપોર્ટ તારીખ 01 ડિસેમ્બર 2026"
+    },
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "Nomura Securities Japan",
+     "v_gu": "નોમુરા સિક્યોરિટીઝ જાપાન"
+    },
+    {
+     "k_en": "Why",
+     "k_gu": "શા માટે",
+     "v_en": "Inflation risk from higher food prices till mid‑2027",
+     "v_gu": "મધ્ય‑2027 સુધી ખાદ્યમૂલ્યોમાં વધારો કારણે મહંગાઈ જોખમ"
+    },
+    {
+     "k_en": "Fiscal target",
+     "k_gu": "રાજકોષીય લક્ષ્ય",
+     "v_en": "4.3% of GDP in Q1 2027",
+     "v_gu": "2027ની પ્રથમ ત્રિમાસિકમાં જીડીપીનું 4.3%"
+    }
+   ],
+   "points_en": [
+    "2026 growth stayed around 7.9% despite energy price shock.",
+    "Nomura sees private consumption moderating due to food inflation.",
+    "Monetary policy expected to become more restrictive in 2027."
+   ],
+   "points_gu": [
+    "2026 માં ઊર્જા કિંમતોના આઘાત છતાં વૃદ્ધિ 7.9% આસપાસ રહી.",
+    "ખાદ્યમૂલ્યોની મહંગાઈને કારણે ખાનગી ઉપભોગમાં ઘટાડો થશે.",
+    "2027 માં મોંઘવારી નીતિ કડક બનશે."
+   ],
+   "context_en": "Nomura is a Japanese financial services group that publishes economic forecasts for India.",
+   "context_gu": "નોમુરા જાપાનની નાણાકીય સેવા કંપની છે, જે ભારત માટે આર્થિક આગાહી કરે છે.",
+   "remember_en": "Nomura 2027 GDP forecast: 6.8% with inflation risk.",
+   "remember_gu": "નોમુરા 2027 જીડીપી અંદાજ: 6.8% અને મહંગાઈ જોખમ.",
+   "why_en": "Exam may ask about growth forecasts and inflation outlook.",
+   "why_gu": "પરીક્ષામાં વૃદ્ધિની આગાહી અને મહંગાઈની સ્થિતિ પૂછાઈ શકે છે.",
+   "details_en": "Nomura's December 1, 2026 report projects India's real gross domestic product growth to moderate to 6.8% in 2027, slightly below the consensus of 6.9%. The firm notes that inflation pressures, especially from food prices, are likely to continue at least until mid‑2027. It also expects fiscal consolidation to meet a budget target of 4.3% of GDP in the first quarter of 2027, while monetary policy shifts to a more restrictive stance, which could dampen consumption and investment.",
+   "details_gu": "નોમુરાની 1 ડિસેમ્બર 2026ની રિપોર્ટ મુજબ, ભારતનું વાસ્તવિક ગ્રોસ ડોમેસ્ટિક પ્રોડક્ટ વૃદ્ધિ 2027 માં 6.8% સુધી ધીમું પડશે, જે સહમતી 6.9% કરતાં થોડી ઓછી છે. કંપની કહે છે કે મહંગાઈનું દબાણ, ખાસ કરીને ખાદ્યમૂલ્યોમાં, ઓછામાં ઓછા મધ્ય‑2027 સુધી ચાલુ રહેશે. additionally, 2027ની પ્રથમ ત્રિમાસિકમાં બજેટ લક્ષ્ય 4.3% જીડીપી સુધી રાજકોષીય કડકતા અપેક્ષિત છે, અને મોંઘવારી નીતિ વધુ કડક બનશે, જે ઉપભોગ અને રોકાણને ધીમું કરી શકે છે.",
+   "mcq": {
+    "q_en": "What GDP growth rate does Nomura forecast for India in 2027?",
+    "q_gu": "નોમુરા 2027 માં ભારત માટે કયો જીડીપી વૃદ્ધિ દર અંદાજિત કરે છે?",
+    "o_en": [
+     "6.5%",
+     "6.8%",
+     "7.0%",
+     "7.3%"
+    ],
+    "o_gu": [
+     "6.5%",
+     "6.8%",
+     "7.0%",
+     "7.3%"
+    ],
+    "a": 1,
+    "e_en": "Nomura's report states a 6.8% growth forecast for 2027.",
+    "e_gu": "નોમુરાની રિપોર્ટમાં 2027 માટે 6.8% વૃદ્ધિનો અંદાજ છે."
+   },
+   "id": "ca-nomura-forecasts-india-s-2027-gdp-at-6-8-amid-inflation-risk",
+   "source": "https://www.business-standard.com/markets/news/nomura-pegs-india-2027-gdp-growth-at-6-8-warns-of-inflation-risk-126120100322_1.html",
+   "exam": {
+    "score": 6,
+    "why": "Nomura forecasts 6.8% GDP 2027"
+   },
+   "sources": [
+    {
+     "name": "Business Standard (Economy)",
+     "url": "https://www.business-standard.com/markets/news/nomura-pegs-india-2027-gdp-growth-at-6-8-warns-of-inflation-risk-126120100322_1.html"
     }
    ],
    "by": "groq"
