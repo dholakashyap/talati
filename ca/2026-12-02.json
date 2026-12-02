@@ -267,6 +267,95 @@
     }
    ],
    "by": "groq"
+  },
+  {
+   "category": "schemes",
+   "title_en": "Gujarat forms panel to ease teachers' workload",
+   "title_gu": "ગુજરાતે શિક્ષકોનું કામનું ભાર હળવું કરવા પેનલ બનાવી",
+   "summary_en": "The state set up a 13‑member committee to study and cut non‑teaching duties of school teachers.",
+   "summary_gu": "રાજ્યએ ૧૩ સભ્યોની કમિટી બનાવી, જેથી શાળા શિક્ષકોના અધ્યાપન સિવાયનાં કામો ઘટાડવામાં આવે.",
+   "facts": [
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "13‑member committee to review teachers' duties",
+     "v_gu": "શિક્ષકોના કામો સમીક્ષા કરવા ૧૩ સભ્યોની કમિટી"
+    },
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "Chairman Anand Patel, GCERT Director",
+     "v_gu": "અનંદ પટેલ, જી.સી.ઈ.આર.ટી. ડિરેક્ટર, અધ્યક્ષ"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "Report due in 60 days",
+     "v_gu": "રિપોર્ટ ૬૦ દિવસમાં આપવો"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "All Gujarat schools (primary to higher secondary)",
+     "v_gu": "ગુજરાતનાં પ્રાથમિકથી ઉચ્ચ માધ્યમિક શાળા"
+    },
+    {
+     "k_en": "Why",
+     "k_gu": "શા માટે",
+     "v_en": "Free teachers for classroom teaching",
+     "v_gu": "શિક્ષકોને વર્ગખંડમાં સમય આપવો"
+    }
+   ],
+   "points_en": [
+    "Committee will check online data entry and training programmes.",
+    "It will study duties given by non‑education departments.",
+    "Recommendations must align with National Education Policy 2020."
+   ],
+   "points_gu": [
+    "કમિટી ઓનલાઇન ડેટા એન્ટ્રી અને તાલીમ કાર્યક્રમો તપાસશે.",
+    "શિક્ષણ વિભાગ之外ની સોંપાયેલ ફરજોનું મૂલ્યાંકન કરશે.",
+    "સુચનોને નેશનલ એજ્યુકેશન પોલિસી ૨૦૨૦ સાથે સુસંગત હોવા જોઈએ."
+   ],
+   "context_en": "The Gujarat Council of Educational Research and Training (GCERT) advises the state on school curriculum and teacher development.",
+   "context_gu": "ગુજરાત કાઉન્સિલ ઓફ એજ્યુકેશનલ રિસર્ચ એન્ડ ટ્રેનિંગ (GCERT) રાજ્યને પાઠ્યક્રમ અને શિક્ષક વિકાસમાં સલાહ આપે છે.",
+   "remember_en": "GCERT Director Anand Patel heads the teachers‑burden panel.",
+   "remember_gu": "GCERT ના ડિરેક્ટર આનંદ પટેલ શિક્ષકોના ભાર કમિટીનું અધ્યક્ષ છે.",
+   "why_en": "Exam may ask who leads the panel and its purpose.",
+   "why_gu": "પરીક્ષામાં કમિટીના અધ્યક્ષ અને હેતુ વિશે પ્રશ્નો આવી શકે.",
+   "details_en": "The Gujarat government created a 13‑member high‑level committee chaired by GCERT Director Anand Patel to examine the administrative and non‑academic tasks assigned to teachers in primary, secondary and higher secondary schools. The panel will gather feedback from teachers, principals and officials, review online and offline training programmes, and study duties imposed by other departments. It must submit recommendations within 60 days, ensuring they support the National Education Policy 2020 and give teachers more classroom time.",
+   "details_gu": "ગુજરાત સરકારએ ૧૩ સભ્યોની ઉચ્ચ સ્તરની કમિટી બનાવી, જેના અધ્યક્ષ તરીકે GCERT ના ડિરેક્ટર આનંદ પટેલ નિમાયા. આ કમિટી પ્રાથમિક, માધ્યમિક અને ઉચ્ચ માધ્યમિક શાળાઓમાં શિક્ષકોને સોંપવામાં આવતી પ્રશાસનિક અને અધ્યાપન‑બહારની કાર્યોની સમીક્ષા કરશે. તેઓ શિક્ષકો, પ્રિન્સિપલ અને અધિકારીઓની પ્રતિસાદ એકત્ર કરશે, ઓનલાઇન‑ઓફલાઇન તાલીમ કાર્યક્રમો અને અન્ય વિભાગો દ્વારા સોંપાયેલ ફરજોનું મૂલ્યાંકન કરશે. ૬૦ દિવસમાં સુચનો રજૂ કરવા, નેશનલ એજ્યુકેશન પોલિસી ૨૦૨૦ને અનુરૂપ, શિક્ષકોને વર્ગખંડમાં વધુ સમય આપવાનો હેતુ છે.",
+   "mcq": {
+    "q_en": "Who is the chairperson of the Gujarat committee to reduce teachers' administrative work?",
+    "q_gu": "ગુજરાતમાં શિક્ષકોના પ્રશાસનિક કામો ઘટાડવા કમિટીના અધ્યક્ષ કોણ છે?",
+    "o_en": [
+     "Anand Patel",
+     "Pradyuman Vaja",
+     "Bhupendra Patel",
+     "Avaniba Mori"
+    ],
+    "o_gu": [
+     "અનંદ પટેલ",
+     "પ્રદ્યુમન વાજા",
+     "ભુપેન્દ્ર પટેલ",
+     "અવનિબા મોરી"
+    ],
+    "a": 0,
+    "e_en": "Anand Patel, Director of GCERT, was appointed chair.",
+    "e_gu": "અનંદ પટેલ, GCERT ના ડિરેક્ટર, અધ્યક્ષ તરીકે નિમાયા."
+   },
+   "id": "ca-gujarat-forms-panel-to-ease-teachers-workload",
+   "source": "https://www.thehansindia.com/amp/news/national/gujarat-sets-up-panel-to-cut-teachers-administrative-burden-seeks-report-in-60-days-1147802",
+   "exam": {
+    "score": 6,
+    "why": "teacher workload panel, policy relevance"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://www.thehansindia.com/amp/news/national/gujarat-sets-up-panel-to-cut-teachers-administrative-burden-seeks-report-in-60-days-1147802"
+    }
+   ],
+   "by": "groq"
   }
  ]
 }
