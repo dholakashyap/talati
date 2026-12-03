@@ -2,6 +2,95 @@
  "date": "2026-12-03",
  "items": [
   {
+   "category": "schemes",
+   "title_en": "Parliament passes Constitution Amendment to expand Lok Sabha and reserve seats for women",
+   "title_gu": "સંસદે લોકસભા વિસ્તરણ અને સ્ત્રી સીટો માટે સુધારો મંજૂર કર્યો",
+   "summary_en": "The Rajya Sabha approved the Constitution (132nd Amendment) Bill, increasing Lok Sabha seats and reserving one‑third for women.",
+   "summary_gu": "રાજ્યસભાએ બંધારણ (132મો સુધારો) બિલને મંજૂર કર્યું, જે લોકસભાની સીટો વધારી અને 33% સ્ત્રી સીટો રાખે છે.",
+   "facts": [
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "Constitution (132nd Amendment) Bill, 2026",
+     "v_gu": "બંધારણ (132મો સુધારો) બિલ, 2026"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "December 3, 2026",
+     "v_gu": "૩ ડિસેમ્બર ૨૦૨૬"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "Rajya Sabha, New Delhi",
+     "v_gu": "રાજ્યસભા, ન્યૂ દિલ્હી"
+    },
+    {
+     "k_en": "Result",
+     "k_gu": "પરિણામ",
+     "v_en": "177 votes for, 65 against",
+     "v_gu": "૧૭૭ મત હકાર, ૬૫ મત વિરોધ"
+    },
+    {
+     "k_en": "Key change",
+     "k_gu": "મુખ્ય ફેરફાર",
+     "v_en": "33% seats reserved for women",
+     "v_gu": "સ્ત્રી માટે ૩૩% સીટો આરક્ષિત"
+    }
+   ],
+   "points_en": [
+    "Lok Sabha seats will increase, but exact number not given.",
+    "The amendment needs two‑thirds majority, which was achieved.",
+    "Opposition MPs raised concerns about gerrymandering."
+   ],
+   "points_gu": [
+    "લોકસભાની સીટો વધશે, ચોક્કસ સંખ્યા જણાવેલ નથી.",
+    "સુધારો માટે બે‑ત્રીજાનો બહુમતી જરૂરી, પ્રાપ્ત થયો.",
+    "વિરોધ પક્ષના સભ્યો ગેરિમેન્ડરિંગની ચિંતા વ્યક્ત કરે છે."
+   ],
+   "context_en": "The Constitution of India can be amended by Parliament with a two‑thirds majority in both houses.",
+   "context_gu": "ભારતીય બંધારણમાં સુધારો કરવા માટે બંને સભાઓમાં બે‑ત્રીજાનો બહુમતી જરૂરી છે.",
+   "remember_en": "132nd Amendment, 33% women reservation, passed on 3 Dec 2026.",
+   "remember_gu": "132મો સુધારો, 33% સ્ત્રી આરક્ષણ, 3 ડિસેમ્બર 2026ને પસાર.",
+   "why_en": "Exam may ask about recent constitutional changes and seat reservation policy.",
+   "why_gu": "પરીક્ષામાં તાજેતરના બંધારણ સુધારા અને સીટો આરક્ષણ વિશે પ્રશ્નો આવી શકે.",
+   "details_en": "On December 3, 2026, the Rajya Sabha voted on the Constitution (132nd Amendment) Bill, 2026. Out of 242 members present, 177 voted in favour and 65 against, meeting the two‑thirds requirement. The amendment aims to increase the strength of the Lok Sabha and reserve one‑third of its seats for women. The Lok Sabha had already cleared the bill on December 1. Opposition members warned that the expansion could lead to gerrymandering of constituencies. The government defended the move as a step towards gender equality in Parliament.",
+   "details_gu": "૩ ડિસેમ્બર ૨૦૨૬ને, રાજ્યોસભાએ બંધારણ (132મો સુધારો) બિલ, 2026 પર મતદાન કર્યું. ૨૪૨ સભ્યોમાં ૧૭૭ હકાર અને ૬૫ વિરોધમાં મત આપ્યા, જે બે‑ત્રીજાની આવશ્યકતા પૂરી કરે છે. આ સુધારો લોકસભાની સીટો વધારી અને તેની એક‑ત્રીજું સ્ત્રી માટે આરક્ષિત કરે છે. લોકસભાએ ૧ ડિસેમ્બર પર પહેલેથી જ બિલ પાસ કર્યું હતું. વિરોધ પક્ષે આ વિસ્તરણને ગેરિમેન્ડરિંગનું જોખમ બતાવ્યું. સરકારએ તેને સ્ત્રી સમાનતા માટેનો પગલું તરીકે સમર્થન આપ્યું.",
+   "mcq": {
+    "q_en": "How many members voted in favour of the Constitution (132nd Amendment) Bill in the Rajya Sabha?",
+    "q_gu": "રાજ્યોસભામાં બંધારણ (132મો સુધારો) બિલ માટે કેટલા સભ્યોએ હકારાત્મક મત આપ્યો?",
+    "o_en": [
+     "150",
+     "177",
+     "200",
+     "242"
+    ],
+    "o_gu": [
+     "૧૫૦",
+     "૧૭૭",
+     "૨૦૦",
+     "૨૪૨"
+    ],
+    "a": 1,
+    "e_en": "177 members voted for the bill.",
+    "e_gu": "૧૭૭ સભ્યોએ બિલ માટે મત આપ્યો."
+   },
+   "id": "ca-parliament-passes-constitution-amendment-to-expand-lok-sabha",
+   "source": "https://www.thehindu.com/news/national/delimitation-bill-women-quota-rajya-sabha-voting-parliament-special-session/article71772502.ece",
+   "exam": {
+    "score": 9,
+    "why": "Constitution (132) Amendment Bill passage"
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/delimitation-bill-women-quota-rajya-sabha-voting-parliament-special-session/article71772502.ece"
+    }
+   ],
+   "by": "groq"
+  },
+  {
    "category": "appointments",
    "title_en": "South Korean Park Chae‑soon named India's recurve archery head coach",
    "title_gu": "દક્ષિણ કોરિયાના પાર્ક ચેઈ‑સૂનને ભારતના રિકર્વ તીરંદાજી હેડ કોચ તરીકે નિમણૂક",
@@ -448,6 +537,103 @@
     {
      "name": "Google News: Gujarat government",
      "url": "https://ddnews.gov.in/en/innovative-project-in-kutchs-little-rann-to-conserve-water-soil-boost-habitat-for-wildlife/"
+    }
+   ],
+   "by": "groq"
+  },
+  {
+   "category": "national",
+   "title_en": "Gujarat cabinet hails women's reservation and delimitation bills",
+   "title_gu": "ગુજરાત કેબિનેટે સ્ત્રી આરક્ષણ અને સીમા સુધારા બિલની પ્રશંસા કરી",
+   "summary_en": "The Gujarat cabinet congratulated Prime Minister Narendra Modi on the Lok Sabha passage of the women’s reservation and delimitation bills on December 1.",
+   "summary_gu": "ગુજરાત કેબિનેટે ૧ ડિસેમ્બરે લોકસભામાં સ્ત્રી આરક્ષણ અને સીમા સુધારા બિલો પસાર થયા માટે પ્રધાનમંત્રી નરેન્દ્ર મોદીને અભિનંદન આપ્યું.",
+   "facts": [
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "Prime Minister Narendra Modi",
+     "v_gu": "પ્રધાનમંત્રી નરેન્દ્ર મોદી"
+    },
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "Women’s reservation and delimitation bills passed in Lok Sabha",
+     "v_gu": "સ્ત્રી આરક્ષણ અને સીમા સુધારા બિલો લોકસભામાં પસાર થયા"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "December 1, 2026",
+     "v_gu": "૧ ડિસેમ્બર ૨૦૨૬"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "Gujarat cabinet meeting, Ahmedabad",
+     "v_gu": "ગુજરાત કેબિનેટ બેઠક, અમદાવાદ"
+    },
+    {
+     "k_en": "Reservation",
+     "k_gu": "આરક્ષણ",
+     "v_en": "33% seats for women",
+     "v_gu": "સ્ત્રીઓ માટે ૩૩% બેઠકો"
+    }
+   ],
+   "points_en": [
+    "The bills aim to increase women’s participation in politics.",
+    "Delimitation is the first since 1976, balancing constituencies.",
+    "Chief Minister Bhupendra Patel called the day historic for Indian democracy."
+   ],
+   "points_gu": [
+    "બિલો સ્ત્રીઓની રાજકીય ભાગીદારી વધારવા માટે છે.",
+    "સીમા સુધારો ૧૯૭૬ પછીનો પ્રથમ, મતદારોનું સંતુલન કરે છે.",
+    "મુખ્યમંત્રિ ભુપેન્દ્ર પટેલે આ દિવસને ભારતીય લોકતંત્ર માટે ઐતિહાસિક કહ્યું."
+   ],
+   "context_en": "The Nari Shakti Vandan Adhiniyam provides a 33% reservation for women in legislatures; delimitation redraws constituency boundaries.",
+   "context_gu": "નારી શક્તિ વંદન અધિનિયમ સ્ત્રીઓ માટે ૩૩% આરક્ષણ આપે છે; સીમા સુધારો મતવિભાગની સીમાઓ ફરીથી નક્કી કરે છે.",
+   "remember_en": "Women’s 33% reservation passed on Dec 1, 2026.",
+   "remember_gu": "સ્ત્રી ૩૩% આરક્ષણ ૧ ડિસેમ્બર ૨૦૨૬ને પસાર થયું.",
+   "why_en": "Exam may ask about the reservation percentage and the date of passage.",
+   "why_gu": "પરીક્ષામાં આરક્ષણનું ટકા અને પસાર થયેલી તારીખ પૂછાઈ શકે છે.",
+   "details_en": "On December 1, 2026, the Lok Sabha passed the women’s reservation bill and the delimitation bill. The Gujarat cabinet, meeting in Ahmedabad, congratulated Prime Minister Narendra Modi, praising the reforms as steps to strengthen women’s role in democracy. Chief Minister Bhupendra Patel said the bills mark a proud day for Indian democracy and will help women become policymakers. Cabinet spokesperson Jitu Vaghani noted that delimitation, the first since 1976, will ensure balanced constituencies, while the 33% reservation will empower women to participate actively in decision‑making.",
+   "details_gu": "૧ ડિસેમ્બર ૨૦૨૬એ લોકસભાએ સ્ત્રી આરક્ષણ બિલ અને સીમા સુધારા બિલ પસાર કર્યા. અમદાવાદમાં થયેલી ગુજરાત કેબિનેટની બેઠકમાં પ્રધાનમંત્રી નરેન્દ્ર મોદીને અભિનંદન આપીને આ સુધારો સ્ત્રીઓની લોકશાહી ભાગીદારી મજબૂત કરવા માટે મહત્વપૂર્ણ ગણાયો. મુખ્યમંત્રિ ભુપેન્દ્ર પટેલે આ દિવસને ભારતીય લોકતંત્ર માટે ગૌરવપૂર્ણ દિવસ તરીકે ઓળખ્યો અને સ્ત્રીઓ ને નીતિનિર્માતાઓ બનવામાં મદદ કરશે. કેબિનેટ સ્પોક્સપર્સન જિતુ વાઘાની એ નોંધ્યું કે ૧૯૭૬ પછીનો પ્રથમ સીમા સુધારો મતવિભાગોનું સંતુલન લાવશે, અને ૩૩% આરક્ષણ સ્ત્રીઓને નિર્ણય‑પ્રક્રિયામાં સક્રિય ભાગ લેવા સક્ષમ બનાવશે.",
+   "mcq": {
+    "q_en": "What percentage of seats for women was approved in the Lok Sabha on December 1, 2026?",
+    "q_gu": "૧ ડિસેમ્બર ૨૦૨૬એ લોકસભામાં સ્ત્રીઓ માટે કેટલા ટકા બેઠકોનું આરક્ષણ મંજૂર થયું?",
+    "o_en": [
+     "25%",
+     "30%",
+     "33%",
+     "40%"
+    ],
+    "o_gu": [
+     "૨૫%",
+     "૩૦%",
+     "૩૩%",
+     "૪૦%"
+    ],
+    "a": 2,
+    "e_en": "The bills provide a 33% reservation for women.",
+    "e_gu": "બિલો સ્ત્રીઓ માટે ૩૩% આરક્ષણ આપે છે."
+   },
+   "id": "ca-gujarat-cabinet-hails-women-s-reservation-and-delimitation-b",
+   "source": "https://theprint.in/india/gujarat-cabinet-congratulates-pm-modi-on-passage-of-womens-reservation-and-delimitation-bills/3115961/?amp",
+   "exam": {
+    "score": 6,
+    "why": "Cabinet congratulates on women’s reservation bill"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://theprint.in/india/gujarat-cabinet-congratulates-pm-modi-on-passage-of-womens-reservation-and-delimitation-bills/3115961/?amp"
+    },
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://singraulimirror.in/news/gujarat-cabinet-congratulates-pm-modi-on-passage-of-women-s-reservation-and-delimitation-bills-in-lo"
+    },
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://www.thehawk.in/news/india/gujarat-cabinet-backs-33-pc-womens-quota-hails-pm-modi-for-passage-of-bills"
     }
    ],
    "by": "groq"
