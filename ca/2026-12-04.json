@@ -639,6 +639,95 @@
    "by": "groq"
   },
   {
+   "category": "gujarat",
+   "title_en": "Gujarat to hold special Assembly session on Dec 10 for delimitation amendment",
+   "title_gu": "ગुजरાત 10 ડિસેમ્બરને વિશેષ સત્ર માટે વિધાનસભા બેઠક કરશે",
+   "summary_en": "Gujarat will meet on Dec 10 to ratify the Constitution (132nd Amendment) that may increase its Lok Sabha seats to 39 and Assembly seats to 273.",
+   "summary_gu": "ગुजरાત 10 ડિસેમ્બરે વિધાનસભા બેઠક કરશે જેથી સંવિધાન (132મો સુધારો)ને મંજૂરી મળે, જે લોકસભા સીટો 39 અને રાજ્યસભા સીટો 273 સુધી વધારી શકે છે.",
+   "facts": [
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "December 10, 2026",
+     "v_gu": "10 ડિસેમ્બર 2026"
+    },
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "Special Assembly session to ratify Constitution (132nd Amendment) Bill",
+     "v_gu": "વિશેષ સત્રમાં સંવિધાન (132મો સુધારો) બિલની મંજૂરી"
+    },
+    {
+     "k_en": "Lok Sabha seats increase",
+     "k_gu": "લોકસભા સીટો વધારાની સંખ્યા",
+     "v_en": "from 26 to 39",
+     "v_gu": "26 થી 39"
+    },
+    {
+     "k_en": "Assembly seats increase",
+     "k_gu": "રાજ્યસભા સીટો વધારાની સંખ્યા",
+     "v_en": "from 182 to 273",
+     "v_gu": "182 થી 273"
+    },
+    {
+     "k_en": "Parliament passage dates",
+     "k_gu": "સંસદમાં પસાર થયેલી તારીખો",
+     "v_en": "Lok Sabha Dec 1, Rajya Sabha Dec 3, 2026",
+     "v_gu": "લોકસભા 1 ડિસેમ્બર, રાજસભા 3 ડિસેમ્બર 2026"
+    }
+   ],
+   "points_en": [
+    "The amendment also proposes 33% reservation for women in legislatures.",
+    "Gujarat could be the first state to ratify the amendment.",
+    "Existing constituency boundaries remain until delimitation is completed."
+   ],
+   "points_gu": [
+    "સુધારો 33% સ્ત્રી આરક્ષણની પણ પ્રસ્તાવ કરે છે.",
+    "ગुજરાત amendmentને પ્રથમ મંજૂરી આપનાર રાજ્ય બની શકે છે.",
+    "વર્તમાન સીમાઓ delimitation પૂરું થાય ત્યાં સુધી જ રહેશે."
+   ],
+   "context_en": "The Constitution (132nd Amendment) Bill aims to expand legislative seats and reserve 33% for women; it requires ratification by at least half of India's 28 states.",
+   "context_gu": "સંવિધાન (132મો સુધારો) બિલનું લક્ષ્ય સીટો વધારવું અને 33% સ્ત્રી આરક્ષણ; તેને 28 રાજ્યોમાં અડધી રાજ્યની મંજૂરી જોઈએ.",
+   "remember_en": "Dec 10, 2026 – Gujarat special session for delimitation amendment.",
+   "remember_gu": "10 ડિસેમ્બર 2026 – ગુજરાતનું delimitation સુધારો માટે વિશેષ સત્ર.",
+   "why_en": "Exam may ask about seat increase and ratification process.",
+   "why_gu": "પરીક્ષામાં સીટો વધાર અને મંજૂરી પ્રક્રિયા વિશે પ્રશ્નો આવી શકે.",
+   "details_en": "Gujarat's government will convene a special Assembly session on December 10, 2026, to approve the Constitution (132nd Amendment) Bill that Parliament passed on December 1 and 3. The amendment proposes expanding Gujarat's Lok Sabha representation from 26 to 39 seats and its Assembly strength from 182 to 273 seats. It also includes a 33% reservation for women, which will take effect after the first delimitation exercise. Until the delimitation is completed, current constituency boundaries stay unchanged. If Gujarat ratifies the amendment before other states, it could claim the first‑mover distinction.",
+   "details_gu": "ગुજરાત સરકાર 10 ડિસેમ્બર 2026ને વિશેષ વિધાનસભા સત્ર બોલાવશે, જેથી સંવિધાન (132મો સુધારો) બિલને મંજૂરી મળે, જે 1 અને 3 ડિસેમ્બરે સંસદમાં પસાર થયું હતું. આ સુધારો ગુજરાતની લોકસભા સીટો 26 થી 39 અને રાજ્યસભા સીટો 182 થી 273 સુધી વધારશે. additionally, it proposes 33% સ્ત્રી આરક્ષણ, જે પ્રથમ delimitation પછી લાગુ પડશે. delimitation પૂર્ણ થાય ત્યાં સુધી હાલની સીમાઓ જ રહેશે. જો ગુજરાત અન્ય રાજ્યો કરતાં પહેલો amendment ratify કરે, તો તે પ્રથમ‑મુવર તરીકે ગણાશે.",
+   "mcq": {
+    "q_en": "How many Lok Sabha seats will Gujarat have if the Constitution (132nd Amendment) is implemented?",
+    "q_gu": "સંવિધાન (132મો સુધારો) લાગુ થાય તો ગુજરાતમાં કેટલા લોકસભા સીટો હશે?",
+    "o_en": [
+     "26",
+     "33",
+     "39",
+     "45"
+    ],
+    "o_gu": [
+     "26",
+     "33",
+     "39",
+     "45"
+    ],
+    "a": 2,
+    "e_en": "The amendment proposes increasing Lok Sabha seats from 26 to 39.",
+    "e_gu": "સુધારો લોકસભા સીટો 26 થી 39 સુધી વધારવાનો પ્રસ્તાવ કરે છે."
+   },
+   "id": "ca-gujarat-to-hold-special-assembly-session-on-dec-10-for-delim",
+   "source": "https://www.newindianexpress.com/states/gujarat/2026/Dec/04/gujarat-eyes-first-mover-advantage-as-december-10-assembly-session-set-to-ratify-delimitation-amendment-2",
+   "exam": {
+    "score": 7,
+    "why": "Delimitation amendment could appear in exam"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://www.newindianexpress.com/states/gujarat/2026/Dec/04/gujarat-eyes-first-mover-advantage-as-december-10-assembly-session-set-to-ratify-delimitation-amendment-2"
+    }
+   ],
+   "by": "groq"
+  },
+  {
    "category": "days",
    "title_en": "World Soil Day: Gujarat expands soil health network",
    "title_gu": "વર્લ્ડ સોલ ડે: ગુજરાતમાં માટી સ્વાસ્થ્ય નેટવર્કનું વિસ્તરણ",
@@ -818,6 +907,273 @@
     {
      "name": "Google News: Gujarat government",
      "url": "https://auto.economictimes.indiatimes.com/news/commercial-vehicle/gujarat-plans-to-deploy-750-electric-buses-across-eight-cities-under-pm-ebus-sewa/136463434"
+    }
+   ],
+   "by": "groq"
+  },
+  {
+   "category": "environment",
+   "title_en": "India marks 4 years of Project Cheetah with national workshop",
+   "title_gu": "ભારતમાં પ્રોજેક્ટ ચિતાહના 4 વર્ષોનું રાષ્ટ્રીય વર્કશોપ",
+   "summary_en": "A workshop in Delhi celebrated four years of Project Cheetah, noting 66 cheetahs now in India and a 69% cub‑survival rate.",
+   "summary_gu": "દિલ્લીમાં વર્કશોપમાં પ્રોજેક્ટ ચિતાહના 4 વર્ષોનું ઉજવણી, 66 ચિતાહો અને 69% શાવક બચાવ દર દર્શાવાયો.",
+   "facts": [
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "Project Cheetah workshop",
+     "v_gu": "પ્રોજેક્ટ ચિતાહ વર્કશોપ"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "International Cheetah Day 2026, 4 Dec 2026",
+     "v_gu": "ઇન્ટરનેશનલ ચિતાહ ડે 2026, 4 ડિસેમ્બર 2026"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "New Delhi, India",
+     "v_gu": "ન્યુ દિલ્હી, ભારત"
+    },
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "Environment Minister Bhupendra Yadav",
+     "v_gu": "મંત્રાલય પર્યાવરણ, વન અને જલવાયુ પરિવર્તન શ્રી ભુપેન્દ્ર યાદવ"
+    },
+    {
+     "k_en": "Number",
+     "k_gu": "સંખ્યા",
+     "v_en": "66 cheetahs in India",
+     "v_gu": "ભારતમાં 66 ચિતાહો"
+    }
+   ],
+   "points_en": [
+    "Project Cheetah started in Sep 2022 with eight cheetahs from Namibia.",
+    "Cubs’ survival rate is 69%, the highest worldwide.",
+    "A roadmap for landscape‑level conservation is planned for 2027‑2031."
+   ],
+   "points_gu": [
+    "પ્રોજેક્ટ ચિતાહ સપ્ટેમ્બર 2022માં નામિબિયાથી 8 ચિતાહો સાથે શરૂ થયો.",
+    "શાવકોની બચાવ દર 69% છે, વિશ્વમાં સૌથી વધુ.",
+    "2027‑2031 માટે લેન્ડસ્કેપ‑સ્તરની સુરક્ષા યોજના તૈયાર કરવામાં આવશે."
+   ],
+   "context_en": "Project Cheetah is a wildlife‑reintroduction programme led by the Government of India, started in September 2022.",
+   "context_gu": "પ્રોજેક્ટ ચિતાહ ભારત સરકાર દ્વારા શરૂ કરાયેલ જંગલી પ્રાણીઓની પુનઃસ્થાપના યોજના છે, સપ્ટેમ્બર 2022માં શરૂ થઈ.",
+   "remember_en": "66 cheetahs, 69% cub survival, workshop on 4 Dec 2026.",
+   "remember_gu": "66 ચિતાહો, 69% શાવક બચાવ, 4 ડિસેમ્બર 2026નું વર્કશોપ.",
+   "why_en": "Exam may ask numbers, dates and the minister’s role in wildlife projects.",
+   "why_gu": "પરીક્ષામાં સંખ્યા, તારીખ અને મંત્રાલયની ભૂમિકા વિશે પ્રશ્નો આવી શકે.",
+   "details_en": "On International Cheetah Day 2026, Environment Minister Bhupendra Yadav opened a national workshop in New Delhi. The event marked four years since Project Cheetah began in September 2022 with eight cheetahs from Namibia. Since then, cheetahs from South Africa and Botswana were added, bringing the total to 66. The cub‑survival rate reached 69%, the best globally. Participants discussed landscape‑level protection, community involvement and a strategic roadmap for 2027‑2031.",
+   "details_gu": "ઇન્ટરનેશનલ ચિતાહ ડે 2026માં, પર્યાવરણ મંત્રી ભુપેન્દ્ર યાદવે ન્યુ દિલ્હી માં રાષ્ટ્રીય વર્કશોપનું ઉદ્ઘાટન કર્યું. આ કાર્યક્રમ પ્રોજેક્ટ ચિતાહના ચાર વર્ષોનું નિશાન હતું, જે સપ્ટેમ્બર 2022માં નામિબિયાથી 8 ચિતાહો સાથે શરૂ થયો. ત્યારબાદ દક્ષિણ આફ્રિકા અને બોટ્સ્વાનાથી ચિતાહો ઉમેરાયા, કુલ 66 સુધી પહોંચ્યા. શાવકોની બચાવ દર 69% સુધી વધ્યો, જે વિશ્વમાં શ્રેષ્ઠ છે. ચર્ચામાં લેન્ડસ્કેપ‑સ્તરની સુરક્ષા, સમુદાયની ભાગીદારી અને 2027‑2031 માટેની વ્યૂહાત્મક રોડમૅપની જરૂરિયાત પર ભાર મૂકાયો.",
+   "mcq": {
+    "q_en": "How many cheetahs are now in India under Project Cheetah?",
+    "q_gu": "પ્રોજેક્ટ ચિતાહ હેઠળ હાલ ભારતમાં કેટલા ચિતાહો છે?",
+    "o_en": [
+     "47",
+     "58",
+     "66",
+     "72"
+    ],
+    "o_gu": [
+     "૪૭",
+     "૫૮",
+     "૬૬",
+     "૭૨"
+    ],
+    "a": 2,
+    "e_en": "The sources state a total of 66 cheetahs.",
+    "e_gu": "સ્રોતોમાં કુલ 66 ચિતાહો જણાવવામાં આવ્યા છે."
+   },
+   "id": "ca-india-marks-4-years-of-project-cheetah-with-national-worksho",
+   "source": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345867",
+   "exam": {
+    "score": 6,
+    "why": "Cheetah project and conservation roadmap"
+   },
+   "sources": [
+    {
+     "name": "PIB, Government of India",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345867"
+    }
+   ],
+   "by": "groq"
+  },
+  {
+   "category": "gujarat",
+   "title_en": "Adani Group proposes new Gujarat port and massive Mundra expansion",
+   "title_gu": "અડાની ગ્રૂપે નવો ગુજરાત બંદર અને મુન્દ્રા વિસ્તરણની યોજના રજૂ કરી",
+   "summary_en": "Adani Group told The Hindu BusinessLine it will invest ₹2‑3 lakh crore in expanding Mundra port and has asked Gujarat government for a fourth port in the state.",
+   "summary_gu": "અડાની ગ્રૂપે હિંદુ બિઝનેસલાઇનને કહ્યું કે તે મુન્દ્રા બંદરનું વિસ્તરણ કરવા માટે ૨‑૩ લાખ કરોડ રૂપિયા રોકાણ કરશે અને ગુજરાત સરકારને ચોથો બંદર બનાવવા માટે પ્રસ્તાવ આપ્યો છે.",
+   "facts": [
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "Adani Group",
+     "v_gu": "અડાની ગ્રૂપ"
+    },
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "proposed new Gujarat port",
+     "v_gu": "નવો ગુજરાત બંદર પ્રસ્તાવિત"
+    },
+    {
+     "k_en": "Investment",
+     "k_gu": "રકમ",
+     "v_en": "₹2‑3 lakh crore",
+     "v_gu": "૨‑૩ લાખ કરોડ રૂપિયા"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "Mundra, Gujarat",
+     "v_gu": "મુન્દ્રા, ગુજરાત"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "next two decades",
+     "v_gu": "આગામી બે દાયકાઓમાં"
+    }
+   ],
+   "points_en": [
+    "Mundra port currently handles about 274 million tonnes capacity.",
+    "FY27 first half cargo handled 105 million tonnes, 8% rise YoY.",
+    "Adani Ports and Special Economic Zone plans to reach 1 billion tonnes by FY31."
+   ],
+   "points_gu": [
+    "મુન્દ્રા બંદરની સ્થાપિત ક્ષમતા લગભગ ૨૭૪ મિલિયન ટન છે.",
+    "FY27ની પ્રથમ અડધીમાં ૧૦૫ મિલિયન ટન માલ હેન્ડલ થયો, વર્ષ-દર-વર્ષ ૮% વધારો.",
+    "અડાની પોર્ટ્સ અને સ્પેશિયલ ઇકોનોમિક ઝોન FY31 સુધી ૧ અબજ ટન સુધી પહોંચવાની યોજના ધરાવે છે."
+   ],
+   "context_en": "Adani Ports and Special Economic Zone (APSEZ) operates Gujarat’s major ports and owns large industrial land around them.",
+   "context_gu": "અડાની પોર્ટ્સ અને સ્પેશિયલ ઇકોનોમિક ઝોન (APSEZ) ગુજરાતનાં મુખ્ય બંદરોનું સંચાલન કરે છે અને તેમની આસપાસ વિશાળ ઔદ્યોગિક જમીન ધરાવે છે.",
+   "remember_en": "Adani plans ₹2‑3 lakh crore investment for new port and Mundra expansion.",
+   "remember_gu": "અડાની નવો બંદર અને મુન્દ્રા વિસ્તરણ માટે ૨‑૩ લાખ કરોડ રૂપિયા રોકાણની યોજના કરે છે.",
+   "why_en": "Shows private sector’s role in expanding Gujarat’s maritime infrastructure.",
+   "why_gu": "ગુજરાતની સમુદ્રી ઢાંચાની વિસ્તરણમાં ખાનગી ક્ષેત્રની ભૂમિકા દર્શાવે છે.",
+   "details_en": "Adani Group’s chairman Gautam Adani told The Hindu BusinessLine that the company will invest between ₹2 lakh crore and ₹3 lakh crore over the next twenty years to expand Mundra port and develop related industries. The group has submitted a proposal to the Gujarat government for a fourth port in the state, though the exact site is undisclosed. Mundra currently has a cargo‑handling capacity of 274 million tonnes and handled 192 million tonnes in FY26, rising to 105 million tonnes in the first half of FY27, an 8% increase. APSEZ aims to reach a total port capacity of one billion tonnes by FY31, using about 12,500 hectares of industrial land around Mundra for export‑oriented businesses.",
+   "details_gu": "અડાની ગ્રૂપના અધ્યક્ષ ગૌતમ અડાની હિંદુ બિઝનેસલાઇનને જણાવ્યું કે કંપની આગામી વીસ વર્ષોમાં મુન્દ્રા બંદરનું વિસ્તરણ અને સંબંધિત ઉદ્યોગો માટે ૨ લાખ કરોડથી ૩ લાખ કરોડ રૂપિયા વચ્ચે રોકાણ કરશે. ગ્રૂપે ગુજરાત સરકારને રાજ્યમાં ચોથો બંદર બનાવવા માટે પ્રસ્તાવ રજૂ કર્યો છે, પરંતુ સ્થળ અસ્પષ્ટ છે. મુન્દ્રા બંદરની સ્થાપિત ક્ષમતા ૨૭૪ મિલિયન ટન છે અને FY26માં ૧૯૨ મિલિયન ટન હેન્ડલ કર્યું, FY27ની પ્રથમ અડધીમાં ૧૦૫ મિલિયન ટન, વર્ષ-દર-વર્ષ ૮% વધારો. APSEZ FY31 સુધી કુલ બંદર ક્ષમતા એક અબજ ટન સુધી પહોંચવાની લક્ષ્ય ધરાવે છે, અને મુન્દ્રા આસપાસ લગભગ 12,500 હેક્ટર ઔદ્યોગિક જમીનનો ઉપયોગ નિકાસ‑મુખી વ્યવસાયો માટે કરશે.",
+   "mcq": {
+    "q_en": "What is the estimated investment range Adani Group announced for expanding Mundra port and related industries?",
+    "q_gu": "મુન્દ્રા બંદરનું વિસ્તરણ અને સંબંધિત ઉદ્યોગો માટે અડાની ગ્રૂપે જાહેર કરેલ અંદાજિત રોકાણ શ્રેણી શું છે?",
+    "o_en": [
+     "₹1‑2 lakh crore",
+     "₹2‑3 lakh crore",
+     "₹3‑4 lakh crore",
+     "₹4‑5 lakh crore"
+    ],
+    "o_gu": [
+     "૧‑૨ લાખ કરોડ રૂપિયા",
+     "૨‑૩ લાખ કરોડ રૂપિયા",
+     "૩‑૪ લાખ કરોડ રૂપિયા",
+     "૪‑૫ લાખ કરોડ રૂપિયા"
+    ],
+    "a": 1,
+    "e_en": "The group said it will invest ₹2‑3 lakh crore over the next two decades.",
+    "e_gu": "ગ્રૂપે કહ્યું કે તે આગામી બે દાયકાઓમાં ૨‑૩ લાખ કરોડ રૂપિયા રોકાણ કરશે."
+   },
+   "id": "ca-adani-group-proposes-new-gujarat-port-and-massive-mundra-exp",
+   "source": "https://urbanacres.in/adani-proposes-new-gujarat-p-ua5ce33565b37ca37d/",
+   "exam": {
+    "score": 6,
+    "why": "Mundra port expansion, strategic importance"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://urbanacres.in/adani-proposes-new-gujarat-p-ua5ce33565b37ca37d/"
+    }
+   ],
+   "by": "groq"
+  },
+  {
+   "category": "national",
+   "title_en": "Supreme Court to hear Bilkis Bano's plea on bail revocation",
+   "title_gu": "સુપ્રીમ કોર્ટમાં બિલ્કિસ બાનોની બેલ રદ કરવાની અરજીની સાંભળણી",
+   "summary_en": "Bilkis Bano asked the Supreme Court to cancel bail given to two 2002 Gujarat riot convicts. The court will hear her plea on Dec 7.",
+   "summary_gu": "બિલ્કિસ બાનોએ 2002નાં ગુજરાત દંગા કેસમાં બે કેદીઓની બેલ રદ કરવા સુપ્રીમ કોર્ટમાં અરજી કરી. કોર્ટ 7 ડિસેમ્બરએ તેમની અરજી સાંભળશે.",
+   "facts": [
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "Bilkis Bano, survivor and complainant",
+     "v_gu": "બિલ્કિસ બાનો, બલિદાન અને ફરિયાદી"
+    },
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "Application to cancel bail of two convicts",
+     "v_gu": "બે કેદીઓની બેલ રદ કરવાની અરજી"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "Supreme Court of India, New Delhi",
+     "v_gu": "ભારતનું સુપ્રીમ કોર્ટ, ન્યૂ દિલ્હી"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "Application filed Nov 30, hearing scheduled Dec 7, 2024",
+     "v_gu": "અરજી 30 નવેમ્બર, સાંભળણી 7 ડિસેમ્બર 2024"
+    },
+    {
+     "k_en": "Convicts",
+     "k_gu": "કેદીઓ",
+     "v_en": "Bipinchand Kanaiyalal Joshi and Pradip Ramanlal Modhiya",
+     "v_gu": "બિપિંચંદ કનૈયાલાલ જોશી અને પ્રદીપ રમણલાલ મોડિયાહ"
+    }
+   ],
+   "points_en": [
+    "Bano wants to be made a party to the appeal.",
+    "She seeks copies of the appeal documents.",
+    "The Supreme Court had granted bail on Oct 28, 2024."
+   ],
+   "points_gu": [
+    "બાનો અરજીમાં પક્ષ બનવાની માંગ કરે છે.",
+    "તે અપીલનાં દસ્તાવેજોની નકલ માંગે છે.",
+    "સુપ્રીમ કોર્ટે 28 ઓક્ટોબર, 2024એ બેલ આપી હતી."
+   ],
+   "context_en": "The Supreme Court of India is the highest judicial body, located in New Delhi.",
+   "context_gu": "સુપ્રીમ કોર્ટ ઓફ ઈન્ડિયા ભારતનું સર્વોચ્ચ ન્યાયાલય છે, ન્યૂ દિલ્હી માં સ્થિત.",
+   "remember_en": "Bilkis Bano’s plea is heard on Dec 7, 2024.",
+   "remember_gu": "બિલ્કિસ બાનોની અરજી 7 ડિસેમ્બર 2024એ સાંભળવામાં આવશે.",
+   "why_en": "Exam may ask about bail revocation and Supreme Court procedures.",
+   "why_gu": "પરીક્ષામાં બેલ રદ અને સુપ્રીમ કોર્ટની પ્રક્રિયા વિશે પ્રશ્નો આવી શકે.",
+   "details_en": "Bilkis Bano, the survivor of the 2002 Gujarat riot gang‑rape, filed an application on November 30, 2024, asking the Supreme Court to cancel the bail granted on October 28 to Bipinchand Kanaiyalal Joshi and Pradip Ramanlal Modhiya. She wants to be made a party to the appeal and to receive all related documents, arguing that she was not given notice earlier. The bench headed by Justice M M Sundresh will hear her plea on Monday, December 7, 2024. The court had earlier suspended their life sentences and allowed bail, noting the convicts had spent over 17 years in prison and one had a severe disability. The Central Bureau of Investigation had opposed the bail, citing the seriousness of gang‑rape and murder.",
+   "details_gu": "બિલ્કિસ બાનો, 2002નાં ગુજરાત દંગા ગેંગ‑રેપની બલિદાન, 30 નવેમ્બર, 2024એ અરજી કરી કે 28 ઓક્ટોબર, 2024એ બિપિંચંદ કનૈયાલાલ જોશી અને પ્રદીપ રમણલાલ મોડિયાહને આપવામાં આવેલી બેલ રદ કરવામાં આવે. તે અપીલમાં પક્ષ બનવા અને સંબંધિત તમામ દસ્તાવેજો મેળવવા માંગે છે, કારણ કે તેને અગાઉ સૂચના આપવામાં આવી નહોતી. ન્યાયમૂર્તિ એમ એમ સુન્દરેશ દ્વારા અધ્યક્ષતા ધરાવતી પેનલ 7 ડિસેમ્બર, 2024એ તેમની અરજી સાંભળશે. કોર્ટે અગાઉ તેમની જીવનદંડ સસ્પેન્ડ કરી અને બેલ આપી હતી, કારણ કે કેદીઓએ 17 વર્ષથી વધુ સમય જેલમાં પસાર કર્યો હતો અને એકને ગંભીર અશક્તિ હતી. સેન્ટ્રલ બ્યુરો ઓફ ઇન્વેસ્ટિગેશન (CBI)એ બેલને વિરોધ કર્યો, કારણ કે ગુનાનો ગંભીરતા ગેંગ‑રેપ અને હત્યા હતી.",
+   "mcq": {
+    "q_en": "On which date will the Supreme Court hear Bilkis Bano’s plea to cancel bail?",
+    "q_gu": "સુપ્રીમ કોર્ટ કયા તારીખે બિલ્કિસ બાનોની બેલ રદ કરવાની અરજી સાંભળશે?",
+    "o_en": [
+     "December 5, 2024",
+     "December 7, 2024",
+     "December 9, 2024",
+     "December 12, 2024"
+    ],
+    "o_gu": [
+     "7 ડિસેમ્બર, 2024",
+     "5 ડિસેમ્બર, 2024",
+     "9 ડિસેમ્બર, 2024",
+     "12 ડિસેમ્બર, 2024"
+    ],
+    "a": 1,
+    "e_en": "The hearing is scheduled for Monday, December 7, 2024.",
+    "e_gu": "સાંભળણી સોમવાર, 7 ડિસેમ્બર, 2024 માટે નક્કી કરવામાં આવી છે."
+   },
+   "id": "ca-supreme-court-to-hear-bilkis-bano-s-plea-on-bail-revocation",
+   "source": "https://news.abplive.com/news/india/bilkis-bano-seeks-recall-of-bail-granted-to-two-gujarat-riots-convicts-sc-to-hear-plea-on-monday-1878786",
+   "exam": {
+    "score": 6,
+    "why": "High‑profile bail recall case"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://news.abplive.com/news/india/bilkis-bano-seeks-recall-of-bail-granted-to-two-gujarat-riots-convicts-sc-to-hear-plea-on-monday-1878786"
     }
    ],
    "by": "groq"
