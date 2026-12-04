@@ -2804,6 +2804,288 @@
    ],
    "by": "groq",
    "date": "2026-12-04"
+  },
+  {
+   "category": "economy",
+   "title_en": "RBI hikes repo rate to 6% and raises growth outlook",
+   "title_gu": "આરબીઆઈએ રેપો દર 6% કર્યો અને વૃદ્ધિનો અંદાજ વધાર્યો",
+   "summary_en": "The Reserve Bank of India increased the repo rate by 50 basis points to 6% and lifted its FY27 GDP growth forecast to 7.5%. It also kept inflation projection at 5.3%.",
+   "summary_gu": "રિઝર્વ બેંક ઓફ ઈન્ડિયાએ રેપો દર 50 બેઝિસ પોઇન્ટ વધારીને 6% કર્યો અને FY27 માટેનું જીડીપી વૃદ્ધિનું અંદાજ 7.5% કર્યો. મોંઘવારીનું અંદાજ 5.3% જ રાખ્યું.",
+   "facts": [
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "Sanjay Malhotra",
+     "v_gu": "સંજય માલ્હોતરા"
+    },
+    {
+     "k_en": "Post",
+     "k_gu": "પદ",
+     "v_en": "Governor of RBI",
+     "v_gu": "આરબીઆઈ ગવર્નર"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "December 2‑4, 2026",
+     "v_gu": "૨‑૪ ડિસેમ્બર ૨૦૨૬"
+    },
+    {
+     "k_en": "Repo rate",
+     "k_gu": "રેપો દર",
+     "v_en": "6% (up 50 bps)",
+     "v_gu": "6% (50 બેઝિસ પોઇન્ટ વધારો)"
+    },
+    {
+     "k_en": "FY27 GDP growth outlook",
+     "k_gu": "FY27 જીડીપી વૃદ્ધિ અંદાજ",
+     "v_en": "7.5%",
+     "v_gu": "7.5%"
+    },
+    {
+     "k_en": "CPI inflation projection",
+     "k_gu": "CPI મોંઘવારી પ્રોજેક્શન",
+     "v_en": "5.3%",
+     "v_gu": "5.3%"
+    }
+   ],
+   "points_en": [
+    "Repo rate hike aims to curb inflation.",
+    "Higher growth outlook reflects resilient economy.",
+    "Inflation projection stays above the 4% target."
+   ],
+   "points_gu": [
+    "મોંઘવારીને કાબૂમાં રાખવા માટે રેપો દર વધારો.",
+    "મજબૂત અર્થવ્યવસ્થા દર્શાવે વૃદ્ધિનો ઉંચો અંદાજ.",
+    "મોંઘવારીનું પ્રોજેક્શન 4% લક્ષ્યથી ઉપર."
+   ],
+   "context_en": "The Reserve Bank of India (RBI) is India's central bank, headquartered in Mumbai, and sets monetary policy.",
+   "context_gu": "રિઝર્વ બેંક ઓફ ઈન્ડિયા (આરબીઆઈ) ભારતનું કેન્દ્રિય બેંક છે, તેનું મુખ્યાલય મુંબઈમાં છે અને નાણાકીય નીતિ નક્કી કરે છે.",
+   "remember_en": "RBI repo rate 6% after Dec 2026 meeting.",
+   "remember_gu": "દિસેમ્બર 2026 બેઠક પછી આરબીઆઈ રેપો દર 6% થયો.",
+   "why_en": "Rate change and outlook affect banking, loans and exam questions on RBI policy.",
+   "why_gu": "દર બદલાવ અને અંદાજ બેંકિંગ, લોન અને આરબીઆઈ નીતિ સંબંધિત પ્રશ્નો પર અસર કરે છે.",
+   "details_en": "During its Monetary Policy Committee meeting from December 2 to 4, 2026, the Reserve Bank of India, chaired by Governor Sanjay Malhotra, raised the benchmark repo rate by 50 basis points to 6%. The central bank also upgraded its fiscal year 2027 gross domestic product growth forecast to 7.5% while keeping the consumer price index inflation projection at 5.3%. The RBI said the economy remains resilient despite global uncertainties, with strong credit growth and robust bank health. The rate hike is intended to bring inflation closer to the 4% target while supporting sustainable growth.",
+   "details_gu": "૨ થી ૪ ડિસેમ્બર ૨૦૨૬ સુધીની મોનીટરી પોલિસી કમિટી બેઠકમાં, ગવર્નર સંજય માલ્હોતરા દ્વારા અધ્યક્ષિત આરબીઆઈએ બેઝિસ રેટ 50 બેઝિસ પોઇન્ટ વધારીને 6% કર્યો. કેન્દ્રિય બેંકએ FY27 માટેનું જીડીપી વૃદ્ધિનું અંદાજ 7.5% સુધી વધાર્યું અને CPI મોંઘવારીનું પ્રોજેક્શન 5.3% જ રાખ્યું. આરબીઆઈએ કહ્યું કે વૈશ્વિક અનિશ્ચિતતાઓ છતાં અર્થવ્યવસ્થા મજબૂત છે, ક્રેડિટ વૃદ્ધિ મજબૂત અને બેંકોનું આરોગ્ય સારું છે. દર વધારો મોંઘવારીને 4% લક્ષ્યની નજીક લાવવા અને ટકાઉ વૃદ્ધિનું સમર્થન કરવા માટે છે.",
+   "mcq": {
+    "q_en": "What repo rate did the RBI set after its December 2026 meeting?",
+    "q_gu": "દિસેમ્બર 2026ની બેઠક પછી આરબીઆઈએ કયો રેપો દર નક્કી કર્યો?",
+    "o_en": [
+     "5.5%",
+     "6%",
+     "6.5%",
+     "7%"
+    ],
+    "o_gu": [
+     "5.5%",
+     "6%",
+     "6.5%",
+     "7%"
+    ],
+    "a": 1,
+    "e_en": "The RBI raised the repo rate to 6%.",
+    "e_gu": "આરબીઆઈએ રેપો દર 6% કર્યો."
+   },
+   "id": "ca-rbi-hikes-repo-rate-to-6-and-raises-growth-outlook",
+   "source": "https://www.thehindu.com/business/Economy/rbi-mpc-meeting-today-live-december-4-2026-repo-rate/article71775741.ece",
+   "exam": {
+    "score": 7,
+    "why": "RBI MPC outlook, national economic relevance"
+   },
+   "sources": [
+    {
+     "name": "The Hindu (Economy)",
+     "url": "https://www.thehindu.com/business/Economy/rbi-mpc-meeting-today-live-december-4-2026-repo-rate/article71775741.ece"
+    }
+   ],
+   "by": "groq",
+   "date": "2026-12-04"
+  },
+  {
+   "category": "days",
+   "title_en": "World Soil Day: Gujarat expands soil health network",
+   "title_gu": "વર્લ્ડ સોલ ડે: ગુજરાતમાં માટી સ્વાસ્થ્ય નેટવર્કનું વિસ્તરણ",
+   "summary_en": "On World Soil Day, Gujarat highlighted its soil health programme, issuing 2.25 crore cards and adding 45 testing labs.",
+   "summary_gu": "વર્લ્ડ સોલ ડે પર, ગુજરાતે 2.25 કરોર સોલ હેલ્થ કાર્ડો જારી કર્યા અને 45 પરીક્ષણ લેબ્સ ઉમેર્યા.",
+   "facts": [
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "World Soil Day",
+     "v_gu": "વર્લ્ડ સોલ ડે"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "December 5",
+     "v_gu": "5 ડિસેમ્બર"
+    },
+    {
+     "k_en": "Cards distributed",
+     "k_gu": "કાર્ડોનું પ્રમાણ",
+     "v_en": "**2.25 crore** Soil Health Cards",
+     "v_gu": "**2.25 કરોર** સોલ હેલ્થ કાર્ડો"
+    },
+    {
+     "k_en": "Testing labs added",
+     "k_gu": "પરીક્ષણ લેબ્સની સંખ્યા",
+     "v_en": "**45** government and private labs",
+     "v_gu": "**45** સરકારી અને ખાનગી લેબ્સ"
+    },
+    {
+     "k_en": "Farmers trained",
+     "k_gu": "પ્રશિક્ષિત ખેડૂતો",
+     "v_en": "**29.81 lakh** farmers",
+     "v_gu": "**29.81 લાખ** ખેડૂતો"
+    }
+   ],
+   "points_en": [
+    "Gujarat aims for scientific nutrient management.",
+    "More than 15.46 lakh soil samples have been tested.",
+    "Natural farming is promoted alongside testing."
+   ],
+   "points_gu": [
+    "ગુજરાત વૈજ્ઞાનિક પોષક વ્યવસ્થાપન માટે પ્રયત્ન કરે છે.",
+    "15.46 લાખથી વધુ માટી નમૂનાઓનું પરીક્ષણ થયું છે.",
+    "પરીક્ષણ સાથે કુદરતી ખેતીને પ્રોત્સાહન મળે છે."
+   ],
+   "context_en": "The Soil Health Card Scheme, launched by the Central Government in 2015, provides farmers with soil nutrient information.",
+   "context_gu": "સોલ હેલ્થ કાર્ડ યોજના, 2015માં કેન્દ્ર સરકાર દ્વારા શરૂ, ખેડૂતોને માટીની પોષક માહિતી આપે છે.",
+   "remember_en": "World Soil Day is on 5 December each year.",
+   "remember_gu": "વર્લ્ડ સોલ ડે દર વર્ષે 5 ડિસેમ્બર છે.",
+   "why_en": "Exam may ask about Gujarat's soil health initiatives on this observance day.",
+   "why_gu": "પરીક્ષા માં આ દિવસ પર ગુજરાતની માટી સ્વાસ્થ્ય પહેલો પૂછાઈ શકે.",
+   "details_en": "Gujarat observed World Soil Day on 5 December by showcasing its Soil Health Card Yojana. The state has distributed **2.25 crore** cards to farmers and tested about **15.46 lakh** soil samples through a network of **45** laboratories. Over **29.81 lakh** farmers received training in sustainable practices, and **8.80 lakh** have started natural farming. The programme, started in 2003‑04 and expanded nationally in 2015, helps farmers apply the right amount of fertiliser and adopt eco‑friendly methods.",
+   "details_gu": "ગુજરાતે 5 ડિસેમ્બરને વર્લ્ડ સોલ ડે તરીકે સોલ હેલ્થ કાર્ડ યોજના રજૂ કરી. રાજ્યએ **2.25 કરોર** કાર્ડો વિતરિત કર્યા અને **15.46 લાખ** માટીના નમૂનાઓનું પરીક્ષણ **45** લેબ્સ દ્વારા કર્યું. **29.81 લાખ** ખેડૂતોને ટકાઉ ખેતીમાં તાલીમ મળી અને **8.80 લાખ** કુદરતી ખેતી અપનાવી. 2003‑04માં શરૂ થયેલી અને 2015માં રાષ્ટ્રીય સ્તરે વિસ્તરેલી આ યોજના ખેડૂતોને યોગ્ય ખાતર ઉપયોગ અને પર્યાવરણમૈત્રી પદ્ધતિઓ અપનાવવામાં મદદ કરે છે.",
+   "mcq": {
+    "q_en": "How many Soil Health Cards were distributed in Gujarat as reported on World Soil Day?",
+    "q_gu": "વર્લ્ડ સોલ ડે પર ગુજરાતમાં કેટલા સોલ હેલ્થ કાર્ડો વિતરિત થયા?",
+    "o_en": [
+     "1.5 crore",
+     "2.25 crore",
+     "3 crore",
+     "4 crore"
+    ],
+    "o_gu": [
+     "1.5 કરોર",
+     "2.25 કરોર",
+     "3 કરોર",
+     "4 કરોર"
+    ],
+    "a": 1,
+    "e_en": "The report states 2.25 crore cards were given to farmers.",
+    "e_gu": "રિપોર્ટમાં 2.25 કરોર કાર્ડો વિતરિત થયા છે."
+   },
+   "id": "ca-world-soil-day-gujarat-expands-soil-health-network",
+   "source": "https://indianmasterminds.com/news/gujarat-soil-health-natural-farming-world-soil-day-255585/",
+   "exam": {
+    "score": 6,
+    "why": "World Soil Day, state network expansion"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://indianmasterminds.com/news/gujarat-soil-health-natural-farming-world-soil-day-255585/"
+    }
+   ],
+   "by": "groq",
+   "date": "2026-12-04"
+  },
+  {
+   "category": "gujarat",
+   "title_en": "Gujarat to add 750 electric buses under PM‑eBus Sewa",
+   "title_gu": "ગુજરાતમાં PM‑eBus સેવા હેઠળ 750 ઇલેક્ટ્રિક બસો ઉમેરાશે",
+   "summary_en": "The state will deploy 750 electric buses in eight cities. So far 293 buses run in four cities, serving millions.",
+   "summary_gu": "રાજ્યમાં આઠ શહેરોમાં 750 ઇલેક્ટ્રિક બસો મૂકવામાં આવશે. અત્યાર સુધી 293 બસો ચાર શહેરોમાં ચલાવીને લાખો મુસાફરોને સેવા આપે છે.",
+   "facts": [
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "Chief Minister Bhupendra Patel",
+     "v_gu": "મુખ्यमंत्री ભુપેન્દ્ર પટેલ"
+    },
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "**750 electric buses** to be deployed",
+     "v_gu": "**750 ઇલેક્ટ્રિક બસો** મૂકવામાં આવશે"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "Eight cities: Bhavnagar, Gandhinagar, Jamnagar, Vadodara, Gandhidham, Junagadh, Navsari, Rajkot",
+     "v_gu": "આઠ શહેરો: ભવનગર, ગાંધીનગર, જામનગર, વડોદરા, ગાંધીઘામ, જુનાગઢ, નવસારી, રાજકોટ"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "Plan announced 5 Dec 2026; service started 14 Feb 2026",
+     "v_gu": "યોજના જાહેર 5 ડિસેમ્બર 2026; સેવા શરૂ 14 ફેબ્રુઆરી 2026"
+    },
+    {
+     "k_en": "Amount",
+     "k_gu": "રકમ",
+     "v_en": "293 buses already operating",
+     "v_gu": "293 બસો પહેલેથી જ ચલાવી રહ્યા છે"
+    },
+    {
+     "k_en": "Impact",
+     "k_gu": "પ્રભાવ",
+     "v_en": "7.2 lakh trips, 90 lakh passengers, 4,400 t CO₂ saved",
+     "v_gu": "7.2 લાખ યાત્રાઓ, 90 લાખ મુસાફરો, 4,400 ટન CO₂ બચાવ"
+    }
+   ],
+   "points_en": [
+    "293 buses run in Bhavnagar, Gandhinagar, Jamnagar and Vadodara.",
+    "They have completed over 7.2 lakh trips and carried 90 lakh passengers.",
+    "More than 100 women work as conductors on the electric‑bus fleet."
+   ],
+   "points_gu": [
+    "293 બસો ભવનગર, ગાંધીનગર, જામનગર અને વડોદરામાં ચલાવે છે.",
+    "એણે 7.2 લાખ યાત્રાઓ અને 90 લાખ મુસાફરોને સેવા આપી છે.",
+    "ઇલેક્ટ્રિક બસો પર 100 કરતાં વધુ સ્ત્રીઓ કન્ડક્ટર તરીકે કામ કરે છે."
+   ],
+   "context_en": "PM‑eBus Sewa is a central government scheme to promote electric public transport across India.",
+   "context_gu": "PM‑eBus સેવા ભારત સરકારની ઇલેક્ટ્રિક જાહેર પરિવહન પ્રોત્સાહન યોજના છે.",
+   "remember_en": "750 buses, eight cities, 293 already running.",
+   "remember_gu": "750 બસો, આઠ શહેરો, 293 પહેલેથી ચલાવી રહ્યા છે.",
+   "why_en": "Shows Gujarat’s push for green transport and job creation for women.",
+   "why_gu": "ગુજરાતની હરિત પરિવહન અને સ્ત્રી રોજગારીની પ્રગતિ દર્શાવે છે.",
+   "details_en": "Gujarat announced on 5 December 2026 that it will add **750 electric buses** under the **PM‑eBus Sewa** scheme. The first phase already has **293 buses** operating in Bhavnagar, Gandhinagar, Jamnagar and Vadodara. These buses have made over **7.2 lakh trips**, carried **90 lakh passengers**, covered more than **60 lakh kilometres**, and cut carbon emissions by about **4,400 metric tonnes**. The service began on 14 February 2026 with 50 buses in Bhavnagar, which later earned a green‑transport award. Over **100 women** work as conductors, highlighting employment benefits.",
+   "details_gu": "ગુજરાતે 5 ડિસેમ્બર 2026ને જાહેરાત કરી કે તે **PM‑eBus સેવા** હેઠળ **750 ઇલેક્ટ્રિક બસો** ઉમેરશે. પ્રથમ તબક્કામાં **293 બસો** ભવનગર, ગાંધીનગર, જામનગર અને વડોદરામાં ચલાવી રહી છે. આ બસોએ **7.2 લાખ યાત્રાઓ** કરી, **90 લાખ મુસાફરો**ને લઈ, 60 લાખ કિલોમીટરથી વધુ કવર કર્યા અને અંદાજે **4,400 ટન** કાર્બન ઉત્સર્જન ઘટાડ્યો. સેવા 14 ફેબ્રુઆરી 2026ને 50 બસો સાથે ભવનગરમાં શરૂ થઈ, જે પછી હરિત પરિવહન માટે પુરસ્કૃત થઈ. **100 કરતાં વધુ સ્ત્રીઓ** કન્ડક્ટર તરીકે કામ કરે છે, જે રોજગારીમાં યોગદાન આપે છે.",
+   "mcq": {
+    "q_en": "How many electric buses were already operational in Gujarat before the new phase?",
+    "q_gu": "નવા તબક્કા પહેલાં ગુજરાતમાં કેટલાં ઇલેક્ટ્રિક બસો પહેલેથી જ ચલાવી રહ્યા હતા?",
+    "o_en": [
+     "293",
+     "500",
+     "750",
+     "1000"
+    ],
+    "o_gu": [
+     "293",
+     "500",
+     "750",
+     "1000"
+    ],
+    "a": 0,
+    "e_en": "The release states 293 buses are already operational.",
+    "e_gu": "જાહેરાતમાં 293 બસો પહેલેથી જ ચલાવી રહ્યા છે એવું જણાવાયું છે."
+   },
+   "id": "ca-gujarat-to-add-750-electric-buses-under-pm-ebus-sewa",
+   "source": "https://auto.economictimes.indiatimes.com/news/commercial-vehicle/gujarat-plans-to-deploy-750-electric-buses-across-eight-cities-under-pm-ebus-sewa/136463434",
+   "exam": {
+    "score": 6,
+    "why": "750 e‑buses under PM‑eBus Sewa, state scheme"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://auto.economictimes.indiatimes.com/news/commercial-vehicle/gujarat-plans-to-deploy-750-electric-buses-across-eight-cities-under-pm-ebus-sewa/136463434"
+    }
+   ],
+   "by": "groq",
+   "date": "2026-12-04"
   }
  ]
 }
