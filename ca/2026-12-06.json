@@ -1,0 +1,177 @@
+{
+ "date": "2026-12-06",
+ "items": [
+  {
+   "category": "gujarat",
+   "title_en": "Gujarat orders steps to fill 30 MLD water gap in Kutch",
+   "title_gu": "ગુજરાતે કચ્છમાં ૩૦ એમએલડી પાણીનો ખાડો ભરવા પગલાં લીધા",
+   "summary_en": "The state government told officials to act fast to supply the missing 30 million litres of drinking water in drought‑hit Kutch.",
+   "summary_gu": "રાજ્ય સરકારએ કચ્છમાં ખૂટતા ૩૦ મિલિયન લિટર પીવાના પાણી માટે તાત્કાલિક પગલાં લેવા કહ્યું.",
+   "facts": [
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "bridge 30 MLD drinking water gap",
+     "v_gu": "૩૦ એમએલડી પીવાના પાણીનો ખાડો ભરવો"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "Kutch district, Gujarat",
+     "v_gu": "કચ્છ, ગુજરાત"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "6 December 2026",
+     "v_gu": "૬ ડિસેમ્બર ૨૦૨૬"
+    },
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "Gujarat Chief Minister",
+     "v_gu": "ગુજરાત મુખ્યમંત્રી"
+    }
+   ],
+   "points_en": [
+    "The water shortage is due to severe drought.",
+    "The order aims to secure safe drinking water for residents.",
+    "Implementation will involve state water departments."
+   ],
+   "points_gu": [
+    "તિવ્ર સુકાની કારણે પાણીની કમી છે.",
+    "આદેશનું લક્ષ્ય રહેવાસીઓ માટે સુરક્ષિત પીવાનું પાણી સુનિશ્ચિત કરવું છે.",
+    "કાર્યાન્વયન રાજ્યની પાણી વિભાગો દ્વારા થશે."
+   ],
+   "context_en": "Gujarat's water department manages supply schemes; Kutch often faces drought conditions.",
+   "context_gu": "ગુજરાતનું પાણી વિભાગ પુરવઠા યોજનાઓ સંભાળે છે; કચ્છમાં વારંવાર સુકા પડતા હોય છે.",
+   "remember_en": "30 MLD gap in Kutch ordered to be filled on 6 Dec 2026.",
+   "remember_gu": "૬ ડિસેમ્બર ૨૦૨૬એ કચ્છમાં ૩૦ એમએલડી ખાડો ભરવાનો આદેશ.",
+   "why_en": "Shows government response to drought‑related water scarcity.",
+   "why_gu": "સુકા કારણે પાણીની કમી પર સરકારની પ્રતિક્રિયા દર્શાવે છે.",
+   "details_en": "On 6 December 2026, the Gujarat Chief Minister directed state officials to take immediate steps to close a 30 million litre daily drinking‑water shortfall in Kutch, a region suffering from severe drought. The order emphasizes rapid action by the water department to ensure safe water for households, aiming to prevent health risks and support agriculture. Specific measures were not detailed, but the focus is on bridging the supply gap quickly.",
+   "details_gu": "૬ ડિસેમ્બર ૨૦૨૬એ, ગુજરાત મુખ્યમંત્રીએ કચ્છમાં દરરોજ ૩૦ મિલિયન લિટર પીવાના પાણીની ખાડો ભરવા માટે તાત્કાલિક પગલાં લેવા રાજ્ય અધિકારીઓને આદેશ આપ્યો. કચ્છ તીવ્ર સુકાની સ્થિતિમાં છે. આ આદેશ પાણી વિભાગને ઝડપી કાર્ય કરવા અને ઘરેલુ ઉપયોગ માટે સુરક્ષિત પાણી સુનિશ્ચિત કરવા માટે છે, જેથી આરોગ્ય જોખમો અને કૃષિ પર અસર ન પડે. ખાસ પગલાં જણાવવામાં આવ્યા નથી, પરંતુ પુરવઠો જલદી પૂરું કરવા પર ભાર મૂકાયો છે.",
+   "mcq": {
+    "q_en": "What daily water shortfall did Gujarat order to be filled in Kutch on 6 December 2026?",
+    "q_gu": "૬ ડિસેમ્બર ૨૦૨૬એ ગુજરાતે કચ્છમાં કયા દૈનિક પાણીના ખાડો ભરવાનો આદેશ આપ્યો?",
+    "o_en": [
+     "10 MLD",
+     "20 MLD",
+     "30 MLD",
+     "40 MLD"
+    ],
+    "o_gu": [
+     "૧૦ એમએલડી",
+     "૨૦ એમએલડી",
+     "૩૦ એમએલડી",
+     "૪૦ એમએલડી"
+    ],
+    "a": 2,
+    "e_en": "The order was to bridge a 30 MLD drinking‑water gap.",
+    "e_gu": "આદેશ ૩૦ એમએલડી પીવાના પાણીનો ખાડો ભરવાનો હતો."
+   },
+   "id": "ca-gujarat-orders-steps-to-fill-30-mld-water-gap-in-kutch",
+   "source": "https://www.thehawk.in/news/states-and-uts/gujarat/gujarat-cm-orders-steps-to-bridge-30-mld-drinking-water-gap-in-drought-hit-kutch",
+   "exam": {
+    "score": 7,
+    "why": "CM orders steps to bridge water gap"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://www.thehawk.in/news/states-and-uts/gujarat/gujarat-cm-orders-steps-to-bridge-30-mld-drinking-water-gap-in-drought-hit-kutch"
+    }
+   ],
+   "by": "groq"
+  },
+  {
+   "category": "gujarat",
+   "title_en": "Gujarat to recruit about 3,000 doctors for public hospitals",
+   "title_gu": "ગુજરાત સરકાર ૩,૦૦૦ ડોક્ટરોની ભરતી કરશે",
+   "summary_en": "The state will hire roughly 3,000 MBBS doctors, specialists and super‑specialists for its hospitals and health centres.",
+   "summary_gu": "રાજ્ય તેના હોસ્પિટલ અને આરોગ્ય કેન્દ્રો માટે અંદાજે ૩,૦૦૦ ડોક્ટરો, સ્પેશિયાલિસ્ટ અને સુપર‑સ્પેશિયાલિસ્ટની ભરતી કરશે.",
+   "facts": [
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "Recruitment of ~3,000 doctors",
+     "v_gu": "લગભગ ૩,૦૦૦ ડોક્ટરોની ભરતી"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "Gujarat public hospitals, PHCs, CHCs",
+     "v_gu": "ગુજરાતની સરકારી હોસ્પિટલ, પ્રાથમિક અને સમુદાય આરોગ્ય કેન્દ્રો"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "Announcement expected in next few days",
+     "v_gu": "આગામી થોડા દિવસોમાં જાહેરાતની અપેક્ષા"
+    },
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "Gujarat government",
+     "v_gu": "ગુજરાત સરકાર"
+    },
+    {
+     "k_en": "Why",
+     "k_gu": "શા માટે",
+     "v_en": "To reduce severe doctor shortages",
+     "v_gu": "ડોક્ટર ખાલીપો ઘટાડવા માટે"
+    }
+   ],
+   "points_en": [
+    "Recruitment includes MBBS doctors, specialists and super‑specialists.",
+    "It aims to fill vacancies in primary and community health centres.",
+    "Selection was completed by Gujarat Public Service Commission."
+   ],
+   "points_gu": [
+    "ભરતીમાં એમબીબી ડોક્ટરો, સ્પેશિયાલિસ્ટ અને સુપર‑સ્પેશિયાલિસ્ટ સામેલ છે.",
+    "પ્રાથમિક અને સમુદાય આરોગ્ય કેન્દ્રોમાં ખાલીપો ભરવા માટે.",
+    "ગણતરી ગુજરાત જાહેર સેવા કમિશન દ્વારા પૂર્ણ થઈ."
+   ],
+   "context_en": "Gujarat Public Service Commission conducts recruitment for state government posts.",
+   "context_gu": "ગુજરાત જાહેર સેવા કમિશન રાજ્ય સરકારની નોકરીઓ માટે ભરતી કરે છે.",
+   "remember_en": "~3,000 doctors to be hired for Gujarat’s public health system.",
+   "remember_gu": "ગુજરાતની જાહેર આરોગ્ય વ્યવસ્થામાં ~૩,૦૦૦ ડોક્ટરોની ભરતી.",
+   "why_en": "Shows government action to address rural health staff gaps.",
+   "why_gu": "ગ્રામિણ આરોગ્ય સ્ટાફની ખાલીપો દૂર કરવા સરકારની કાર્યવાહી દર્શાવે છે.",
+   "details_en": "The Gujarat government has finished the selection process and will soon announce the hiring of about 3,000 doctors, including MBBS graduates, specialists and super‑specialists. The move targets primary health centres, community health centres and government hospitals, where vacancies have been high, especially for specialists. The Gujarat Public Service Commission completed the selection, but certificate verification delayed final appointments. The recruitment is expected to improve doctor availability in rural areas.",
+   "details_gu": "ગુજરાત સરકારએ પસંદગી પ્રક્રિયા પૂર્ણ કરી છે અને પ્રાથમિક આરોગ્ય કેન્દ્રો, સમુદાય આરોગ્ય કેન્દ્રો અને સરકારી હોસ્પિટલોમાં ખાલીપો ભરવા માટે લગભગ ૩,૦૦૦ ડોક્ટરો, એમબીબી, સ્પેશિયાલિસ્ટ અને સુપર‑સ્પેશિયાલિસ્ટની ભરતીની જાહેરાત કરવાના છે. ગુજરાત જાહેર સેવા કમિશને પસંદગી પૂર્ણ કરી, પરંતુ પ્રમાણપત્ર ચકાસણીને કારણે અંતિમ નિમણૂકમાં વિલંબ થયો. આ ભરતી ગ્રામિણ વિસ્તારોમાં ડોક્ટરની ઉપલબ્ધતા સુધારશે.",
+   "mcq": {
+    "q_en": "How many doctors does the Gujarat government plan to recruit for its public health facilities?",
+    "q_gu": "ગુજરાત સરકાર તેના જાહેર આરોગ્ય સુવિધાઓ માટે કેટલા ડોક્ટરોની ભરતી કરવાની યોજના બનાવી રહી છે?",
+    "o_en": [
+     "1,500",
+     "2,000",
+     "3,000",
+     "4,500"
+    ],
+    "o_gu": [
+     "૧,૫૦૦",
+     "૨,૦૦૦",
+     "૩,૦૦૦",
+     "૪,૫૦૦"
+    ],
+    "a": 2,
+    "e_en": "The plan is to recruit about 3,000 doctors.",
+    "e_gu": "યોજનામાં લગભગ ૩,૦૦૦ ડોક્ટરોની ભરતી છે."
+   },
+   "id": "ca-gujarat-to-recruit-about-3-000-doctors-for-public-hospitals",
+   "source": "https://medicaldialogues.in/news/health/doctors/gujarat-to-recruit-3000-doctors-for-government-hospitals-and-health-centres-184644",
+   "exam": {
+    "score": 7,
+    "why": "Recruit 3,000 doctors for govt hospitals"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://medicaldialogues.in/news/health/doctors/gujarat-to-recruit-3000-doctors-for-government-hospitals-and-health-centres-184644"
+    }
+   ],
+   "by": "groq"
+  }
+ ]
+}
