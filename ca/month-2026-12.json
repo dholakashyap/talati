@@ -5700,6 +5700,100 @@
    ],
    "by": "groq",
    "date": "2026-12-07"
+  },
+  {
+   "category": "schemes",
+   "title_en": "Delhi to drop electricity cap in Lakshmi Yojana",
+   "title_gu": "દિલ્લીમાં લક્ષ્મી યોજના માટે વીજ કૅપ હટાવાશે",
+   "summary_en": "The Delhi government plans to remove the 2,400‑unit electricity limit and make MLA/MP letters optional for the Lakshmi Yojana.",
+   "summary_gu": "દિલ્લી સરકાર લક્ષ્મી યોજનામાં ૨,૪૦૦ યુનિટ વીજ કૅપ હટાવશે અને એમએલએ/એમપી પત્રને વૈકલ્પિક બનાવશે.",
+   "facts": [
+    {
+     "k_en": "Scheme",
+     "k_gu": "યોજનાનું નામ",
+     "v_en": "Lakshmi Yojana",
+     "v_gu": "લક્ષ્મી યોજના"
+    },
+    {
+     "k_en": "Monthly assistance",
+     "k_gu": "માસિક સહાય",
+     "v_en": "₹2,500 per woman",
+     "v_gu": "પ્રતિ સ્ત્રી ₹૨,૫૦૦"
+    },
+    {
+     "k_en": "Current cap",
+     "k_gu": "વર્તમાન કૅપ",
+     "v_en": "2,400 units per year",
+     "v_gu": "વર્ષમાં ૨,૪૦૦ યુનિટ"
+    },
+    {
+     "k_en": "Proposed change",
+     "k_gu": "પ્રસ્તાવિત ફેરફાર",
+     "v_en": "Cap removal, MLA/MP letter optional",
+     "v_gu": "કૅપ હટાવવું, એમએલએ/એમપી પત્ર વૈકલ્પિક"
+    },
+    {
+     "k_en": "Department",
+     "k_gu": "મંત્રાલય",
+     "v_en": "Women and Child Development Department",
+     "v_gu": "મહિલા અને બાળ વિકાસ વિભાગ"
+    }
+   ],
+   "points_en": [
+    "The cap is hard to verify for renters.",
+    "High Court called the endorsement rule arbitrary.",
+    "Changes will be discussed in the Cabinet soon."
+   ],
+   "points_gu": [
+    "ભાડુઆત માટે કૅપ ચકાસવું મુશ્કેલ છે.",
+    "હાઇ કોર્ટએ પત્રની જરૂરિયાતને અનાવશ્યક ગણાવી.",
+    "ફેરફારો કેબિનેટમાં જલ્દી ચર્ચાશે."
+   ],
+   "context_en": "Lakshmi Yojana, launched on August 1, provides cash aid to low‑income women in Delhi.",
+   "context_gu": "લક્ષ્મી યોજના, ૧ ઓગસ્ટે શરૂ, દિલ્હી માં નીચા આવકવાળી સ્ત્રીઓને નાણાકીય સહાય આપે છે.",
+   "remember_en": "Lakshmi Yojana: ₹2,500 monthly, 2,400‑unit cap to be removed.",
+   "remember_gu": "લક્ષ્મી યોજના: માસિક ₹૨,૫૦૦, ૨,૪૦૦ યુનિટ કૅપ હટાવાશે.",
+   "why_en": "Exam may ask about scheme changes and eligibility rules.",
+   "why_gu": "પરીક્ષામાં યોજના બદલાવ અને પાત્રતા નિયમો પૂછાઈ શકે.",
+   "details_en": "The Delhi government, led by Chief Minister Rekha Gupta, is set to drop the 2,400‑unit annual electricity consumption cap for the Lakshmi Yojana. The Women and Child Development Department has sent a proposal to the Cabinet to also make the recommendation letter from a Member of Legislative Assembly or Member of Parliament optional. Officials say the electricity limit is hard to enforce, especially for women living in rented homes where bills are in the landlord’s name. The change follows a Delhi High Court observation that the mandatory endorsement was arbitrary and blocked eligible women.",
+   "details_gu": "દિલ્લી સરકાર, મુખ્યમંત્રી રેખા ગુપ્તા દ્વારા, લક્ષ્મી યોજનામાં ૨,૪૦૦ યુનિટની વાર્ષિક વીજ કૅપ હટાવવાનો વિચાર કરે છે. મહિલાઓ અને બાળ વિકાસ વિભાગે કેબિનેટને પ્રસ્તાવ મોકલ્યો છે કે એમએલએ અથવા એમપીનું પત્ર વૈકલ્પિક બનાવવામાં આવે. અધિકારીઓ કહે છે કે કૅપ ખાસ કરીને ભાડુઆત માટે અમલમાં મૂકવું મુશ્કેલ છે, કારણ કે બિલ માલિકના નામે હોય છે. આ બદલાવ હાઇ કોર્ટની ટિપ્પણી પછી આવ્યો છે કે ફરજિયાત પત્ર અનાવશ્યક અને સ્ત્રીઓને અવરોધિત કરે છે.",
+   "mcq": {
+    "q_en": "What change is the Delhi government proposing for the Lakshmi Yojana?",
+    "q_gu": "લક્ષ્મી યોજનામાં દિલ્હી સરકાર કયો ફેરફાર પ્રસ્તાવિત કરી રહી છે?",
+    "o_en": [
+     "Increase monthly aid to ₹3,000",
+     "Add a new age limit of 65 years",
+     "Remove the 2,400‑unit electricity cap and make MLA/MP letters optional",
+     "Require a college degree for applicants"
+    ],
+    "o_gu": [
+     "માસિક સહાયને ₹૩,૦૦૦ સુધી વધારવી",
+     "નવું વય મર્યાદા ૬૫ વર્ષ ઉમેરવી",
+     "૨,૪૦૦ યુનિટ વીજ કૅપ હટાવવું અને એમએલએ/એમપી પત્ર વૈકલ્પિક બનાવવું",
+     "અરજદારો માટે કોલેજ ડિગ્રી જરૂરી કરવી"
+    ],
+    "a": 2,
+    "e_en": "The proposal removes the electricity consumption limit and makes the endorsement letter optional.",
+    "e_gu": "પ્રસ્તાવમાં વીજ કૅપ હટાવવું અને પત્રને વૈકલ્પિક બનાવવું સામેલ છે."
+   },
+   "id": "ca-delhi-to-drop-electricity-cap-in-lakshmi-yojana",
+   "source": "https://www.ndtvprofit.com/india/delhi-s-lakshmi-yojana-scheme-will-govt-scrap-annual-electricity-consumption-cap-here-s-what-report-says-12428570",
+   "exam": {
+    "score": 6,
+    "why": "Delhi Lakshmi Yojana electricity cap proposal"
+   },
+   "sources": [
+    {
+     "name": "Google News: schemes, appointments, MoUs",
+     "url": "https://www.ndtvprofit.com/india/delhi-s-lakshmi-yojana-scheme-will-govt-scrap-annual-electricity-consumption-cap-here-s-what-report-says-12428570"
+    },
+    {
+     "name": "Google News: schemes, appointments, MoUs",
+     "url": "https://www.livemint.com/news/india/lakshmi-yojana-scheme-delhi-govt-likely-to-scrap-annual-electricity-consumption-cap-make-mp-mla-letter-an-option-11796619566244.html"
+    }
+   ],
+   "by": "groq",
+   "date": "2026-12-08"
   }
  ]
 }
