@@ -6146,6 +6146,270 @@
    ],
    "by": "groq",
    "date": "2026-12-08"
+  },
+  {
+   "category": "gujarat",
+   "title_en": "Gujarat secures extra 2 MAF Narmada water",
+   "title_gu": "ગુજરાતે નર્મદા પાણીનું વધારાનું 2 મિલિયન એક્રો-ફૂટ મેળવ્યું",
+   "summary_en": "The Gujarat government obtained an additional two million acre‑feet of Narmada water to cover a projected shortage.",
+   "summary_gu": "ગુજરાત સરકારને પ્રોજેક્ટેડ કમીને પૂરવા માટે નર્મદા પાણીનું વધારાનું બે મિલિયન એક્રો‑ફૂટ મળ્યું.",
+   "facts": [
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "Additional 2 MAF Narmada water",
+     "v_gu": "વધારાનું 2 મિલિયન એક્રો‑ફૂટ નર્મદા પાણી"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "9 December 2026",
+     "v_gu": "9 ડિસેમ્બર 2026"
+    },
+    {
+     "k_en": "Why",
+     "k_gu": "શા માટે",
+     "v_en": "To meet projected shortfall",
+     "v_gu": "પ્રોજેક્ટેડ કમીને પૂરવા માટે"
+    },
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "Gujarat government",
+     "v_gu": "ગુજરાત સરકાર"
+    }
+   ],
+   "points_en": [
+    "The water will be drawn from the Narmada river basin.",
+    "It aims to prevent water scarcity in the upcoming year.",
+    "The allocation is part of state water‑management plans."
+   ],
+   "points_gu": [
+    "પાણી નર્મદા નદીની બેસિનમાંથી લેવાશે.",
+    "આગામી વર્ષમાં પાણીની કમી અટકાવવા માટે છે.",
+    "આ વહેંચણી રાજ્યની પાણી વ્યવસ્થાપન યોજનાનો ભાગ છે."
+   ],
+   "context_en": "Narmada water is allocated to Gujarat by the central government under inter‑state water‑sharing agreements.",
+   "context_gu": "નર્મદા પાણી ગુજરાતને કેન્દ્ર સરકાર દ્વારા આંતર‑રાજ્ય પાણી વહેંચણી કરારો હેઠળ આપવામાં આવે છે.",
+   "remember_en": "2 MAF extra Narmada water for Gujarat, 9 Dec 2026.",
+   "remember_gu": "ગુજરાત માટે 2 મિલિયન એક્રો‑ફૂટ નર્મદા પાણી, 9 ડિસેમ્બર 2026.",
+   "why_en": "Exam may ask about water allocation figures and dates.",
+   "why_gu": "પરીક્ષામાં પાણી વહેંચણીની સંખ્યા અને તારીખો પૂછાઈ શકે છે.",
+   "details_en": "On 9 December 2026, the Gujarat government secured an extra two million acre‑feet of water from the Narmada river. This addition is intended to fill the gap projected in the state's water supply for the coming period. The move helps Gujarat avoid a shortfall and supports agricultural and domestic needs, aligning with its broader water‑management strategy.",
+   "details_gu": "9 ડિસેમ્બર 2026ને, ગુજરાત સરકારને નર્મદા નદીમાંથી વધારાનું બે મિલિયન એક્રો‑ફૂટ પાણી મળ્યું. આ ઉમેરો રાજ્યની આવનારી પાણીની કમીને પૂરવા માટે છે. આ પગલાથી કૃષિ અને ઘરેલુ જરૂરિયાતો પૂરી થાય છે અને રાજ્યની પાણી વ્યવસ્થાપન યોજનાને સમર્થન મળે છે.",
+   "mcq": {
+    "q_en": "How much additional Narmada water did Gujarat secure on 9 December 2026?",
+    "q_gu": "9 ડિસેમ્બર 2026ને ગુજરાતે નર્મદા પાણીનું કેટલું વધારાનું પ્રમાણ મેળવ્યું?",
+    "o_en": [
+     "1 MAF",
+     "2 MAF",
+     "3 MAF",
+     "4 MAF"
+    ],
+    "o_gu": [
+     "1 મિલિયન એક્રો‑ફૂટ",
+     "2 મિલિયન એક્રો‑ફૂટ",
+     "3 મિલિયન એક્રો‑ફૂટ",
+     "4 મિલિયન એક્રો‑ફૂટ"
+    ],
+    "a": 1,
+    "e_en": "The news states Gujarat secured an additional two million acre‑feet.",
+    "e_gu": "સમાચાર મુજબ ગુજરાતે વધારાનું બે મિલિયન એક્રો‑ફૂટ મેળવ્યું."
+   },
+   "id": "ca-gujarat-secures-extra-2-maf-narmada-water",
+   "source": "https://www.thehawk.in/news/states-and-uts/gujarat/gujarat-secures-additional-2-maf-narmada-water-to-meet-projected-shortfall",
+   "exam": {
+    "score": 6,
+    "why": "Additional 2 MAF Narmada water allocation"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://www.thehawk.in/news/states-and-uts/gujarat/gujarat-secures-additional-2-maf-narmada-water-to-meet-projected-shortfall"
+    }
+   ],
+   "by": "groq",
+   "date": "2026-12-08"
+  },
+  {
+   "category": "international",
+   "title_en": "India leads UN Water Conference delegation in Abu Dhabi",
+   "title_gu": "ભારતનું યુએન જળ કોન્ફરન્સ પ્રતિનિધિત્વ અબુ ધાબીમાં",
+   "summary_en": "Union Minister C. R. Patil headed India's team at the UN Water Conference 2026 in Abu Dhabi and met several foreign water ministers.",
+   "summary_gu": "કેન્દ્રીય મંત્રી સી. આર. પાટિલે 2026 ના યુએન જળ કોન્ફરન્સમાં અબુ ધાબીમાં ભારતનું પ્રતિનિધિત્વ કર્યું અને વિવિધ વિદેશી જળ મંત્રીઓ સાથે મુલાકાત લીધી.",
+   "facts": [
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "C. R. Patil",
+     "v_gu": "સી. આર. પાટિલ"
+    },
+    {
+     "k_en": "Post",
+     "k_gu": "પદ",
+     "v_en": "Union Minister, Ministry of Water Resources",
+     "v_gu": "કેન્દ્રીય મંત્રી, જળસંસાધન મંત્રાલય"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "Abu Dhabi, United Arab Emirates",
+     "v_gu": "અબુ ધાબી, યુનાઇટેડ અરબ એમિરેટ્સ"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "8 December 2026",
+     "v_gu": "8 ડિસેમ્બર 2026"
+    },
+    {
+     "k_en": "Theme",
+     "k_gu": "થીમ",
+     "v_en": "Strengthening river cities and beyond",
+     "v_gu": "નદી શહેરો અને તેના આગળને મજબૂત કરવું"
+    }
+   ],
+   "points_en": [
+    "Patil presented India's national statement on water security.",
+    "Bilateral talks were held with UAE, Netherlands, Nepal, Denmark, EU and Tanzania.",
+    "India reaffirmed its commitment to Sustainable Development Goal 6."
+   ],
+   "points_gu": [
+    "પાટિલે જળ સુરક્ષા પર ભારતનું રાષ્ટ્રીય નિવેદન રજૂ કર્યું.",
+    "યુએઈ, નેધરલેન્ડ, નેપાળ, ડેનમાર્ક, યુરોપિયન યુનિયન અને તંજાનિયા સાથે દ્વિપક્ષીય ચર્ચાઓ થઈ.",
+    "ભારતએ ટકાઉ વિકાસ લક્ષ્ય 6 માટેની પ્રતિબદ્ધતા પુનઃ પુષ્ટિ કરી."
+   ],
+   "context_en": "The United Nations Water Conference 2026 focuses on global water security and Sustainable Development Goal 6.",
+   "context_gu": "યુએન જળ કોન્ફરન્સ 2026 વૈશ્વિક જળ સુરક્ષા અને ટકાઉ વિકાસ લક્ષ્ય 6 પર કેન્દ્રિત છે.",
+   "remember_en": "Patil led India's team at UN Water Conference 2026 in Abu Dhabi.",
+   "remember_gu": "પાટિલે 2026 ના યુએન જળ કોન્ફરન્સમાં અબુ ધાબીમાં ભારતનું નેતૃત્વ કર્યું.",
+   "why_en": "Exam may ask about India's role in international water cooperation.",
+   "why_gu": "પરીક્ષામાં ભારતની આંતરરાષ્ટ્રીય જળ સહકારમાં ભૂમિકા પૂછાઈ શકે છે.",
+   "details_en": "Union Minister C. R. Patil headed the Indian delegation at the United Nations Water Conference held in Abu Dhabi on 8 December 2026. He delivered India's national statement, highlighting key water initiatives and the country's transformative journey in water conservation. Patil also attended a session titled \"Strengthening river cities and beyond: integrated solutions for water security and resilience\". During the conference he held bilateral meetings with the ministers of water and infrastructure from the United Arab Emirates, the Netherlands, Nepal, Denmark, the European Union and Tanzania, discussing cooperation and sharing experiences in sustainable water management. He also met members of the Indian community in the UAE. India's participation underscores its commitment to Sustainable Development Goal 6 – clean water and sanitation for all.",
+   "details_gu": "કેન્દ્રીય મંત્રી સી. આર. પાટિલે 8 ડિસેમ્બર 2026 ના યુએન જળ કોન્ફરન્સમાં અબુ ધાબીમાં ભારતીય પ્રતિનિધિમંડળનું નેતૃત્વ કર્યું. તેમણે ભારતનું રાષ્ટ્રીય નિવેદન રજૂ કર્યું, જેમાં મુખ્ય જળ પહેલો અને જળ સંરક્ષણમાં ભારતની પરિવર્તનકારી યાત્રા દર્શાવી. પાટિલે \"નદી શહેરો અને તેના આગળને મજબૂત કરવું: જળ સુરક્ષા અને સહનશીલતા માટે એકીકૃત ઉકેલ\" નામની સત્રમાં પણ ભાગ લીધો. કોન્ફરન્સ દરમિયાન તેમણે યુએઈ, નેધરલેન્ડ, નેપાળ, ડેનમાર્ક, યુરોપિયન યુનિયન અને તંજાનિયાના જળ અને ઢાંચા મંત્રીઓ સાથે દ્વિપક્ષીય ચર્ચાઓ કરી, ટકાઉ જળ વ્યવસ્થાપનમાં સહકાર અને અનુભવ વહેંચવાની વાત કરી. તેમણે યુએઈમાં ભારતીય સમુદાય સાથે પણ મુલાકાત લીધી. ભારતની ભાગીદારી ટકાઉ વિકાસ લક્ષ્ય 6 – સ્વચ્છ પાણી અને સ્વચ્છતા માટેની આંતરરાષ્ટ્રીય પ્રતિબદ્ધતા દર્શાવે છે.",
+   "mcq": {
+    "q_en": "Which Indian minister led the delegation at the UN Water Conference 2026 in Abu Dhabi?",
+    "q_gu": "યુએન જળ કોન્ફરન્સ 2026 માં અબુ ધાબીમાં ભારતનું પ્રતિનિધિત્વ કરનાર મંત્રી કોણ હતા?",
+    "o_en": [
+     "Rajnath Singh",
+     "Nirmala Sitharaman",
+     "C. R. Patil",
+     "Piyush Goyal"
+    ],
+    "o_gu": [
+     "રાજનાથ સિંહ",
+     "નર્મલા સિથારમન",
+     "સી. આર. પાટિલ",
+     "પિયુષ ગોયલ"
+    ],
+    "a": 2,
+    "e_en": "C. R. Patil was the Union Minister who headed the team.",
+    "e_gu": "સી. આર. પાટિલ જેઓ ટીમનું નેતૃત્વ કરતા હતા."
+   },
+   "id": "ca-india-leads-un-water-conference-delegation-in-abu-dhabi",
+   "source": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347258",
+   "exam": {
+    "score": 6,
+    "why": "Minister leads India at UN water conference"
+   },
+   "sources": [
+    {
+     "name": "PIB, Government of India",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347258"
+    }
+   ],
+   "by": "groq",
+   "date": "2026-12-08"
+  },
+  {
+   "category": "gujarat",
+   "title_en": "Land‑mark ceremony for Asia's first telecom manufacturing zone in Gwalior",
+   "title_gu": "ગ્વાલિયરમાં એશિયાનો પ્રથમ ટેલિકોમ મેન્યુફેક્ચરિંગ ઝોનનું ભૂમિપૂજન સમારંભ",
+   "summary_en": "On 24 December 2026, Union Home and Co‑operation Minister Amit Shah will attend the land‑pou​ning of the telecom manufacturing zone (TM‑Z) in Gwalior, Madhya Pradesh.",
+   "summary_gu": "૨૪ ડિસેમ્બર ૨૦૨૬એ, કેન્દ્રિય ઘર અને સહકાર મંત્રી અમિત શાહ ગ્વાલિયરમાં ટેલિકોમ મેન્યુફેક્ચરિંગ ઝોનનું ભૂમિપૂજન સમારંભમાં હાજર રહેશે.",
+   "facts": [
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "Amit Shah",
+     "v_gu": "અમિત શાહ"
+    },
+    {
+     "k_en": "Post",
+     "k_gu": "પદ",
+     "v_en": "Union Home and Co‑operation Minister",
+     "v_gu": "કેન્દ્રિય ઘર અને સહકાર મંત્રી"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "24 December 2026",
+     "v_gu": "૨૪ ડિસેમ્બર ૨૦૨૬"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "Gwalior, Madhya Pradesh",
+     "v_gu": "ગ્વાલિયર, મધ્ય પ્રદેશ"
+    },
+    {
+     "k_en": "Project",
+     "k_gu": "પ્રોજેક્ટ",
+     "v_en": "Asia's first telecom manufacturing zone (TM‑Z)",
+     "v_gu": "એશિયાનો પ્રથમ ટેલિકોમ મેન્યુફેક્ચરિંગ ઝોન (TM‑Z)"
+    }
+   ],
+   "points_en": [
+    "More than 25 companies will join the zone.",
+    "Investment commitments exceed ₹5,500 crore.",
+    "Potential to create over 20,000 jobs."
+   ],
+   "points_gu": [
+    "૨૫થી વધુ કંપનીઓ આ ઝોનમાં જોડાશે.",
+    "₹5,500 કરોડથી વધુ રોકાણની પ્રતિબદ્ધતા મળી છે.",
+    "૨૦,૦૦૦થી વધુ રોજગારીની શક્યતા."
+   ],
+   "context_en": "The Ministry of Communications oversees telecom manufacturing; Gwalior is in central India.",
+   "context_gu": "મંત્રાલય ઓફ કમ્યુનિકેશન્સ ટેલિકોમ મેન્યુફેક્ચરિંગનું નિરીક્ષણ કરે છે; ગ્વાલિયર મધ્ય ભારતમાં આવેલો છે.",
+   "remember_en": "Amit Shah will attend the TM‑Z land‑pou​ning on 24 Dec 2026.",
+   "remember_gu": "અમિત શાહ ૨૪ ડિસેમ્બર ૨૦૨૬એ TM‑Zનું ભૂમિપૂજન કરશે.",
+   "why_en": "Exam may ask about the minister, date, and purpose of the telecom zone.",
+   "why_gu": "પરીક્ષામાં મંત્રી, તારીખ અને ટેલિકોમ ઝોનના હેતુ વિશે પ્રશ્નો આવી શકે છે.",
+   "details_en": "The land‑pou​ning ceremony for the telecom manufacturing zone (TM‑Z) will be held in Gwalior on 24 December 2026. Union Home and Co‑operation Minister Amit Shah will attend after accepting an invitation from Union Communications Minister Jyotiraditya Sindhia. The project aims to turn Gwalior into a major telecom manufacturing hub, with more than 25 companies expected to participate. Investor meetings have secured commitments of over ₹5,500 crore, which could generate more than 20,000 jobs and reduce dependence on imported telecom equipment.",
+   "details_gu": "ગ્વાલિયરમાં ૨૪ ડિસેમ્બર ૨૦૨૬એ ટેલિકોમ મેન્યુફેક્ચરિંગ ઝોન (TM‑Z)નું ભૂમિપૂજન સમારંભ થશે. કેન્દ્રિય ઘર અને સહકાર મંત્રી અમિત શાહ યુનિયન કમ્યુનિકેશન્સ મંત્રી જયોતિરાદિત્ય સિંધીયાની આમંત્રણ સ્વીકારીને હાજર રહેશે. આ પ્રોજેક્ટ ગ્વાલિયરને મુખ્ય ટેલિકોમ મેન્યુફેક્ચરિંગ કેન્દ્ર બનાવવા માટે છે, જેમાં ૨૫થી વધુ કંપનીઓ ભાગ લેશે. રોકાણકારો દ્વારા ₹5,500 કરોડથી વધુની પ્રતિબદ્ધતા મળી છે, જે ૨૦,૦૦૦થી વધુ નોકરીઓ સર્જી શકે છે અને આયાતિત ટેલિકોમ ઉપકરણો પર નિર્ભરતા ઘટાડશે.",
+   "mcq": {
+    "q_en": "Which Union minister will attend the land‑pou​ning of the telecom manufacturing zone in Gwalior on 24 December 2026?",
+    "q_gu": "ગ્વાલિયરમાં ૨૪ ડિસેમ્બર ૨૦૨૬એ ટેલિકોમ મેન્યુફેક્ચરિંગ ઝોનનું ભૂમિપૂજન સમારંભમાં કયો કેન્દ્રિય મંત્રી હાજર રહેશે?",
+    "o_en": [
+     "Union Communications Minister Jyotiraditya Sindhia",
+     "Union Home and Co‑operation Minister Amit Shah",
+     "Union Finance Minister Nirmala Sitharaman",
+     "Union Minister of State for Electronics Piyush Goyal"
+    ],
+    "o_gu": [
+     "યુનિયન કમ્યુનિકેશન્સ મંત્રી જયોતિરાદિત્ય સિંધીયા",
+     "કેન્દ્રિય ઘર અને સહકાર મંત્રી અમિત શાહ",
+     "કેન્દ્રિય નાણાં મંત્રી નિર્મલા સિતારમન",
+     "ઇલેક્ટ્રોનિક્સ રાજ્ય મંત્રી પિયુષ ગોયલ"
+    ],
+    "a": 1,
+    "e_en": "Amit Shah, the Union Home and Co‑operation Minister, will attend.",
+    "e_gu": "અમિત શાહ, કેન્દ્રિય ઘર અને સહકાર મંત્રી, હાજર રહેશે."
+   },
+   "id": "ca-land-mark-ceremony-for-asia-s-first-telecom-manufacturing-zo",
+   "source": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347277",
+   "exam": {
+    "score": 6,
+    "why": "Amit Shah at telecom manufacturing land ceremony"
+   },
+   "sources": [
+    {
+     "name": "PIB, Government of India",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347277"
+    }
+   ],
+   "by": "groq",
+   "date": "2026-12-08"
   }
  ]
 }
