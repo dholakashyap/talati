@@ -6410,6 +6410,266 @@
    ],
    "by": "groq",
    "date": "2026-12-08"
+  },
+  {
+   "category": "schemes",
+   "title_en": "Gujarat CM urges support for Nasha Mukt Bharat Abhiyan at BharatKool event",
+   "title_gu": "ગુજરાતી મુખ્યમંત્રીએ ભારતકૂલ કાર્યક્રમમાં નશા મુક્ત ભારત અભિયાન માટે આહ્વાન કર્યું",
+   "summary_en": "The Gujarat chief minister appealed for the Nasha Mukt Bharat Abhiyan during the BharatKool Chapter‑3 program.",
+   "summary_gu": "ગુજરાતી મુખ્યમંત્રીએ ભારતકૂલ અધ્યાય‑૩ કાર્યક્રમમાં નશા મુક્ત ભારત અભિયાન માટે આહ્વાન કર્યું.",
+   "facts": [
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "Gujarat chief minister",
+     "v_gu": "ગુજરાતી મુખ્યમંત્રી"
+    },
+    {
+     "k_en": "Post",
+     "k_gu": "પદ",
+     "v_en": "Chief Minister of Gujarat",
+     "v_gu": "ગુજરાતનું મુખ્યમંત્રી"
+    },
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "Nasha Mukt Bharat Abhiyan (Drug‑free India campaign)",
+     "v_gu": "નશા મુક્ત ભારત અભિયાન"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "BharatKool Chapter‑3 event",
+     "v_gu": "ભારતકૂલ અધ્યાય‑૩ કાર્યક્રમ"
+    }
+   ],
+   "points_en": [],
+   "points_gu": [],
+   "context_en": "Nasha Mukt Bharat Abhiyan is a national campaign to eliminate drug abuse, launched by the Government of India.",
+   "context_gu": "નશા મુક્ત ભારત અભિયાન ભારત સરકાર દ્વારા નશા મુક્ત સમાજ માટે શરૂ કરાયેલ રાષ્ટ્રીય અભિયાન છે.",
+   "remember_en": "Gujarat CM urged Nasha Mukt Bharat Abhiyan at BharatKool.",
+   "remember_gu": "ગુજરાતી મુખ્યમંત્રીએ ભારતકૂલમાં નશા મુક્ત ભારત અભિયાન માટે આહ્વાન કર્યું.",
+   "why_en": "Shows state leadership promoting a central anti‑drug scheme.",
+   "why_gu": "રાજ્યની નેતૃત્વ દ્વારા કેન્દ્રિય નશા વિરોધી યોજના પ્રોત્સાહિત થાય છે.",
+   "details_en": "",
+   "details_gu": "",
+   "mcq": {
+    "q_en": "Which campaign did the Gujarat chief minister promote at the BharatKool Chapter‑3 event?",
+    "q_gu": "ભારતકૂલ અધ્યાય‑૩ કાર્યક્રમમાં ગુજરાતીના મુખ્યમંત્રીએ કયા અભિયાનને પ્રોત્સાહિત કર્યું?",
+    "o_en": [
+     "Swachh Bharat Abhiyan",
+     "Nasha Mukt Bharat Abhiyan",
+     "Digital India",
+     "Make in India"
+    ],
+    "o_gu": [
+     "સ્વચ્છ ભારત અભિયાન",
+     "નશા મુક્ત ભારત અભિયાન",
+     "ડિજિટલ ઈન્ડિયા",
+     "મેક ઇન ઈન્ડિયા"
+    ],
+    "a": 1,
+    "e_en": "The CM called for the Nasha Mukt Bharat Abhiyan.",
+    "e_gu": "મુખ્યમંત્રીએ નશા મુક્ત ભારત અભિયાન માટે આહ્વાન કર્યું."
+   },
+   "id": "ca-gujarat-cm-urges-support-for-nasha-mukt-bharat-abhiyan-at-bh",
+   "source": "https://cmogujarat.gov.in/en/latest-news/gujarat-cm-bharatkool-chapter-3-nasha-mukt-bharat-abhiyan",
+   "exam": {
+    "score": 7,
+    "why": "Nasha Mukt Bharat campaign"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://cmogujarat.gov.in/en/latest-news/gujarat-cm-bharatkool-chapter-3-nasha-mukt-bharat-abhiyan"
+    },
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://cmogujarat.gov.in/en/news-clip/nasha-mukt-bharat-abhiyaan-bharatkool-adhyay-3-gujarat-cm"
+    }
+   ],
+   "by": "groq",
+   "date": "2026-12-09"
+  },
+  {
+   "category": "gujarat",
+   "title_en": "Gujarat CM urges students to learn AI skills",
+   "title_gu": "ગુજરાતી મુખ્યમંત્રીએ વિદ્યાર્થીઓને એ.આઈ. કૌશલ્યો શીખવા કહ્યું",
+   "summary_en": "Chief Minister Bhupendra Patel said students should study artificial intelligence alongside regular subjects at a school inauguration.",
+   "summary_gu": "મુખ્યમંત્રી ભુપેન્દ્ર પટેલે સ્કૂલનું ઉદ્ઘાટન કરતા વિદ્યાર્થીઓએ સામાન્ય વિષયો સાથે કૃત્રિમ બુદ્ધિમત્તા (AI) શીખવી જોઈએ એમ કહ્યું.",
+   "facts": [
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "Bhupendra Patel",
+     "v_gu": "ભુપેન્દ્ર પટેલ"
+    },
+    {
+     "k_en": "Post",
+     "k_gu": "પદ",
+     "v_en": "Chief Minister of Gujarat",
+     "v_gu": "ગુજરાતના મુખ્યમંત્રી"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "09 Dec 2026",
+     "v_gu": "09 ડિસેમ્બર 2026"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "K.M.P. International School, Isanpur (Mota), Ahmedabad",
+     "v_gu": "K.M.P. ઇન્ટરનેશનલ સ્કૂલ, ઇસનપુર (મોટા), અમદાવાદ"
+    },
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "Students must learn AI alongside academics",
+     "v_gu": "વિદ્યાર્થીઓએ શૈક્ષણિક પાઠ્યક્રમ સાથે AI શીખવું જોઈએ"
+    }
+   ],
+   "points_en": [
+    "Patel highlighted the need for modern technology skills.",
+    "He linked AI learning to Indian cultural values.",
+    "The call aligns with National Education Policy 2020."
+   ],
+   "points_gu": [
+    "પટેલે આધુનિક ટેકનોલોજી કૌશલ્યોની જરૂરિયાત પર ભાર મૂક્યો.",
+    "તેમણે AI શીખવામાં ભારતીય સાંસ્કૃતિક મૂલ્યોનું મહત્વ દર્શાવ્યું.",
+    "આ આહ્વાન નેશનલ એજ્યુકેશન પોલિસી 2020 સાથે સુસંગત છે."
+   ],
+   "context_en": "The Chief Minister is the head of Gujarat state government; the National Education Policy 2020 promotes skill‑based learning.",
+   "context_gu": "મુખ્યમંત્રી ગુજરાત રાજ્ય સરકારનું વડા છે; નેશનલ એજ્યુકેશન પોલિસી 2020 કૌશલ્ય આધારિત શિક્ષણને પ્રોત્સાહિત કરે છે.",
+   "remember_en": "Bhupendra Patel urged AI learning at K.M.P. International School.",
+   "remember_gu": "ભુપેન્દ્ર પટેલે K.M.P. ઇન્ટરનેશનલ સ્કૂલમાં AI શીખવાનું આહ્વાન કર્યું.",
+   "why_en": "Exam may ask about Gujarat's education push and AI emphasis.",
+   "why_gu": "પરીક્ષામાં ગુજરાતની શિક્ષણ પહેલ અને AI પર ભાર વિશે પ્રશ્નો આવી શકે.",
+   "details_en": "On 9 December 2026, Gujarat Chief Minister Bhupendra Patel spoke at the inauguration of the new K.M.P. International School campus in Isanpur (Mota), Ahmedabad. He told the gathering that students should acquire skills in emerging technologies such as artificial intelligence (AI) together with regular academic subjects. Patel emphasized that learning AI must be balanced with Indian cultural values and guidance from teachers. He linked his remarks to the National Education Policy 2020, which calls for greater focus on technology and skill development in schools.",
+   "details_gu": "9 ડિસેમ્બર 2026 ના રોજ, ગુજરાતના મુખ્યમંત્રી ભુપેન્દ્ર પટેલએ ઇસનપુર (મોટા), અમદાવાદમાં નવા K.M.P. ઇન્ટરનેશનલ સ્કૂલ કેમ્પસનું ઉદ્ઘાટન કર્યું. તેમણે હાજર લોકોને કહ્યું કે વિદ્યાર્થીઓએ કૃત્રિમ બુદ્ધિમત્તા (AI) જેવી નવીન ટેકનોલોજી કૌશલ્યોને સામાન્ય શૈક્ષણિક વિષયો સાથે મેળવવા જોઈએ. પટેલે AI શીખવામાં ભારતીય સાંસ્કૃતિક મૂલ્યો અને શિક્ષકોની માર્ગદર્શિકા મહત્વપૂર્ણ છે એમ ભાર મૂક્યો. તેમની વાતો નેશનલ એજ્યુકેશન પોલિસી 2020 સાથે સુસંગત છે, જે શાળાઓમાં ટેકનોલોજી અને કૌશલ્ય વિકાસ પર વધુ ધ્યાન આપે છે.",
+   "mcq": {
+    "q_en": "Which Gujarat leader said students should learn AI alongside regular subjects on 9 Dec 2026?",
+    "q_gu": "9 ડિસેમ્બર 2026 ના રોજ કયા ગુજરાતના નેતાએ વિદ્યાર્થીઓએ સામાન્ય વિષયો સાથે AI શીખવું જોઈએ એમ કહ્યું?",
+    "o_en": [
+     "Vijay Rupani",
+     "Bhupendra Patel",
+     "Madhav Singh Solanki",
+     "Anandiben Patel"
+    ],
+    "o_gu": [
+     "વિજય રૂપાણી",
+     "ભુપેન્દ્ર પટેલ",
+     "માધવ સિંહ સોલંકી",
+     "આનંદીબેન પટેલ"
+    ],
+    "a": 1,
+    "e_en": "Bhupendra Patel, the Chief Minister, made the statement.",
+    "e_gu": "ભુપેન્દ્ર પટેલ, મુખ્યમંત્રી, એ નિવેદન આપ્યું."
+   },
+   "id": "ca-gujarat-cm-urges-students-to-learn-ai-skills",
+   "source": "https://education.economictimes.indiatimes.com/news/industry/students-must-learn-ai-alongside-academic-education-gujarat-cm-bhupendra-patel/136568473",
+   "exam": {
+    "score": 7,
+    "why": "AI learning directive"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://education.economictimes.indiatimes.com/news/industry/students-must-learn-ai-alongside-academic-education-gujarat-cm-bhupendra-patel/136568473"
+    }
+   ],
+   "by": "groq",
+   "date": "2026-12-09"
+  },
+  {
+   "category": "schemes",
+   "title_en": "87 New ‘Mera Yuva Bharat’ District Offices Inaugurated",
+   "title_gu": "87 નવા ‘મેરા યુવા ભારત’ જિલ્લા કચેરીઓનું ઉદ્ઘાટન",
+   "summary_en": "Union Minister Dr. Mansukh Mandaviya opened 87 new district offices of Mera Yuva Bharat on 9 December 2026 in 18 states, including Gujarat.",
+   "summary_gu": "કેન્દ્રિય મંત્રી ડૉ. મનસુખ મંડવિયા 9 ડિસેમ્બર 2026 ના રોજ ગુજરાત સહિત 18 રાજ્યોમાં 87 નવી ‘મેરા યુવા ભારત’ જિલ્લા કચેરીઓનું ઉદ્ઘાટન કર્યું.",
+   "facts": [
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "Dr. Mansukh Mandaviya",
+     "v_gu": "ડૉ. મનસુખ મંડવિયા"
+    },
+    {
+     "k_en": "Post",
+     "k_gu": "પદ",
+     "v_en": "Union Minister for Youth Affairs and Sports",
+     "v_gu": "કેન્દ્રિય યુવા કાર્ય અને રમતગમત મંત્રી"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "9 December 2026",
+     "v_gu": "9 ડિસેમ્બર 2026"
+    },
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "Inauguration of 87 district offices",
+     "v_gu": "87 જિલ્લા કચેરીઓનું ઉદ્ઘાટન"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "18 states and UTs, including Gujarat",
+     "v_gu": "18 રાજ્યો અને યુ.ટી., જેમાં ગુજરાત"
+    }
+   ],
+   "points_en": [
+    "First phase of a plan for 163 district offices.",
+    "60 offices will operate from district collectorate premises.",
+    "Goal is to strengthen youth outreach at district level."
+   ],
+   "points_gu": [
+    "163 કચેરીઓની યોજનાનો પ્રથમ તબક્કો.",
+    "60 કચેરીઓ જિલ્લા કલેક્શનેટમાં કામ કરશે.",
+    "જિલ્લા સ્તરે યુવાનો સુધી પહોંચ વધારવી."
+   ],
+   "context_en": "Mera Yuva Bharat is an autonomous body under the Ministry of Youth Affairs and Sports, launched to engage youth in nation‑building.",
+   "context_gu": "મેરા યુવા ભારત યુવા કાર્ય અને રમતગમત મંત્રાલય હેઠળનું સ્વાયત્ત સંગઠન છે, જે યુવાનોને રાષ્ટ્ર નિર્માણમાં જોડે છે.",
+   "remember_en": "9 Dec 2026 – 87 new district offices opened.",
+   "remember_gu": "9 ડિસેમ્બર 2026 – 87 નવી કચેરીઓનું ઉદ્ઘાટન.",
+   "why_en": "Exam may ask about the scheme’s expansion and ministerial role.",
+   "why_gu": "પરીક્ષામાં યોજનાની વિસ્તરણ અને મંત્રાલયની ભૂમિકા પૂછાઈ શકે.",
+   "details_en": "On 9 December 2026, Union Minister Dr. Mansukh Mandaviya inaugurated 87 new district offices of the Mera Yuva Bharat programme in 18 states and union territories, including Gujarat. This marks the first phase of a plan to set up 163 offices nationwide. Sixty of the new offices will operate from space provided in district collectorate complexes, enhancing coordination between the programme and local administration and expanding youth outreach at the district level.",
+   "details_gu": "9 ડિસેમ્બર 2026 ના રોજ કેન્દ્રિય મંત્રી ડૉ. મનસુખ મંડવિયાએ 18 રાજ્યો અને યુ.ટી., જેમાં ગુજરાત પણ સામેલ છે,માં 87 નવી ‘મેરા યુવા ભારત’ કચેરીઓનું ઉદ્ઘાટન કર્યું. આ 163 કચેરીઓની યોજનાનો પ્રથમ તબક્કો છે. નવી કચેરીઓમાંથી 60 કચેરીઓ જિલ્લા કલેક્શનેટમાં ઉપલબ્ધ જગ્યા ઉપયોગ કરશે, જે કાર્યક્રમ અને સ્થાનિક પ્રશાસન વચ્ચે સહકાર મજબૂત કરે છે અને જિલ્લાકીય સ્તરે યુવાનો સુધી પહોંચ વધારશે.",
+   "mcq": {
+    "q_en": "Which minister inaugurated the 87 new Mera Yuva Bharat district offices on 9 December 2026?",
+    "q_gu": "9 ડિસેમ્બર 2026 ના રોજ 87 નવી મેરા યુવા ભારત કચેરીઓનું ઉદ્ઘાટન કયા મંત્રીએ કર્યું?",
+    "o_en": [
+     "Dr. Mansukh Mandaviya",
+     "Dr. Harsh Vardhan",
+     "Dr. Rajesh Kumar",
+     "Dr. S. Jaishankar"
+    ],
+    "o_gu": [
+     "ડૉ. મનસુખ મંડવિયા",
+     "ડૉ. હર્ષ વર્ધન",
+     "ડૉ. રાજેશ કુમાર",
+     "ડૉ. એસ. જયશંકર"
+    ],
+    "a": 0,
+    "e_en": "The inauguration was done by Union Minister Dr. Mansukh Mandaviya.",
+    "e_gu": "ઉદ્ઘાટન કેન્દ્રિય મંત્રી ડૉ. મનસુખ મંડવિયાએ કર્યું."
+   },
+   "id": "ca-87-new-mera-yuva-bharat-district-offices-inaugurated",
+   "source": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347265",
+   "exam": {
+    "score": 6,
+    "why": "Maa Bharat district offices launch"
+   },
+   "sources": [
+    {
+     "name": "PIB, Government of India",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347265"
+    }
+   ],
+   "by": "groq",
+   "date": "2026-12-09"
   }
  ]
 }
