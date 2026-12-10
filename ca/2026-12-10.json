@@ -1,0 +1,361 @@
+{
+ "date": "2026-12-10",
+ "items": [
+  {
+   "category": "appointments",
+   "title_en": "Rohan Bopanna named India Davis Cup captain",
+   "title_gu": "રોહન બોપન્ના ભારત ડેવિસ કપ કૅપ્ટન બન્યા",
+   "summary_en": "Rohan Bopanna will lead India’s Davis Cup team, replacing Rohit Rajpal.",
+   "summary_gu": "રોહન બોપન્ના ભારતની ડેવિસ કપ ટીમનું નેતૃત્વ કરશે, રોહિત રાજપાલને બદલે.",
+   "facts": [
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "Rohan Bopanna",
+     "v_gu": "રોહન બોપન્ના"
+    },
+    {
+     "k_en": "Post",
+     "k_gu": "પદ",
+     "v_en": "India Davis Cup captain",
+     "v_gu": "ભારત ડેવિસ કપ કૅપ્ટન"
+    },
+    {
+     "k_en": "Previous post holder",
+     "k_gu": "પહેલાનો પદધારી",
+     "v_en": "Rohit Rajpal",
+     "v_gu": "રોહિત રાજપાલ"
+    },
+    {
+     "k_en": "Appointment announced",
+     "k_gu": "નિયુક્તિની જાહેરાત",
+     "v_en": "December 9, 2026",
+     "v_gu": "9 ડિસેમ્બર 2026"
+    },
+    {
+     "k_en": "Next tie opponent",
+     "k_gu": "આગામી મેચનો વિરોધી",
+     "v_en": "Canada, February 2027",
+     "v_gu": "કેનેડા, ફેબ્રુઆરી 2027"
+    }
+   ],
+   "points_en": [
+    "Bopanna is a two‑time Grand Slam doubles champion.",
+    "He played his last Davis Cup match in September 2023.",
+    "India will host the qualifier against Canada."
+   ],
+   "points_gu": [
+    "બોપન્ના બે વખત ગ્રાન્ડ સ્લેમ ડબલ્સ ચેમ્પિયન છે.",
+    "તેણે સપ્ટેમ્બર 2023માં છેલ્લો ડેવિસ કપ મેચ રમ્યો હતો.",
+    "ભારત કેનેડા સામે ક્વોલિફાયરનું આયોજન કરશે."
+   ],
+   "context_en": "All India Tennis Association (AITA) governs tennis in India; Davis Cup is the premier men’s team competition.",
+   "context_gu": "ઓલ ઇન્ડિયા ટેનિસ એસોસિયેશન (AITA) ભારતનું ટેનિસ શાસન કરે છે; ડેવિસ કપ પુરુષોનું મુખ્ય ટીમ સ્પર્ધા છે.",
+   "remember_en": "Bopanna replaces Rajpal as Davis Cup captain in Dec 2026.",
+   "remember_gu": "બોપન્ના ડિસેમ્બર 2026માં રાજપાલને બદલે ડેવિસ કપ કૅપ્ટન બને છે.",
+   "why_en": "Captains influence team strategy and morale for upcoming ties.",
+   "why_gu": "કૅપ્ટન ટીમની રણનીતિ અને મનોબળને અસર કરે છે.",
+   "details_en": "The All India Tennis Association’s interim Executive Committee announced on December 9, 2026 that Rohan Bopanna, a 46‑year‑old two‑time Grand Slam doubles champion, will succeed Rohit Rajpal as India’s Davis Cup captain. Bopanna, who has a 13‑10 Davis Cup doubles record and played his last match for India in September 2023, expressed excitement to lead the team. India’s next Davis Cup tie will be the Qualifiers round one against Canada at home in February 2027.",
+   "details_gu": "ઓલ ઇન્ડિયા ટેનિસ એસોસિયેશનની ઇન્ટરિમ એક્ઝિક્યુટિવ કમિટી દ્વારા 9 ડિસેમ્બર 2026એ જાહેરાત કરવામાં આવી કે 46 વર્ષીય બે વખત ગ્રાન્ડ સ્લેમ ડબલ્સ ચેમ્પિયન રોહન બોપન્ના, 13‑10 ડેવિસ કપ ડબલ્સ રેકોર્ડ ધરાવતા, રોહિત રાજપાલને બદલે ભારતના ડેવિસ કપ કૅપ્ટન બનશે. બોપન્ના, જેમણે સપ્ટેમ્બર 2023માં ભારત માટે છેલ્લો મેચ રમ્યો, ટીમને નેતૃત્વ આપવાની ઉત્સુકતા વ્યક્ત કરી. ભારતનું આગામી ક્વોલિફાયર રાઉન્ડ‑વન કેનેડા સામે ફેબ્રુઆરી 2027માં ઘરેથી રમાશે.",
+   "mcq": {
+    "q_en": "Who was appointed India’s Davis Cup captain in December 2026?",
+    "q_gu": "ડિસેમ્બર 2026માં ભારતના ડેવિસ કપ કૅપ્ટન તરીકે કોણને નિમવામાં આવ્યા?",
+    "o_en": [
+     "Rohit Rajpal",
+     "Mahesh Bhupathi",
+     "Rohan Bopanna",
+     "Leander Paes"
+    ],
+    "o_gu": [
+     "રોહિત રાજપાલ",
+     "મહેશ ભુપતી",
+     "રોહન બોપન્ના",
+     "લિયન્ડર પેસ"
+    ],
+    "a": 2,
+    "e_en": "Rohan Bopanna was named captain.",
+    "e_gu": "રોહન બોપન્ના કૅપ્ટન તરીકે નિમાયા હતા."
+   },
+   "id": "ca-rohan-bopanna-named-india-davis-cup-captain",
+   "source": "https://sportstar.thehindu.com/tennis/rohan-bopanna-india-davis-cup-captain-replaces-rohit-rajpal-aita-news/article71795403.ece",
+   "exam": {
+    "score": 7,
+    "why": "Davis Cup captain appointment"
+   },
+   "sources": [
+    {
+     "name": "Sportstar",
+     "url": "https://sportstar.thehindu.com/tennis/rohan-bopanna-india-davis-cup-captain-replaces-rohit-rajpal-aita-news/article71795403.ece"
+    }
+   ],
+   "by": "groq"
+  },
+  {
+   "category": "gujarat",
+   "title_en": "Gujarat signs 21 MoUs for Rs 27,600 crore investments",
+   "title_gu": "ગુજરાતે 21 એમઓયુઓ પર 27,600 કરોડ રોકાણો માટે સહી કરી",
+   "summary_en": "The state signed 21 memorandums of understanding worth Rs 27,600 crore, creating about 29,000 jobs.",
+   "summary_gu": "રાજ્યએ 21 સ્મરણપત્રો પર 27,600 કરોડ રૂપિયાની સહી કરી, જે લગભગ 29,000 નોકરીઓ પેદા કરશે.",
+   "facts": [
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "21 MoUs signed",
+     "v_gu": "21 સ્મરણપત્રો પર સહી"
+    },
+    {
+     "k_en": "Amount",
+     "k_gu": "રકમ",
+     "v_en": "Rs 27,600 crore",
+     "v_gu": "27,600 કરોડ રૂપિયા"
+    },
+    {
+     "k_en": "Jobs",
+     "k_gu": "નોકરીઓ",
+     "v_en": "≈ 29,000 jobs",
+     "v_gu": "લગભગ 29,000 નોકરીઓ"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "December 9, 2026",
+     "v_gu": "9 ડિસેમ્બર 2026"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "Gandhinagar, Gujarat",
+     "v_gu": "ગાંધીનગર, ગુજરાત"
+    }
+   ],
+   "points_en": [
+    "Investments cover semiconductors, GCCs, space tech, textiles, biotech, rare‑earth magnets.",
+    "MeitY MoU adds 34 AI Data Labs at ITIs and polytechnics.",
+    "Summit 11 will be held Jan 10‑12 2027 in Gandhinagar."
+   ],
+   "points_gu": [
+    "રોકાણો સેમિકન્ડક્ટર, જીસીસી, અવકાશ ટેક, કાપડ, બાયોટેક, દુર્લભ પદાર્થો સુધી છે.",
+    "મંત્રાલય ઓફ ઇલેક્ટ્રોનિક્સ અને માહિતી ટેકનોલોજી (MeitY) 34 AI ડેટા લેબ્સ માટે સ્મરણપત્ર સહી કરે છે.",
+    "11મો વૈબ્રન્ટ ગુજરાત સમિટ 10‑12 જાન્યુઆરી 2027માં ગાંધીનગરમાં થશે."
+   ],
+   "context_en": "Vibrant Gujarat Global Summit is a biennial investors' meet held in Gujarat.",
+   "context_gu": "વૈબ્રન્ટ ગુજરાત ગ્લોબલ સમિટ ગુજરાતમાં દર બે વર્ષમાં યોજાતો રોકાણકારોનો મેલો છે.",
+   "remember_en": "21 MoUs, Rs 27,600 crore, 29,000 jobs, Dec 9 2026.",
+   "remember_gu": "21 સ્મરણપત્રો, 27,600 કરોડ રૂપિયા, 29,000 નોકરીઓ, 9 ડિસેમ્બર 2026.",
+   "why_en": "Shows Gujarat’s push for high‑tech investment before the 2027 summit.",
+   "why_gu": "2027 સમિટ પહેલાં ગુજરાતની હાઈ‑ટેક રોકાણની કોશિશ દર્શાવે છે.",
+   "details_en": "On December 9, 2026, the Gujarat government signed 21 memorandums of understanding in Gandhinagar, with Chief Minister Bhupendra Patel and Deputy Chief Minister Harsh Sanghavi present. The MoUs total Rs 27,600 crore and are expected to generate about 29,000 jobs. Sectors include semiconductors, Global Capability Centres, space technology, textiles, biotechnology and rare‑earth permanent magnets. The Union Ministry of Electronics and Information Technology also signed an MoU to set up 34 artificial intelligence data labs at industrial training institutes and polytechnics, plus a Centre of Excellence. Two MoUs worth Rs 1,100 crore were signed by the Industries and Mines Department for textiles and magnet manufacturing. These agreements aim to boost Gujarat’s industrial ecosystem ahead of the 11th Vibrant Gujarat Global Summit scheduled for January 10‑12, 2027.",
+   "details_gu": "9 ડિસેમ્બર 2026ને, ગુજરાત સરકાર ગાંધીનગરમાં 21 સ્મરણપત્રો પર સહી કરી, જેમાં મુખ્યમંત્રિ ભુપેન્દ્ર પટેલ અને ઉપમંત્રિ હર્ષ સાંઘવી હાજર હતા. આ સ્મરણપત્રોનું કુલ મૂલ્ય 27,600 કરોડ રૂપિયા છે અને આશા છે કે લગભગ 29,000 નોકરીઓ પેદા કરશે. ક્ષેત્રોમાં સેમિકન્ડક્ટર, ગ્લોબલ ક્ષમતા કેન્દ્રો, અવકાશ ટેકનોલોજી, કાપડ, બાયોટેક અને દુર્લભ પદાર્થોનો સમાવેશ થાય છે. યુનિયન મંત્રાલય ઓફ ઇલેક્ટ્રોનિક્સ અને માહિતી ટેકનોલોજી (MeitY) 34 AI ડેટા લેબ્સ અને એક સેન્ટર ઓફ એક્સેલન્સ સ્થાપવા માટે સ્મરણપત્ર સહી કરે છે. ઉદ્યોગ અને ખાણ વિભાગે કાપડ અને ચુંબક ઉત્પાદન માટે 1,100 કરોડ રૂપિયાના બે સ્મરણપત્રો પણ સહી કર્યા. આ પગલાં 10‑12 જાન્યુઆરી 2027માં યોજાનારી 11મી વૈબ્રન્ટ ગુજરાત ગ્લોબલ સમિટ પહેલાં ગુજરાતની ઔદ્યોગિક પરિસ્થિતિને મજબૂત બનાવવા માટે છે.",
+   "mcq": {
+    "q_en": "How many jobs are expected from the MoUs signed on December 9, 2026?",
+    "q_gu": "9 ડિસેમ્બર 2026ને સહી થયેલા સ્મરણપત્રો દ્વારા કેટલા નોકરીઓની અપેક્ષા છે?",
+    "o_en": [
+     "≈ 20,000",
+     "≈ 29,000",
+     "≈ 35,000",
+     "≈ 40,000"
+    ],
+    "o_gu": [
+     "લગભગ 20,000",
+     "લગભગ 29,000",
+     "લગભગ 35,000",
+     "લગભગ 40,000"
+    ],
+    "a": 1,
+    "e_en": "The article states about 29,000 jobs will be created.",
+    "e_gu": "લેખમાં આશા છે કે લગભગ 29,000 નોકરીઓ પેદા થશે."
+   },
+   "id": "ca-gujarat-signs-21-mous-for-rs-27-600-crore-investments",
+   "source": "https://www.manufacturingtodayindia.com/gujarat-signs-21-mous",
+   "exam": {
+    "score": 7,
+    "why": "MoUs worth ₹27,600 cr, big investment"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://www.manufacturingtodayindia.com/gujarat-signs-21-mous"
+    }
+   ],
+   "by": "groq"
+  },
+  {
+   "category": "national",
+   "title_en": "India passes women reservation law, welcomes Romania Senate head",
+   "title_gu": "ભારતમાં સ્ત્રી આરક્ષણ કાયદો પસાર, રોમાનિયાના સેનેટ અધ્યક્ષનું સ્વાગત",
+   "summary_en": "India’s Parliament approved a law reserving one‑third seats for women. The Lok Sabha Speaker met Romania’s Senate President and thanked Romania for Operation Ganga help.",
+   "summary_gu": "ભારતીય સંસદે સ્ત્રીઓ માટે એક‑તૃતીયાંશ સીટોનું આરક્ષણ કાયદો મંજૂર કર્યો. લોકસભા અધ્યક્ષે રોમાનિયાના સેનેટ અધ્યક્ષને મળ્યા અને ઓપરેશન ગંગા સહાય માટે આભાર માન્યો.",
+   "facts": [
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "Om Birla, Lok Sabha Speaker",
+     "v_gu": "ઓમ બિરલા, લોકસભા અધ્યક્ષ"
+    },
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "Mircea Abrudean, President of the Senate of Romania",
+     "v_gu": "મિર્ચિયા અબ્રુડેઅન, રોમાનિયાના સેનેટ અધ્યક્ષ"
+    },
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "Women reservation bill – one‑third seats for women in Lok Sabha and State Assemblies",
+     "v_gu": "સ્ત્રી આરક્ષણ બિલ – લોકસભા અને રાજ્ય વિધાનસભાઓમાં સ્ત્રીઓ માટે એક‑તૃતીયાંશ સીટો"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "February 2022 Operation Ganga; 2026 Tagore visit centenary",
+     "v_gu": "ફેબ્રુઆરી 2022 ઓપરેશન ગંગા; 2026 ટેગોરની યાત્રા શતાબ્દી"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "Parliament of India, New Delhi",
+     "v_gu": "ભારતનું સંસદ, નવું દિલ્હી"
+    }
+   ],
+   "points_en": [
+    "The law aims to increase women’s participation in law‑making.",
+    "Romania helped evacuate Indian students from Ukraine in Operation Ganga.",
+    "Both sides discussed using technology for transparent parliamentary work."
+   ],
+   "points_gu": [
+    "કાયદો સ્ત્રીઓની કાયદો‑નિર્માણમાં ભાગીદારી વધારશે.",
+    "રોમાનિયાએ ઓપરેશન ગંગા દરમિયાન ભારતીય વિદ્યાર્થીઓને યુક્રેનમાંથી બહાર કાઢવામાં મદદ કરી.",
+    "બંને પક્ષો પારદર્શક સંસદીય કાર્ય માટે ટેકનોલોજી ઉપયોગ પર ચર્ચા કરી."
+   ],
+   "context_en": "The Lok Sabha is the lower house of India’s Parliament; the Senate is the upper house of Romania’s Parliament.",
+   "context_gu": "લોકસભા ભારતની સંસદની નીચલી સભા છે; સેનેટ રોમાનિયાની સંસદની ઉપરની સભા છે.",
+   "remember_en": "One‑third seats for women were approved by a two‑thirds majority.",
+   "remember_gu": "સ્ત્રીઓ માટે એક‑તૃતીયાંશ સીટો બે‑તૃતીયાંશ બહુમતીથી મંજૂર થયા.",
+   "why_en": "Exam may ask about the women reservation bill and India‑Romania parliamentary ties.",
+   "why_gu": "પરીક્ષામાં સ્ત્રી આરક્ષણ બિલ અને ભારત‑રોમાનિયા સંસદીય સંબંધો પૂછાઈ શકે.",
+   "details_en": "The Indian Parliament passed a historic women reservation bill that guarantees one‑third of seats for women in the Lok Sabha and State Legislative Assemblies, reflecting a strong commitment to inclusive democracy. Lok Sabha Speaker Om Birla welcomed President Mircea Abrudean of the Romanian Senate and his delegation in New Delhi. He thanked Romania for its timely assistance during Operation Ganga in February 2022, when Indian students were evacuated from Ukraine. Both sides agreed to deepen parliamentary cooperation through regular exchanges, friendship groups and digital platforms that link state legislatures with the Parliament, aiming for more transparent and citizen‑centric law‑making.",
+   "details_gu": "ભારતીય સંસદે ઐતિહાસિક સ્ત્રી આરક્ષણ બિલ પસાર કર્યું, જે લોકસભા અને રાજ્ય વિધાનસભાઓમાં સ્ત્રીઓ માટે એક‑તૃતીયાંશ સીટોનું ખાતરી આપે છે, અને સમાવેશી લોકશાહી માટેની પ્રતિબદ્ધતા દર્શાવે છે. લોકસભા અધ્યક્ષ ઓમ બિરલાએ નવું દિલ્હી માં રોમાનિયાના સેનેટ અધ્યક્ષ મિર્ચિયા અબ્રુડેઅન અને તેમની પ્રતિનિધિ ટીમનું સ્વાગત કર્યું. તેમણે ફેબ્રુઆરી 2022 માં ઓપરેશન ગંગા દરમિયાન યુક્રેનમાંથી ભારતીય વિદ્યાર્થીઓને સુરક્ષિત રીતે બહાર કાઢવામાં રોમાનિયાની સમયસર સહાય માટે આભાર વ્યક્ત કર્યો. બંને પક્ષો નિયમિત વિનિમય, મિત્રતા જૂથો અને ડિજિટલ પ્લેટફોર્મ દ્વારા રાજ્ય વિધાનમંડળો અને સંસદને જોડીને પારદર્શક અને નાગરિક‑કેન્દ્રિત કાયદો‑નિર્માણ માટે સહકાર વધારવા પર સહમતિ વ્યક્ત કરી.",
+   "mcq": {
+    "q_en": "Which law guarantees one‑third reservation for women in India’s Lok Sabha?",
+    "q_gu": "કયો કાયદો ભારતની લોકસભામાં સ્ત્રીઓ માટે એક‑તૃતીયાંશ આરક્ષણની ખાતરી આપે છે?",
+    "o_en": [
+     "Women Empowerment Act",
+     "Women Reservation Bill",
+     "Gender Equality Act",
+     "Parliamentary Inclusion Act"
+    ],
+    "o_gu": [
+     "સ્ત્રી સશક્તિકરણ અધિનિયમ",
+     "સ્ત્રી આરક્ષણ બિલ",
+     "લિંગ સમાનતા અધિનિયમ",
+     "સંસદીય સમાવેશ અધિનિયમ"
+    ],
+    "a": 1,
+    "e_en": "The Women Reservation Bill provides one‑third seats for women.",
+    "e_gu": "સ્ત્રી આરક્ષણ બિલ સ્ત્રીઓ માટે એક‑તૃતીયાંશ સીટોનું પ્રાવધાન કરે છે."
+   },
+   "id": "ca-india-passes-women-reservation-law-welcomes-romania-senate-h",
+   "source": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347572",
+   "exam": {
+    "score": 7,
+    "why": "One‑third women representation law"
+   },
+   "sources": [
+    {
+     "name": "PIB, Government of India",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347572"
+    }
+   ],
+   "by": "groq"
+  },
+  {
+   "category": "schemes",
+   "title_en": "Central Textile Minister attends National Designer Conference 2026",
+   "title_gu": "કેન્દ્રિય વસ્ત્ર મંત્રીનું નેશનલ ડિઝાઇનર કોન્ફરન્સ 2026માં ઉપસ્થિતી",
+   "summary_en": "The Union Textile Minister Giriraj Singh attended the ‘Navkalpana – National Designer Conference 2026’ in Delhi during National Handicrafts Week.",
+   "summary_gu": "કેન્દ્રિય વસ્ત્ર મંત્રી ગિરિરાજ સિંહે નેશનલ હસ્તકલા સપ્તાહ દરમિયાન દિલ્હી માં ‘નવકલ્પના – નેશનલ ડિઝાઇનર કોન્ફરન્સ 2026’માં ભાગ લીધો.",
+   "facts": [
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "Giriraj Singh",
+     "v_gu": "ગિરિરાજ સિંહ"
+    },
+    {
+     "k_en": "Post",
+     "k_gu": "પદ",
+     "v_en": "Union Textile Minister",
+     "v_gu": "કેન્દ્રિય વસ્ત્ર મંત્રી"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "9 December 2026",
+     "v_gu": "9 ડિસેમ્બર 2026"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "The Kunj, New Delhi",
+     "v_gu": "દ કુંજ, નવી દિલ્હી"
+    },
+    {
+     "k_en": "Event",
+     "k_gu": "ઘટના",
+     "v_en": "National Designer Conference 2026",
+     "v_gu": "નેશનલ ડિઝાઇનર કોન્ફરન્સ 2026"
+    }
+   ],
+   "points_en": [
+    "Conference aimed to boost handicrafts through design innovation.",
+    "Minister said design can raise artisans' income to at least ₹5 lakh per year.",
+    "10 designers and 10 artisans were honoured by the minister."
+   ],
+   "points_gu": [
+    "કોન્ફરન્સનું લક્ષ્ય ડિઝાઇન નવોચારો દ્વારા હસ્તકલા મજબૂત કરવું હતું.",
+    "મંત્રીએ કહ્યું કે ડિઝાઇનથી કારીગરોની આવક ઓછામાં ઓછા 5 લાખ રૂપિયા થઈ શકે.",
+    "મંત્રીએ 10 ડિઝાઇનરો અને 10 કારીગરોને સન્માનિત કર્યા."
+   ],
+   "context_en": "The Ministry of Textiles oversees development of Indian handicrafts; National Handicrafts Week is observed annually from 8‑14 December.",
+   "context_gu": "વસ્ત્ર મંત્રાલય ભારતીય હસ્તકલા વિકાસનું નિરીક્ષણ કરે છે; નેશનલ હસ્તકલા સપ્તાહ દર વર્ષે 8‑14 ડિસેમ્બર મનાવવામાં આવે છે.",
+   "remember_en": "Giriraj Singh attended the Navkalpana conference on 9 Dec 2026 in Delhi.",
+   "remember_gu": "ગિરિરાજ સિંહ 9 ડિસેમ્બર 2026ને દિલ્હી માં નવકલ્પના કોન્ફરન્સમાં હાજર રહ્યા.",
+   "why_en": "Exam may ask about government steps to improve artisans' earnings.",
+   "why_gu": "પરીક્ષામાં કારીગરોની આવક વધારવા માટે સરકારની પગલાં વિશે પ્રશ્નો આવી શકે.",
+   "details_en": "On 9 December 2026, the Development Commissioner (Handicrafts) office of the Ministry of Textiles organised ‘Navkalpana – National Designer Conference 2026’ at The Kunj, New Delhi, as part of National Handicrafts Week (8‑14 December). Union Textile Minister Giriraj Singh was the chief guest. He highlighted that design and innovation are crucial for artisans’ progress and economic stability, stressing that women artisans balance household duties while preserving traditional arts. He stated the goal is to raise artisans’ annual income to at least ₹5 lakh. Technical sessions discussed sustainable methods, technology adoption, and export‑oriented product development. A showcase of designs from across India was displayed, and the minister honoured 10 designers and 10 artisans.",
+   "details_gu": "9 ડિસેમ્બર 2026ને, વસ્ત્ર મંત્રાલયની વિકાસ આયુક્ત (હસ્તકલા) ઓફિસે નેશનલ હસ્તકલા સપ્તાહ (8‑14 ડિસેમ્બર)ના ભાગરૂપે ‘નવકલ્પના – નેશનલ ડિઝાઇનર કોન્ફરન્સ 2026’ દ કુંજ, નવી દિલ્હી માં આયોજિત કર્યો. કેન્દ્રિય વસ્ત્ર મંત્રી ગિરિરાજ સિંહ મુખ્ય મહેમાન તરીકે હાજર રહ્યા. તેમણે કહ્યું કે ડિઝાઇન અને નવોચારો કારીગરોની પ્રગતિ અને આર્થિક સ્થિરતા માટે મહત્વપૂર્ણ છે, અને સ્ત્રી કારીગરો ઘરનું કામ sambhaline પરંપરાગત કળાઓનું સંરક્ષણ કરે છે. તેમણે કારીગરોની વાર્ષિક આવક ઓછામાં ઓછા 5 લાખ રૂપિયા સુધી વધારવાનો લક્ષ્ય જાહેર કર્યો. તકનીકી સત્રોમાં ટકાઉ પદ્ધતિઓ, ટેકનોલોજી અપનાવવું અને નિકાસ‑મુખી ઉત્પાદનોની ચર્ચા થઈ. સમગ્ર ભારતમાંથી તૈયાર થયેલ ડિઝાઇનોની પ્રદર્શની પણ રાખવામાં આવી, અને મંત્રીએ 10 ડિઝાઇનરો અને 10 કારીગરોને સન્માનિત કર્યા.",
+   "mcq": {
+    "q_en": "Who was the chief guest at the National Designer Conference 2026 held in Delhi?",
+    "q_gu": "દિલ્હીમાં યોજાયેલ નેશનલ ડિઝાઇનર કોન્ફરન્સ 2026નું મુખ્ય મહેમાન કોણ હતું?",
+    "o_en": [
+     "Union Textile Minister Giriraj Singh",
+     "Union Minister of Finance Nirmala Sitharaman",
+     "Prime Minister Narendra Modi",
+     "Union Minister of Culture G. Kishan Reddy"
+    ],
+    "o_gu": [
+     "કેન્દ્રિય વસ્ત્ર મંત્રી ગિરિરાજ સિંહ",
+     "કેન્દ્રિય નાણાં મંત્રી નિર્મલા સિતારમન",
+     "પ્રધાનમંત્રી નરેન્દ્ર મોદી",
+     "કેન્દ્રિય સંસ્કૃતિ મંત્રી જી. કિશન reddy"
+    ],
+    "a": 0,
+    "e_en": "Giriraj Singh, the Union Textile Minister, was the chief guest.",
+    "e_gu": "ગિરિરાજ સિંહ, કેન્દ્રિય વસ્ત્ર મંત્રી, મુખ્ય મહેમાન હતા."
+   },
+   "id": "ca-central-textile-minister-attends-national-designer-conferenc",
+   "source": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347739",
+   "exam": {
+    "score": 6,
+    "why": "Textile minister at design conference"
+   },
+   "sources": [
+    {
+     "name": "PIB, Government of India",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347739"
+    }
+   ],
+   "by": "groq"
+  }
+ ]
+}
