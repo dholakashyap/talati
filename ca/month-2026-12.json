@@ -7576,6 +7576,90 @@
    "date": "2026-12-09"
   },
   {
+   "category": "international",
+   "title_en": "Cabinet approves India-Myanmar coastal shipping pact",
+   "title_gu": "મંત્રાલયે ભારત-મ્યાનમાર કૉસ્ટલ શિપિંગ કરાર મંજૂર કર્યો",
+   "summary_en": "The Union Cabinet cleared a pact with Myanmar to develop coastal shipping, aiming to boost trade under the Act East Policy.",
+   "summary_gu": "કેન્દ્રિય મંત્રાલયએ ભારત અને મ્યાનમાર વચ્ચે કૉસ્ટલ શિપિંગ કરાર મંજૂર કર્યો, જે એક્ટ ઇસ્ટ નીતિ હેઠળ વેપાર વધારશે.",
+   "facts": [
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "Coastal shipping agreement",
+     "v_gu": "કૉસ્ટલ શિપિંગ કરાર"
+    },
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "India and Myanmar",
+     "v_gu": "ભારત અને મ્યાનમાર"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "Cabinet of India",
+     "v_gu": "ભારતનું મંત્રાલય"
+    },
+    {
+     "k_en": "Why",
+     "k_gu": "શા માટે",
+     "v_en": "Boost maritime trade, simplify customs",
+     "v_gu": "સમુદ્રી વેપાર વધારવા, કસ્ટમ્સ સરળ બનાવવા"
+    }
+   ],
+   "points_en": [
+    "The pact will ease cargo movement between the two countries.",
+    "It aligns with India's Act East Policy.",
+    "It aims to improve port and customs procedures."
+   ],
+   "points_gu": [
+    "આ કરારથી બંને દેશો વચ્ચે માલ પરિવહન સરળ થશે.",
+    "આ ભારતની એક્ટ ઇસ્ટ નીતિ સાથે સુસંગત છે.",
+    "પોર્ટ અને કસ્ટમ્સ પ્રક્રિયાઓમાં સુધારો લાવશે."
+   ],
+   "context_en": "India's Act East Policy seeks stronger economic ties with Southeast Asian nations.",
+   "context_gu": "ભારતની એક્ટ ઇસ્ટ નીતિ દક્ષિણપૂર્વ એશિયાના દેશો સાથે આર્થિક સંબંધો મજબૂત 만드는 પ્રયત્ન કરે છે.",
+   "remember_en": "Cabinet cleared India-Myanmar coastal shipping pact.",
+   "remember_gu": "મંત્રાલયે ભારત-મ્યાનમાર કૉસ્ટલ શિપિંગ કરાર મંજૂર કર્યો.",
+   "why_en": "Exam may ask about new trade agreements under Act East Policy.",
+   "why_gu": "પરીક્ષામાં એક્ટ ઇસ્ટ નીતિ હેઠળ的新贸易协议 વિશે પ્રશ્નો આવી શકે.",
+   "details_en": "The Union Cabinet approved a coastal shipping agreement between India and Myanmar. The pact is part of India's Act East Policy and is intended to facilitate cargo movement, simplify port and customs procedures, and strengthen bilateral maritime connectivity. By improving coastal shipping, both countries aim to boost trade volumes and deepen economic cooperation.",
+   "details_gu": "કેન્દ્રિય મંત્રાલયએ ભારત અને મ્યાનમાર વચ્ચે કૉસ્ટલ શિપિંગ કરાર મંજૂર કર્યો. આ કરાર ભારતની એક્ટ ઇસ્ટ નીતિનો ભાગ છે અને માલ પરિવહન સરળ બનાવવા, પોર્ટ અને કસ્ટમ્સ પ્રક્રિયાઓ સરળ કરવા, તેમજ દ્વિપક્ષીય સમુદ્રી જોડાણ મજબૂત કરવા માટે છે. કૉસ્ટલ શિપિંગમાં સુધારો કરીને બંને દેશો વેપારની માત્રા વધારવા અને આર્થિક સહકારને ગાઢ બનાવવા માંગે છે.",
+   "mcq": {
+    "q_en": "Which policy does the India-Myanmar coastal shipping pact support?",
+    "q_gu": "ભારત-મ્યાનમાર કૉસ્ટલ શિપિંગ કરાર કયા નીતિને સમર્થન આપે છે?",
+    "o_en": [
+     "Make in India",
+     "Digital India",
+     "Act East Policy",
+     "Swachh Bharat Mission"
+    ],
+    "o_gu": [
+     "મેક ઇન ઇન્ડિયા",
+     "ડિજિટલ ઇન્ડિયા",
+     "એક્ટ ઇસ્ટ નીતિ",
+     "સ્વચ્છ ભારત અભિયાન"
+    ],
+    "a": 2,
+    "e_en": "The pact is aligned with India's Act East Policy.",
+    "e_gu": "આ કરાર ભારતની એક્ટ ઇસ્ટ નીતિ સાથે સુસંગત છે."
+   },
+   "id": "ca-cabinet-approves-india-myanmar-coastal-shipping-pact",
+   "source": "https://www.business-standard.com/economy/news/cabinet-clears-india-myanmar-coastal-shipping-pact-to-boost-maritime-trade-126120901288_1.html",
+   "exam": {
+    "score": 9,
+    "why": "New India‑Myanmar shipping pact under Act East"
+   },
+   "sources": [
+    {
+     "name": "Business Standard (Economy)",
+     "url": "https://www.business-standard.com/economy/news/cabinet-clears-india-myanmar-coastal-shipping-pact-to-boost-maritime-trade-126120901288_1.html"
+    }
+   ],
+   "by": "groq",
+   "date": "2026-12-10"
+  },
+  {
    "category": "appointments",
    "title_en": "Rohan Bopanna named India Davis Cup captain",
    "title_gu": "રોહન બોપન્ના ભારત ડેવિસ કપ કૅપ્ટન બન્યા",
@@ -7930,6 +8014,100 @@
     {
      "name": "PIB, Government of India",
      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347739"
+    }
+   ],
+   "by": "groq",
+   "date": "2026-12-10"
+  },
+  {
+   "category": "defence",
+   "title_en": "Gujarat CM inspects indigenous systems on INS Surat",
+   "title_gu": "ગુજરાતી મુખ્યમંત્રીએ INS સુરતમાં સ્વદેશી સિસ્ટમોનું નિરીક્ષણ કર્યું",
+   "summary_en": "Chief Minister Bhupendra Patel visited the guided‑missile destroyer INS Surat at Hazira Port on Dec 10 2026 and inspected its indigenous defence systems.",
+   "summary_gu": "મુખ્‍યમંત્રીએ 10 ડિસેમ્બર 2026ને હઝીરા પોર્ટમાં INS સુરતમાં સ્વદેશી રક્ષણ સિસ્ટમોનું નિરીક્ષણ કર્યું.",
+   "facts": [
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "**Bhupendra Patel**",
+     "v_gu": "**ભુપેન્દ્ર પટેલ**"
+    },
+    {
+     "k_en": "Post",
+     "k_gu": "પદ",
+     "v_en": "**Chief Minister of Gujarat**",
+     "v_gu": "**ગુજરાતના મુખ્યમંત્રી**"
+    },
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "**guided‑missile destroyer INS Surat**",
+     "v_gu": "**માર્ગદર્શક‑મિસાઇલ નાશક INS સુરત**"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "**Hazira Port, Surat**",
+     "v_gu": "**હઝીરા પોર્ટ, સુરત**"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "**10 December 2026**",
+     "v_gu": "**10 ડિસેમ્બર 2026**"
+    }
+   ],
+   "points_en": [
+    "He highlighted Gujarat’s 2,340 km coastline and historic maritime trade.",
+    "The visit underscored the role of indigenous naval platforms in India’s security.",
+    "Patel praised naval personnel for safeguarding the nation’s shores."
+   ],
+   "points_gu": [
+    "તેણે ગુજરાતની 2,340 કિ.મી. કાંઠો અને પ્રાચીન સમુદ્રી વેપારને ઉલ્લેખ્યો.",
+    "મુલાકાતે સ્વદેશી નૌસેનાના મહત્વને દર્શાવ્યું.",
+    "પટેલે નૌસેનાના કર્મચારીઓને દેશની કિનારીઓની સુરક્ષા માટે પ્રશંસા કરી."
+   ],
+   "context_en": "Indian Navy operates guided‑missile destroyers; INS Surat is named after the historic port of Surat.",
+   "context_gu": "ભારતીય નૌસેના માર્ગદર્શક‑મિસાઇલ નાશકો ચલાવે છે; INS સુરતનું નામ ઐતિહાસિક પોર્ટ સુરત પરથી રાખવામાં આવ્યું છે.",
+   "remember_en": "Bhupendra Patel inspected INS Surat’s indigenous systems on Dec 10 2026.",
+   "remember_gu": "ભુપેન્દ્ર પટેલે 10 ડિસેમ્બર 2026ને INS સુરતમાં સ્વદેશી સિસ્ટમોનું નિરીક્ષણ કર્યું.",
+   "why_en": "Shows Gujarat’s link to India’s defence manufacturing and maritime security.",
+   "why_gu": "ગુજરાત અને ભારતની રક્ષણ ઉત્પાદન તથા સમુદ્રી સુરક્ષાની કડી દર્શાવે છે.",
+   "details_en": "On 10 December 2026, Gujarat Chief Minister Bhupendra Patel visited the Indian Navy’s guided‑missile destroyer INS Surat docked at Hazira Port, Surat. He inspected the ship’s indigenous defence systems and joined a deck reception with navy personnel. Patel linked the vessel’s name to Gujarat’s historic port and stressed the state’s 2,340 km coastline, Lothal’s 4,500‑year maritime legacy, and the growing defence manufacturing ecosystem across land, air and sea. He praised naval personnel for protecting the nation’s shores and highlighted how such indigenous platforms boost India’s maritime security and economic interests.",
+   "details_gu": "10 ડિસેમ્બર 2026ને, ગુજરાતના મુખ્યમંત્રી ભુપેન્દ્ર પટેલ હઝીરા પોર્ટ, સુરતમાં સ્થિત ભારતીય નૌસેનાનો માર્ગદર્શક‑મિસાઇલ નાશક INS સુરતની મુલાકાત લીધી. તેમણે જહાજની સ્વદેશી રક્ષણ સિસ્ટમોનું નિરીક્ષણ કર્યું અને નૌસેનાના કર્મચારીઓ સાથે ડેક રિસેપ્શનમાં ભાગ લીધો. પટેલે જહાજનું નામ ગુજરાતના ઐતિહાસિક પોર્ટ સાથે જોડ્યું, 2,340 કિ.મી. કાંઠો, લોથલની 4,500‑વર્ષીય સમુદ્રી વારસો અને જમીન, હવામાં અને સમુદ્રમાં વધતા રક્ષણ ઉત્પાદન ઇકોસિસ્ટમને ભાર આપ્યો. તેમણે નૌસેનાના કર્મચારીઓને દેશની કિનારીઓની સુરક્ષા માટે પ્રશંસા કરી અને સ્વદેશી પ્લેટફોર્મો ભારતની સમુદ્રી સુરક્ષા અને આર્થિક હિતો માટે કેટલા મહત્વપૂર્ણ છે તે દર્શાવ્યું.",
+   "mcq": {
+    "q_en": "Which Indian Navy ship did Gujarat Chief Minister Bhupendra Patel inspect on 10 December 2026?",
+    "q_gu": "10 ડિસેમ્બર 2026ને ગુજરાતના મુખ્યમંત્રીએ કયા ભારતીય નૌસેનાના જહાજનું નિરીક્ષણ કર્યું?",
+    "o_en": [
+     "INS Vikramaditya",
+     "INS Surat",
+     "INS Kolkata",
+     "INS Chennai"
+    ],
+    "o_gu": [
+     "INS વિક્રમાદિત્ય",
+     "INS સુરત",
+     "INS કોલકાતા",
+     "INS ચેન્નાઈ"
+    ],
+    "a": 1,
+    "e_en": "The visit was to the guided‑missile destroyer INS Surat.",
+    "e_gu": "મુલાકાત માર્ગદર્શક‑મિસાઇલ નાશક INS સુરત માટે હતી."
+   },
+   "id": "ca-gujarat-cm-inspects-indigenous-systems-on-ins-surat",
+   "source": "https://www.ssbcrack.com/2026/12/gujarat-cm-bhupendra-patel-visits-ins-surat-at-hazira-port-inspects-indigenous-defence-systems.html",
+   "exam": {
+    "score": 6,
+    "why": "CM inspects indigenous defence systems"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://www.ssbcrack.com/2026/12/gujarat-cm-bhupendra-patel-visits-ins-surat-at-hazira-port-inspects-indigenous-defence-systems.html"
+    },
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://shop.ssbcrack.com/blogs/blog/gujarat-cm-bhupendra-patel-tours-ins-surat-at-hazira-reviews-indigenous-naval-defence-systems"
     }
    ],
    "by": "groq",
