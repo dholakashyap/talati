@@ -8112,6 +8112,172 @@
    ],
    "by": "groq",
    "date": "2026-12-10"
+  },
+  {
+   "category": "economy",
+   "title_en": "ICRA warns 8th Pay Commission could cost 0.6% of GDP",
+   "title_gu": "ICRA એ 8મો પે કમિશન 0.6% જીડીપી ખર્ચી શકે છે એમ ચેતવણી આપી",
+   "summary_en": "ICRA says the 8th Pay Commission may raise central government spending by up to 0.6% of GDP in FY 2028‑29.",
+   "summary_gu": "ICRA જણાવે છે કે 8મો પે કમિશન FY 2028‑29 માં કેન્દ્રિય ખર્ચમાં 0.6% જીડીપી સુધી વધારો કરી શકે છે.",
+   "facts": [
+    {
+     "k_en": "Agency",
+     "k_gu": "એજન્સી",
+     "v_en": "ICRA",
+     "v_gu": "ICRA"
+    },
+    {
+     "k_en": "Potential cost",
+     "k_gu": "સંભવિત ખર્ચ",
+     "v_en": "up to 0.6% of GDP",
+     "v_gu": "જીડીપીનું 0.6% સુધી"
+    },
+    {
+     "k_en": "Fiscal target",
+     "k_gu": "વિત્તીય લક્ષ્ય",
+     "v_en": "deficit 4.4‑4.5% of GDP",
+     "v_gu": "વિત્તીય ખાધ 4.4‑4.5% જીડીપી"
+    },
+    {
+     "k_en": "Fiscal year",
+     "k_gu": "વિત્તીય વર્ષ",
+     "v_en": "FY 2028‑29",
+     "v_gu": "FY 2028‑29"
+    }
+   ],
+   "points_en": [],
+   "points_gu": [],
+   "context_en": "The 8th Pay Commission reviews salaries of central government employees in India.",
+   "context_gu": "8મો પે કમિશન ભારતની કેન્દ્રિય સરકારના કર્મચારીઓની પગાર સમીક્ષા કરે છે.",
+   "remember_en": "ICRA links pay commission cost to GDP and deficit targets.",
+   "remember_gu": "ICRA પે કમિશન ખર્ચને જીડીપી અને ખાધ લક્ષ્યો સાથે જોડે છે.",
+   "why_en": "Exam may ask about fiscal impact of pay commission recommendations.",
+   "why_gu": "પરીક્ષામાં પે કમિશનનાં વિત્તીય પ્રભાવ વિશે પ્રશ્નો હોઈ શકે છે.",
+   "details_en": "",
+   "details_gu": "",
+   "mcq": {
+    "q_en": "According to ICRA, the 8th Pay Commission could increase central spending by what percentage of GDP in FY 2028‑29?",
+    "q_gu": "ICRA અનુસાર, 8મો પે કમિશન FY 2028‑29 માં કેન્દ્રિય ખર્ચમાં કેટલા ટકા જીડીપીનો વધારો કરી શકે?",
+    "o_en": [
+     "0.3%",
+     "0.6%",
+     "1.0%",
+     "1.5%"
+    ],
+    "o_gu": [
+     "0.3%",
+     "0.6%",
+     "1.0%",
+     "1.5%"
+    ],
+    "a": 1,
+    "e_en": "ICRA estimates the cost could be up to 0.6% of GDP.",
+    "e_gu": "ICRA એ અંદાજ લગાવ્યો છે કે ખર્ચ જીડીપીનું 0.6% સુધી હોઈ શકે."
+   },
+   "id": "ca-icra-warns-8th-pay-commission-could-cost-0-6-of-gdp",
+   "source": "https://www.business-standard.com/economy/news/8th-pay-commission-may-cost-centre-up-to-0-6-of-gdp-in-fy28-icra-report-126121001176_1.html",
+   "exam": {
+    "score": 6,
+    "why": "Pay commission cost, fiscal impact"
+   },
+   "sources": [
+    {
+     "name": "Business Standard (Economy)",
+     "url": "https://www.business-standard.com/economy/news/8th-pay-commission-may-cost-centre-up-to-0-6-of-gdp-in-fy28-icra-report-126121001176_1.html"
+    }
+   ],
+   "by": "groq",
+   "date": "2026-12-10"
+  },
+  {
+   "category": "schemes",
+   "title_en": "Gujarat pledges Rs 280 crore for 73 startups",
+   "title_gu": "ગુજરાતે 73 સ્ટાર્ટઅપ્સ માટે 280 કરોડ રૂપિયા pledged કર્યું",
+   "summary_en": "On Dec 10 the Gujarat government announced a Rs 280.56 crore investment for 73 startups at a conclave in Gandhinagar.",
+   "summary_gu": "દિસેમ્બર 10ને ગાંધીનગરમાં યોજાયેલ કૉન્ક્લેવમાં ગુજરાત સરકારએ 73 સ્ટાર્ટઅપ્સ માટે 280.56 કરોડ રૂપિયા રોકાણની જાહેરાત કરી.",
+   "facts": [
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "December 10, 2023",
+     "v_gu": "10 ડિસેમ્બર 2023"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "Mahatma Mandir, Gandhinagar",
+     "v_gu": "મહાત્મા મંડિર, ગાંધીનગર"
+    },
+    {
+     "k_en": "Amount",
+     "k_gu": "રકમ",
+     "v_en": "Rs 280.56 crore",
+     "v_gu": "₹ 280.56 કરોડ"
+    },
+    {
+     "k_en": "Startups",
+     "k_gu": "સ્ટાર્ટઅપ્સ",
+     "v_en": "73 startups",
+     "v_gu": "73 સ્ટાર્ટઅપ્સ"
+    },
+    {
+     "k_en": "Funds",
+     "k_gu": "મુદ્રા ફંડ્સ",
+     "v_en": "25 investment funds",
+     "v_gu": "25 રોકાણ ફંડ્સ"
+    }
+   ],
+   "points_en": [
+    "Cheques were handed to 20 startups.",
+    "15 MoUs were signed out of 80 proposals.",
+    "Over 8,000 participants attended, including 400 startups."
+   ],
+   "points_gu": [
+    "20 સ્ટાર્ટઅપ્સને ચેકો આપવામાં આવ્યા.",
+    "80 પ્રસ્તાવોમાંથી 15 MoU સહી થયા.",
+    "8,000થી વધુ ભાગ લેનારાઓ, જેમાં 400 સ્ટાર્ટઅપ્સ સામેલ."
+   ],
+   "context_en": "The Seva First Innovation Challenge and Startup Conclave‑2026 are part of Gujarat’s ‘Seva Sankalp Abhiyan’ for innovation.",
+   "context_gu": "સેવા ફર્સ્ટ ઇનોવેશન ચેલેન્જ અને સ્ટાર્ટઅપ કૉન્ક્લેવ‑2026 ગુજરાતની ‘સેવા સંકલ્પ અભિયાન’નો ભાગ છે.",
+   "remember_en": "Gujarat pledged Rs 280 crore for 73 startups on Dec 10, 2023.",
+   "remember_gu": "ગાંધીનગરમાં 10 ડિસેમ્બરે ગુજરાતે 73 સ્ટાર્ટઅપ્સ માટે 280 કરોડ રૂપિયા pledged કર્યા.",
+   "why_en": "Shows Gujarat’s financial push for startup growth, a common exam topic.",
+   "why_gu": "ગુજરાતની સ્ટાર્ટઅપ વૃદ્ધિ માટેની નાણાકીય પ્રોત્સાહન બતાવે છે, જે પરીક્ષામાં વારંવાર આવે છે.",
+   "details_en": "On December 10, Gujarat Chief Minister Bhupendra Patel inaugurated the Seva First Innovation Challenge and Startup Conclave‑2026 at Mahatma Mandir, Gandhinagar. Under the Seva Sankalp Abhiyan, the state announced a total commitment of Rs 280.56 crore from 25 investment funds for 73 startups through 76 deals. During the opening, cheques were handed to 20 startups and 15 Memoranda of Understanding were signed out of 80 proposed agreements. The two‑day event attracted more than 8,000 participants, including over 400 startups, 1,500 higher‑education students, and about 100 venture‑capital funds and incubators.",
+   "details_gu": "10 ડિસેમ્બર 2023ને ગુજરાત મુખ્યમંત્રી ભુપેન્દ્ર પટેલે મહાત્મા મંડિર, ગાંધીનગરમાં સેવા ફર્સ્ટ ઇનોવેશન ચેલેન્જ અને સ્ટાર્ટઅપ કૉન્ક્લેવ‑2026નું ઉદ્ઘાટન કર્યું. સેવા સંકલ્પ અભિયાન હેઠળ રાજ્યએ 25 રોકાણ ફંડ્સમાંથી 73 સ્ટાર્ટઅપ્સ માટે 76 ડીલ દ્વારા કુલ ₹ 280.56 કરોડની પ્રતિબદ્ધતા જાહેર કરી. શરૂઆતમાં 20 સ્ટાર્ટઅપ્સને ચેકો આપ્યા અને 80 પ્રસ્તાવોમાંથી 15 MoU સહી થયા. બે દિવસની ઇવેન્ટમાં 8,000થી વધુ ભાગ લેનારાઓ, જેમાં 400થી વધુ સ્ટાર્ટઅપ્સ, 1,500 ઉચ્ચ શિક્ષણ વિદ્યાર્થીઓ અને લગભગ 100 વેન્ચર કેપિટલ ફંડ્સ અને ઇન્ક્યુબેટર્સ સામેલ હતા.",
+   "mcq": {
+    "q_en": "How much total investment did Gujarat announce for startups at the Dec 10 conclave?",
+    "q_gu": "ગાંધીનગરમાં 10 ડિસેમ્બર કૉન્ક્લેવમાં ગુજરાતે સ્ટાર્ટઅપ્સ માટે કેટલો કુલ રોકાણ જાહેર કર્યો?",
+    "o_en": [
+     "Rs 150 crore",
+     "Rs 280.56 crore",
+     "Rs 350 crore",
+     "Rs 500 crore"
+    ],
+    "o_gu": [
+     "₹ 150 કરોડ",
+     "₹ 280.56 કરોડ",
+     "₹ 350 કરોડ",
+     "₹ 500 કરોડ"
+    ],
+    "a": 1,
+    "e_en": "The announcement was for Rs 280.56 crore.",
+    "e_gu": "જાહેર કરાયેલ રોકાણ ₹ 280.56 કરોડ હતું."
+   },
+   "id": "ca-gujarat-pledges-rs-280-crore-for-73-startups",
+   "source": "https://thenewsmill.com/2026/12/gujarat-cm-announces-rs-280-crore-investment-for-73-startups/",
+   "exam": {
+    "score": 6,
+    "why": "Rs 280 cr for 73 startups, notable"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://thenewsmill.com/2026/12/gujarat-cm-announces-rs-280-crore-investment-for-73-startups/"
+    }
+   ],
+   "by": "groq",
+   "date": "2026-12-10"
   }
  ]
 }
