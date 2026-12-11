@@ -3,6 +3,95 @@
  "items": [
   {
    "category": "schemes",
+   "title_en": "India revises Agnipath scheme to let all Agniveers stay longer",
+   "title_gu": "ભારતમાં અગ્નિપાથ યોજના સુધારી તમામ અગ્નિવીરોને રાખી શકે",
+   "summary_en": "On 4 Nov 2026 the Chief of Defence Staff announced changes so every Agniveer can join the regular forces after four or six years.",
+   "summary_gu": "4 નવેમ્બર 2026ને ચીફ ઓફ ડિફેન્સ સ્ટાફે જાહેરાત કરી કે હવે દરેક અગ્નિવીર ચાર કે છ વર્ષ પછી નિયમિત સેવામાં જોડાઈ શકે.",
+   "facts": [
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "General Raja Subramani",
+     "v_gu": "જનરલ રાજા સુબ્રમણી"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "4 November 2026",
+     "v_gu": "4 નવેમ્બર 2026"
+    },
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "Agnipath recruitment scheme revised",
+     "v_gu": "અગ્નિપાથ ભરતી યોજના સુધારી"
+    },
+    {
+     "k_en": "Post",
+     "k_gu": "પદ",
+     "v_en": "All Agniveers can be absorbed as regular soldiers",
+     "v_gu": "બધા અગ્નિવીરોને નિયમિત સૈનિક તરીકે જોડાઈ શકે"
+    },
+    {
+     "k_en": "Extension",
+     "k_gu": "વિસ્તાર",
+     "v_en": "Additional 2‑year engagement offered",
+     "v_gu": "વધારાનો 2‑વર્ષનો સમય આપ્યો"
+    }
+   ],
+   "points_en": [
+    "The change applies only to the batch completing four years now.",
+    "The extra two years come with higher pay and better lump‑sum benefits.",
+    "Earlier only 25 % could stay; now 100 % may stay if they meet criteria."
+   ],
+   "points_gu": [
+    "આ ફેરફાર હાલ ચાર વર્ષ પૂર્ણ કરનાર બેચ માટે છે.",
+    "વધારાના બે વર્ષમાં વધુ પગાર અને સારા લમ્પ‑સમ લાભો છે.",
+    "પૂર્વે માત્ર 25 % રહી શકતા, હવે 100 % રહી શકે જો માપદંડ પૂરા કરે."
+   ],
+   "context_en": "Agnipath scheme, launched June 2022, recruits soldiers for a short‑term four‑year contract.",
+   "context_gu": "અગ્નિપાથ યોજના, જૂન 2022માં શરૂ, ચાર વર્ષની ટૂંકી કરાર માટે સૈનિકો ભરતી કરે છે.",
+   "remember_en": "General Raja Subramani announced the Agnipath revision on 4 Nov 2026.",
+   "remember_gu": "જનરલ રાજા સુબ્રમણી એ 4 નવેમ્બર 2026ને અગ્નિપાથ સુધારો જાહેર કર્યો.",
+   "why_en": "Exam may ask about the new retention rule and its impact on army age profile.",
+   "why_gu": "પરીક્ષામાં નવા રાખવાની નિયમ અને સૈન્યની ઉંમર પ્રોફાઇલ વિશે પ્રશ્નો હોઈ શકે.",
+   "details_en": "On 4 November 2026 Chief of Defence Staff General Raja Subramani said the Cabinet approved a revision to the Agnipath recruitment scheme. Under the new rule every Agniveer who completes the initial four‑year term can choose to stay longer and be taken into the regular forces, provided they meet objective selection criteria. The revision adds a two‑year extension with higher remuneration, enhanced lump‑sum and seniority benefits. These changes apply only to the current batch finishing four years and not to new recruits. The move aims to increase retention and keep the armed forces youthful.",
+   "details_gu": "4 નવેમ્બર 2026ને ચીફ ઓફ ડિફેન્સ સ્ટાફ જનરલ રાજા સુબ્રમણીએ કહ્યું કે કેબિનેટે અગ્નિપાથ ભરતી યોજનામાં સુધારો મંજૂર કર્યો છે. નવી નિયમ મુજબ, જે અગ્નિવીર ચાર વર્ષનું પ્રારંભિક સમય પૂર્ણ કરે છે, તે પસંદ કરે તો નિયમિત સૈનિક તરીકે જોડાઈ શકે, જો તે નિષ્પક્ષ પસંદગી માપદંડ પૂરા કરે. સુધારામાં બે વર્ષનો વિસ્તરણ, વધુ પગાર, વધારેલા લમ્પ‑સમ અને સિનિયોરિટી લાભો શામેલ છે. આ ફેરફારો હાલ ચાર વર્ષ પૂર્ણ કરનાર બેચ માટે છે, નવા ભરતી માટે નહીં. હેતુ રાખવાની દર વધારવો અને સૈન્યને યુવાન રાખવો છે.",
+   "mcq": {
+    "q_en": "Who announced the revision of the Agnipath scheme on 4 Nov 2026?",
+    "q_gu": "4 નવેમ્બર 2026ને અગ્નિપાથ યોજનાનો સુધારો કયા વ્યક્તિએ જાહેર કર્યો?",
+    "o_en": [
+     "Minister of Defence",
+     "Chief of Defence Staff General Raja Subramani",
+     "Prime Minister",
+     "Army Chief"
+    ],
+    "o_gu": [
+     "રક્ષા મંત્રી",
+     "ચીફ ઓફ ડિફેન્સ સ્ટાફ જનરલ રાજા સુબ્રમણી",
+     "પ્રધાનમંત્રી",
+     "સૈન્ય મુખ્ય"
+    ],
+    "a": 1,
+    "e_en": "The announcement was made by Chief of Defence Staff General Raja Subramani.",
+    "e_gu": "જાહેરાત ચીફ ઓફ ડિફેન્સ સ્ટાફ જનરલ રાજા સુબ્રમણી દ્વારા કરવામાં આવી."
+   },
+   "id": "ca-india-revises-agnipath-scheme-to-let-all-agniveers-stay-long",
+   "source": "https://thediplomat.com/2026/12/india-reforms-the-agnipath-military-recruitment-scheme-but-questions-remain/",
+   "exam": {
+    "score": 8,
+    "why": "Agnipath recruitment reforms"
+   },
+   "sources": [
+    {
+     "name": "Google News: schemes, appointments, MoUs",
+     "url": "https://thediplomat.com/2026/12/india-reforms-the-agnipath-military-recruitment-scheme-but-questions-remain/"
+    }
+   ],
+   "by": "groq"
+  },
+  {
+   "category": "schemes",
    "title_en": "Gujarat signs Rs 280 crore MoU for semiconductor leadframe plant",
    "title_gu": "ગુજરાતે સેમિકન્ડક્ટર લીડફ્રેમ પ્લાન્ટ માટે રૂ. ૨૮૦ કરોડનું એમઓયુ સહી કર્યું",
    "summary_en": "Suvarna Innovations will set up a copper‑alloy leadframe plant in Gujarat with a Rs 280 crore investment, creating about 400 jobs.",
@@ -90,6 +179,99 @@
     {
      "name": "Google News: schemes, appointments, MoUs",
      "url": "https://theblunttimes.in/suvarna-innovations-signs-rs-280-crore-mou-with-gujarat-for-semiconductor-leadframe-plant/78853/"
+    }
+   ],
+   "by": "groq"
+  },
+  {
+   "category": "schemes",
+   "title_en": "eNeg Mobility to invest ₹700 crore for EV plant in Gujarat",
+   "title_gu": "eNeg Mobilityએ ગુજરાતમાં ઈવી પ્લાન્ટ માટે ૭૦૦ કરોડનું રોકાણ કરવાનું નક્કી કર્યું",
+   "summary_en": "eNeg Mobility signed an MoU with Gujarat to set up a ₹700 crore electric car plant in Becharaji, targeting a ₹6.5 lakh SUV.",
+   "summary_gu": "eNeg Mobilityએ ગુજરાત સાથે કરાર કરીને બેચરાજીમાં ૭૦૦ કરોડનું ઇલેક્ટ્રિક કાર પ્લાન્ટ બનાવવા નક્કી કર્યું, પ્રથમ SUVની કિંમત ૬.૫ લાખ રૂપિયા રહેશે.",
+   "facts": [
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "eNeg Mobility (founder Akshay Gupta)",
+     "v_gu": "eNeg Mobility (સ્થાપક અક્ષય ગુપ્તા)"
+    },
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "MoU for ₹700 crore EV plant",
+     "v_gu": "૭૦૦ કરોડનું ઇવી પ્લાન્ટ માટે કરાર"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "Becharaji, Romanovia Industrial Park",
+     "v_gu": "બેચરાજી, રોમાનોવિયા ઇન્ડસ્ટ્રીયલ પાર્ક"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "December 11, 2026",
+     "v_gu": "૧૧ ડિસેમ્બર ૨૦૨૬"
+    },
+    {
+     "k_en": "First vehicle price",
+     "k_gu": "પ્રથમ વાહન કિંમત",
+     "v_en": "≈ ₹6.5 lakh",
+     "v_gu": "લગભગ ૬.૫ લાખ રૂપિયા"
+    }
+   ],
+   "points_en": [
+    "Plant capacity: 30,000 electric cars per year.",
+    "Direct jobs: 300‑500; indirect jobs: over 1,000.",
+    "SUV designed for taxi and ride‑hailing operators."
+   ],
+   "points_gu": [
+    "વર્ષમાં ૩૦,૦૦૦ ઇલેક્ટ્રિક કારની ક્ષમતા.",
+    "સિધા ૩૦૦‑૫૦૦ નોકરીઓ, પરોક્ષ ૧,૦૦૦થી વધુ.",
+    "ટેક્સી અને રાઇડ‑હેલિંગ માટે SUV."
+   ],
+   "context_en": "Gujarat's Viksit Gujarat Industrial Policy 2026 encourages large automotive investments.",
+   "context_gu": "ગુજરાતનું વિકસિત ગુજરાત ઇન્ડસ્ટ્રીયલ પોલિસી ૨૦૨૬ મોટાં ઓટોમોટિવ રોકાણને પ્રોત્સાહિત કરે છે.",
+   "remember_en": "eNeg Mobility, ₹700 crore EV plant, Becharaji, 6.5 lakh SUV.",
+   "remember_gu": "eNeg Mobility, ૭૦૦ કરોડ ઇવી પ્લાન્ટ, બેચરાજી, ૬.૫ લાખ SUV.",
+   "why_en": "Shows Gujarat's push for EV manufacturing and job creation.",
+   "why_gu": "ગુજરાતની ઇવી ઉત્પાદન અને રોજગારી સર્જનની દિશા દર્શાવે છે.",
+   "details_en": "On December 11, 2026, eNeg Mobility signed a Memorandum of Understanding with the Gujarat government in Gandhinagar. The startup will invest ₹700 crore to build an electric passenger car plant on about 61 acres at Romanovia Industrial Park, Becharaji, near Suzuki Motor Gujarat. The plant will produce up to 30,000 cars annually and create 300‑500 direct jobs plus over 1,000 indirect jobs. The first model will be a compact electric SUV aimed at taxi and ride‑hailing fleets, priced around ₹6.5 lakh, with a 32 kWh battery offering about 300 km range. The project aligns with the state's industrial policy and aims to boost local component sourcing.",
+   "details_gu": "૧૧ ડિસેમ્બર ૨૦૨૬ને ગાંધીનગરમાં eNeg Mobilityએ ગુજરાત સરકાર સાથે સ્મૃતિપત્ર પર હસ્તાક્ષર કર્યા. સ્ટાર્ટ‑અપ ૭૦૦ કરોડનું રોકાણ કરીને રોમાનોવિયા ઇન્ડસ્ટ્રીયલ પાર્ક, બેચરાજીમાં લગભગ ૬૧ એકર જમીન પર ઇલેક્ટ્રિક પેસેન્જર કારનું પ્લાન્ટ બનાવશે, જે સુઝુકી મોટર ગુજરાતની નજીક છે. પ્લાન્ટની વાર્ષિક ક્ષમતા ૩૦,૦૦૦ કાર છે અને ૩૦૦‑૫૦૦ સીધી અને ૧,૦૦૦થી વધુ પરોક્ષ નોકરીઓ સર્જશે. પ્રથમ મોડેલ કોમ્પેક્ટ ઇલેક્ટ્રિક SUV હશે, જે ટેક્સી અને રાઇડ‑હેલિંગ માટે છે, કિંમત આશરે ૬.૫ લાખ રૂપિયા, ૩૨ kWh બેટરી સાથે ૩૦૦ કિમી રેન્જ. આ પ્રોજેક્ટ રાજ્યની ઉદ્યોગ નીતિ સાથે સુસંગત છે અને સ્થાનિક ઘટકોની સપ્લાય ચેઇનને મજબૂત કરશે.",
+   "mcq": {
+    "q_en": "What is the announced investment amount for eNeg Mobility's electric car plant in Gujarat?",
+    "q_gu": "ગુજરાતમાં eNeg Mobilityના ઇલેક્ટ્રિક કાર પ્લાન્ટ માટે જાહેર કરાયેલ રોકાણ રકમ કેટલી છે?",
+    "o_en": [
+     "₹500 crore",
+     "₹600 crore",
+     "₹700 crore",
+     "₹800 crore"
+    ],
+    "o_gu": [
+     "૫૦૦ કરોડ",
+     "૬૦૦ કરોડ",
+     "૭૦૦ કરોડ",
+     "૮૦૦ કરોડ"
+    ],
+    "a": 2,
+    "e_en": "The MoU states a ₹700 crore investment.",
+    "e_gu": "સ્મૃતિપત્રમાં ૭૦૦ કરોડનું રોકાણ જણાવાયું છે."
+   },
+   "id": "ca-eneg-mobility-to-invest-700-crore-for-ev-plant-in-gujarat",
+   "source": "https://www.evoindia.com/article/eneg-mobility-plans-700-crore-electric-car-plant-in-gujarat-first-suv-to-target-65-lakh",
+   "exam": {
+    "score": 7,
+    "why": "₹700 cr EV plant, first SUV ₹6.5 lakh"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://www.evoindia.com/article/eneg-mobility-plans-700-crore-electric-car-plant-in-gujarat-first-suv-to-target-65-lakh"
+    },
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://www.cnbctv18.com/auto/eneg-mobility-signs-rs-700-crore-mou-with-gujarat-to-build-ev-plant-launch-rs-6-5-lakh-suv-20052794.htm"
     }
    ],
    "by": "groq"
@@ -545,6 +727,103 @@
     {
      "name": "Google News: schemes, appointments, MoUs",
      "url": "https://www.sarkaritel.com/pavan-kapoor-next-foreign-secretary/"
+    }
+   ],
+   "by": "groq"
+  },
+  {
+   "category": "schemes",
+   "title_en": "Gujarat signs 32 MoUs creating 16,000 jobs",
+   "title_gu": "ગુજરાતે ૩૨ એમઓયુ સહી કરીને ૧૬,૦૦૦ નોકરીઓ સર્જી",
+   "summary_en": "The state signed 32 memoranda of understanding with investors, aiming to generate about 16,000 jobs.",
+   "summary_gu": "રાજ્યએ ૩૨ એમઓયુ સહી કર્યા, જેનાથી અંદાજે ૧૬,૦૦૦ નોકરીઓ સર્જાશે.",
+   "facts": [
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "December 11, 2026",
+     "v_gu": "૧૧ ડિસેમ્બર ૨૦૨૬"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "Gandhinagar, Gujarat",
+     "v_gu": "ગાંધીનગર, ગુજરાત"
+    },
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "Chief Minister Bhupendra Patel",
+     "v_gu": "મુખ्यमंत्री ભુપેન્દ્ર પટેલ"
+    },
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "32 MoUs signed",
+     "v_gu": "૩૨ એમઓયુ સહી"
+    },
+    {
+     "k_en": "Jobs",
+     "k_gu": "નોકરીઓ",
+     "v_en": "~16,000 jobs",
+     "v_gu": "લગભગ ૧૬,૦૦૦ નોકરીઓ"
+    }
+   ],
+   "points_en": [
+    "13 MoUs involve Forest and Environment Department projects",
+    "19 MoUs target textiles, semiconductors, chemicals, food, pharma, automobiles",
+    "Total MoUs signed to date: 53, potential 45,000 jobs"
+   ],
+   "points_gu": [
+    "૧૩ એમઓયુમાં જંગલ અને પર્યાવરણ વિભાગની યોજનાઓ",
+    "૧૯ એમઓયુમાં કાપડ, સેમિકન્ડક્ટર, રસાયણ, ખાદ્ય, ફાર્મા, ઓટોમોબાઇલ",
+    "મોટા ભાગે ૫૩ એમઓયુ, કુલ ૪૫,૦૦૦ નોકરીઓની શક્યતા"
+   ],
+   "context_en": "Vibrant Gujarat Global Summit is a biennial business event held in January.",
+   "context_gu": "વાઇબ્રન્ટ ગુજરાત ગ્લોબલ સમિટ દર બે વર્ષમાં જાન્યુઆરીમાં યોજાય છે.",
+   "remember_en": "32 MoUs signed on Dec 11 2026, ~16k jobs.",
+   "remember_gu": "૧૧ ડિસેમ્બર ૨૦૨૬એ ૩૨ એમઓયુ, ~૧૬,૦૦૦ નોકરીઓ.",
+   "why_en": "Shows Gujarat’s investment drive and job‑creation focus before the summit.",
+   "why_gu": "સમિટ પહેલાં ગુજરાતની રોકાણ અને રોજગારીની દિશા દર્શાવે છે.",
+   "details_en": "On December 11, 2026 in Gandhinagar, Chief Minister Bhupendra Patel, Deputy Chief Minister Harsh Sanghavi and Science and Technology Minister Arjun Modhwadia witnessed the signing of 32 memoranda of understanding. Thirteen agreements were with the Forest and Environment Department covering wastewater pipelines, recycling plants, environmental education and community projects in Surat’s forest‑fringe villages. The remaining nineteen MoUs were with the Industries Department and Gujarat Industrial Development Corporation, targeting sectors such as textiles, semiconductors, chemicals, food processing, pharmaceuticals and automobiles. The state expects these projects to create about 16,000 jobs, adding to the earlier 21 MoUs that projected 29,000 jobs, bringing the total potential employment to roughly 45,000.",
+   "details_gu": "૧૧ ડિસેમ્બર ૨૦૨૬એ ગાંધીનગરમાં મુખ્યમંત્રી ભુપેન્દ્ર પટેલ, ઉપમુખ्यमंत्री હર્ષ સાંઘવી અને વિજ્ઞાન અને ટેકનોલોજી મંત્રી અર્જુન મોડવડિયા હાજર રહી ૩૨ એમઓયુ સહી થયા. ૧૩ એમઓયુ જંગલ અને પર્યાવરણ વિભાગ સાથે, જેમાં ગંદા પાણીની પાઇપલાઇન, રિસાયકલિંગ પ્લાન્ટ, પર્યાવરણ શિક્ષણ અને સુરતના જંગલ કિનારા ગામોમાં સમુદાય પ્રોજેક્ટ્સ શામેલ છે. બાકી ૧૯ એમઓયુ ઉદ્યોગ વિભાગ અને ગુજરાત ઔદ્યોગિક વિકાસ કોર્પોરેશન સાથે, કાપડ, સેમિકન્ડક્ટર, રસાયણ, ખાદ્ય પ્રોસેસિંગ, ફાર્માસ્યુટિકલ અને ઓટોમોબાઇલ જેવા ક્ષેત્રો માટે. આ પ્રોજેક્ટ્સ અંદાજે ૧૬,૦૦૦ નોકરીઓ સર્જશે, અગાઉના ૨૧ એમઓયુમાં ૨૯,૦૦૦ નોકરીઓની શક્યતા હતી, કુલ શક્ય રોજગારી લગભગ ૪૫,૦૦૦ છે.",
+   "mcq": {
+    "q_en": "How many jobs are expected from the 32 MoUs signed on December 11, 2026?",
+    "q_gu": "૧૧ ડિસેમ્બર ૨૦૨૬એ સહી થયેલા ૩૨ એમઓયુમાંથી કેટલાં નોકરીઓની અપેક્ષા છે?",
+    "o_en": [
+     "~10,000",
+     "~16,000",
+     "~29,000",
+     "~45,000"
+    ],
+    "o_gu": [
+     "લગભગ ૧૦,૦૦૦",
+     "લગભગ ૧૬,૦૦૦",
+     "લગભગ ૨૯,૦૦૦",
+     "લગભગ ૪૫,૦૦૦"
+    ],
+    "a": 1,
+    "e_en": "The sources state the 32 MoUs will generate around 16,000 jobs.",
+    "e_gu": "સ્રોતો મુજબ ૩૨ એમઓયુથી અંદાજે ૧૬,૦૦૦ નોકરીઓ સર્જાશે."
+   },
+   "id": "ca-gujarat-signs-32-mous-creating-16-000-jobs",
+   "source": "https://themeghalayanexpress.com/32-mous-signed-ahead-of-vibrant-gujarat-summit-2027-16000-jobs-envisaged/",
+   "exam": {
+    "score": 6,
+    "why": "32 MoUs, 16,000 jobs before Vibrant Gujarat 2027"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://themeghalayanexpress.com/32-mous-signed-ahead-of-vibrant-gujarat-summit-2027-16000-jobs-envisaged/"
+    },
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://indianmasterminds.com/news/gujarat-signs-32-mous-vibrant-gujarat-summit-2027-investment-257460/"
+    },
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://deshgujarat.com/2026/12/11/gujarat-signs-32-more-mous-ahead-of-vibrant-gujarat-summit-2027/"
     }
    ],
    "by": "groq"
