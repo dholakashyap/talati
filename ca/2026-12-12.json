@@ -186,6 +186,95 @@
     }
    ],
    "by": "groq"
+  },
+  {
+   "category": "gujarat",
+   "title_en": "Gujarat eases maternity leave rules for women employees",
+   "title_gu": "ગુજરાતમાં સ્ત્રી કર્મચારીઓ માટે મેટરનિટી લીવ નિયમો સરળ બન્યા",
+   "summary_en": "The Gujarat government now allows a one‑day email joining for promotions, transfers or permanent posts during maternity leave and drops the two‑year service rule.",
+   "summary_gu": "ગુજરાત સરકાર હવે મેટરનિટી લીવ દરમિયાન પ્રમોશન, ટ્રાન્સફર અથવા સ્થાયી પદ માટે એક દિવસનું ઇમેલ જોડાણ મંજૂર કરે છે અને બે વર્ષની સેવા શરત દૂર કરે છે.",
+   "facts": [
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "Gujarat state government",
+     "v_gu": "ગુજરાત રાજ્ય સરકાર"
+    },
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "Amended maternity leave rules",
+     "v_gu": "મેટરનિટી લીવ નિયમોમાં સુધારો"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "12 December 2026",
+     "v_gu": "12 ડિસેમ્બર 2026"
+    },
+    {
+     "k_en": "Leave duration",
+     "k_gu": "રકમ",
+     "v_en": "180 days",
+     "v_gu": "૧૮૦ દિવસ"
+    },
+    {
+     "k_en": "Key change",
+     "k_gu": "મુખ્ય બદલાવ",
+     "v_en": "One‑day technical joining via email; two‑year service condition removed",
+     "v_gu": "ઇમેલ દ્વારા એક દિવસનું ટેકનિકલ જોડાણ; બે વર્ષની સેવા શરત દૂર"
+    }
+   ],
+   "points_en": [
+    "Women can join a new post by sending an email while on leave.",
+    "The two‑year continuous service rule for paid leave is eliminated.",
+    "Non‑permanent staff still need at least one year of service for leave."
+   ],
+   "points_gu": [
+    "સ્ત્રીઓ ઇમેલ દ્વારા મેટરનિટી લીવ દરમિયાન નવું પદ મેળવી શકે છે.",
+    "પેઇડ લીવ માટેની બે વર્ષની સતત સેવા શરત દૂર કરવામાં આવી.",
+    "અસ્થાયી કર્મચારીઓ માટે ઓછામાં ઓછો એક વર્ષનો સેવા સમય જરૂરી છે."
+   ],
+   "context_en": "Gujarat state government administers civil services and implements employment policies for its staff.",
+   "context_gu": "ગુજરાત રાજ્ય સરકાર નાગરિક સેવાઓનું સંચાલન કરે છે અને તેના કર્મચારીઓ માટે નીતિઓ અમલમાં મૂકે છે.",
+   "remember_en": "Email joining replaces physical presence for maternity‑leave promotions.",
+   "remember_gu": "મેટરનિટી લીવમાં પ્રમોશન માટે ઇમેલ જોડાણ શારીરિક હાજરીની જગ્યાએ.",
+   "why_en": "Exam may ask about recent changes in state employment benefits.",
+   "why_gu": "પરીક્ષામાં રાજ્યની રોજગારી લાભોમાં તાજા ફેરફારો વિશે પ્રશ્નો આવી શકે.",
+   "details_en": "On 12 December 2026 the Gujarat state government revised its maternity leave policy for female government employees. The new rule permits a one‑day technical joining through email for any promotion, transfer or conversion to a permanent post that occurs while the employee is on maternity leave. This prevents women from having to interrupt their leave to appear in person. The amendment also removes the earlier requirement of two years of continuous service to qualify for paid maternity leave, while retaining a minimum one‑year service condition for non‑permanent staff. The standard maternity leave entitlement remains 180 days, and the changes aim to protect career progression and leave benefits for women employees.",
+   "details_gu": "12 ડિસેમ્બર 2026 ના રોજ ગુજરાત રાજ્ય સરકારએ સ્ત્રી સરકાર કર્મચારીઓ માટે મેટરનિટી લીવ નીતિમાં સુધારો કર્યો. નવી નિયમાવલી મુજબ, મેટરનિટી લીવ દરમિયાન કોઈપણ પ્રમોશન, ટ્રાન્સફર અથવા સ્થાયી પદમાં પરિવર્તન માટે એક દિવસનું ટેકનિકલ જોડાણ ઇમેલ દ્વારા કરી શકાય છે. આથી સ્ત્રીઓને શારીરિક રીતે હાજર રહેવું જરૂરી નથી. સુધારામાં પેઇડ મેટરનિટી લીવ માટેની બે વર્ષની સતત સેવા શરત દૂર કરવામાં આવી, જ્યારે અસ્થાયી કર્મચારીઓ માટે ઓછામાં ઓછો એક વર્ષનો સેવા સમય જરૂરી છે. મેટરનિટી લીવની કુલ અવધિ 180 દિવસ જ રહે છે, અને આ પગલાં સ્ત્રી કર્મચારીઓની કારકિર્દી અને લીવ લાભોનું રક્ષણ કરે છે.",
+   "mcq": {
+    "q_en": "What new method does Gujarat allow for women on maternity leave to join a promoted post?",
+    "q_gu": "મેટરનિટી લીવમાં રહેલી સ્ત્રીને પ્રમોશન પદમાં જોડાવા માટે ગુજરાત શું નવી પદ્ધતિ આપે છે?",
+    "o_en": [
+     "One‑day technical joining via email",
+     "Physical attendance on the last day of leave",
+     "Submission of a handwritten application",
+     "Online video conference joining"
+    ],
+    "o_gu": [
+     "ઇમેલ દ્વારા એક દિવસનું ટેકનિકલ જોડાણ",
+     "લીવના અંતિમ દિવસે શારીરિક હાજરી",
+     "હાથથી લખાયેલ અરજી સબમિટ કરવી",
+     "ઓનલાઇન વિડિયો કોન્ફરન્સ દ્વારા જોડાણ"
+    ],
+    "a": 0,
+    "e_en": "The rule permits a one‑day technical joining through email.",
+    "e_gu": "નિયમ ઇમેલ દ્વારા એક દિવસનું ટેકનિકલ જોડાણ મંજૂર કરે છે."
+   },
+   "id": "ca-gujarat-eases-maternity-leave-rules-for-women-employees",
+   "source": "https://english.gujaratsamachar.com/news/ahmedabad/gujarat-eases-maternity-leave-rules-women-can-get-promotions-permanent-jobs-without-physical-joining-61647440962",
+   "exam": {
+    "score": 6,
+    "why": "Maternity leave rule eases promotions, permanent jobs"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://english.gujaratsamachar.com/news/ahmedabad/gujarat-eases-maternity-leave-rules-women-can-get-promotions-permanent-jobs-without-physical-joining-61647440962"
+    }
+   ],
+   "by": "groq"
   }
  ]
 }
