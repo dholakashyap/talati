@@ -71,6 +71,99 @@
    "by": "groq"
   },
   {
+   "category": "international",
+   "title_en": "India and US sign landmark trade deal at G20 summit",
+   "title_gu": "G20 શિખરે ભારત‑યુએસ વેપાર કરાર પર હસ્તાક્ષર",
+   "summary_en": "India and the United States signed a trade agreement on Dec 14 2026 at the G20 summit in Miami, lowering tariffs for many Indian products.",
+   "summary_gu": "ભારત અને યુનાઇટેડ સ્ટેટ્સે 14 ડિસેમ્બર 2026 ના રોજ માઈએમીમાં થયેલ G20 શિખરે વેપાર કરાર પર હસ્તાક્ષર કર્યા, જેના દ્વારા ઘણા ભારતીય ઉત્પાદનો માટે શુલ્કમાં ઘટાડો થયો.",
+   "facts": [
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "14 December 2026",
+     "v_gu": "14 ડિસેમ્બર 2026"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "Miami, United States",
+     "v_gu": "માયામી, યુનાઇટેડ સ્ટેટ્સ"
+    },
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "Prime Minister Narendra Modi and President Donald Trump",
+     "v_gu": "પ્રધાનમંત્રી નરેન્દ્ર મોદી અને પ્રમુખ ડોનાલ્ડ ટ્રમ્પ"
+    },
+    {
+     "k_en": "Tariff rate",
+     "k_gu": "શુલ્ક દર",
+     "v_en": "17 % on eligible goods",
+     "v_gu": "યોગ્ય માલ પર 17 % શુલ્ક"
+    },
+    {
+     "k_en": "Product coverage",
+     "k_gu": "ઉત્પાદન આવરણ",
+     "v_en": "1,850 categories worth $16 billion",
+     "v_gu": "1,850 શ્રેણીઓ, $16 બિલિયન મૂલ્ય"
+    }
+   ],
+   "points_en": [
+    "Deal aims to raise bilateral trade to $500 billion by 2030.",
+    "It gives Indian exporters more certainty in the US market.",
+    "The agreement was signed during the 21st G20 Leaders’ Summit."
+   ],
+   "points_gu": [
+    "લક્ષ્ય 2030 સુધી વેપાર $500 બિલિયન સુધી વધારવું.",
+    "ભારતીય નિકાસકારો માટે યુ.એસ. બજારમાં સ્થિરતા.",
+    "21મી G20 શિખર દરમિયાન કરાર પર હસ્તાક્ષર."
+   ],
+   "context_en": "The Group of Twenty (G20) is an international forum of the world’s largest economies, meeting in Miami in 2026.",
+   "context_gu": "G20 (ગ્રુપ ઓફ ટ્વેન્ટી) વિશ્વની મોટી અર્થવ્યવસ્થાઓનું આંતરરાષ્ટ્રીય મંચ છે, 2026 માં માઈએમીમાં મળ્યું.",
+   "remember_en": "India‑US trade deal, 17% tariff, 1,850 product categories.",
+   "remember_gu": "ભારત‑યુએસ વેપાર કરાર, 17% શુલ્ક, 1,850 ઉત્પાદન શ્રેણીઓ.",
+   "why_en": "Exam may ask about the deal’s tariff rate and its impact on Indian exports.",
+   "why_gu": "પરીક્ષામાં કરારનું શુલ્ક દર અને નિકાસ પર અસર પૂછાઈ શકે.",
+   "details_en": "On 14 December 2026, Prime Minister Narendra Modi and US President Donald Trump signed a trade agreement at the 21st G20 Leaders’ Summit in Miami. The interim deal lowers the tariff on eligible Indian goods to 17 percent, a rate lower than that faced by Bangladesh, Indonesia and Vietnam. It covers about 1,850 product categories, representing roughly $16 billion of Indian exports, and aims to push bilateral trade to $500 billion by 2030. The agreement is expected to give Indian exporters greater predictability and a competitive edge in the US market.",
+   "details_gu": "14 ડિસેમ્બર 2026 ના રોજ પ્રધાનમંત્રી નરેન્દ્ર મોદી અને પ્રમુખ ડોનાલ્ડ ટ્રમ્પે માઈએમીમાં થયેલ 21મી G20 શિખરે વેપાર કરાર પર હસ્તાક્ષર કર્યા. આ તાત્કાલિક કરારમાં યોગ્ય ભારતીય માલ માટે શુલ્ક 17 પ્રતિશત સુધી ઘટાડવામાં આવ્યો, જે બાંગ્લાદેશ, ઇન્ડોનેશિયા અને વિયેતનામ કરતાં નીચો છે. કરારમાં લગભગ 1,850 ઉત્પાદન શ્રેણીઓ, અંદાજે $16 બિલિયન મૂલ્યની નિકાસ, સામેલ છે અને 2030 સુધી દ્વિપક્ષીય વેપાર $500 બિલિયન સુધી વધારવાનો લક્ષ્ય છે. આથી ભારતીય નિકાસકારોને વધુ સ્થિરતા અને યુ.એસ. બજારમાં સ્પર્ધાત્મકતા મળશે.",
+   "mcq": {
+    "q_en": "What tariff rate was set for eligible Indian goods in the India‑US trade deal signed at the G20 summit?",
+    "q_gu": "G20 શિખરે હસ્તાક્ષર થયેલ ભારત‑યુએસ વેપાર કરારમાં યોગ્ય ભારતીય માલ માટે કયો શુલ્ક દર નક્કી થયો?",
+    "o_en": [
+     "10 %",
+     "15 %",
+     "17 %",
+     "20 %"
+    ],
+    "o_gu": [
+     "10 %",
+     "15 %",
+     "17 %",
+     "20 %"
+    ],
+    "a": 2,
+    "e_en": "The agreement lowered the tariff to 17 % on eligible goods.",
+    "e_gu": "સમજૂતીમાં યોગ્ય માલ માટે શુલ્ક 17 % સુધી ઘટાડવામાં આવ્યો."
+   },
+   "id": "ca-india-and-us-sign-landmark-trade-deal-at-g20-summit",
+   "source": "https://www.thehindu.com/news/international/pm-modi-donald-trump-g20-leaders-summit-meet-miami/article71815376.ece",
+   "exam": {
+    "score": 8,
+    "why": "India‑US G20 trade deal, major"
+   },
+   "sources": [
+    {
+     "name": "The Hindu (World)",
+     "url": "https://www.thehindu.com/news/international/pm-modi-donald-trump-g20-leaders-summit-meet-miami/article71815376.ece"
+    },
+    {
+     "name": "Business Standard (Economy)",
+     "url": "https://www.business-standard.com/economy/news/donald-trump-says-us-india-will-sign-trade-deal-at-g20-summit-126121500045_1.html"
+    }
+   ],
+   "by": "groq"
+  },
+  {
    "category": "schemes",
    "title_en": "Over 34,000 Amreli consumers join PM Surya Ghar solar rooftop scheme",
    "title_gu": "અમરેલીમાં ૩૪,૦૫૫ ગ્રાહકો પ્રધાનમંત્રી સૂર્ય ઘર યોજનામાં જોડાયા",
@@ -497,6 +590,190 @@
     {
      "name": "Business Standard (Economy)",
      "url": "https://www.business-standard.com/economy/news/inflation-data-india-eu-trade-deal-fta-pmi-forex-reserves-modi-visit-cpi-126121400204_1.html"
+    }
+   ],
+   "by": "groq"
+  },
+  {
+   "category": "economy",
+   "title_en": "Finance Minister holds pre‑Budget talks with states on Dec 14, 2026",
+   "title_gu": "નાણાંમંત્રીએ 14 ડિસેમ્બર, 2026ને રાજ્યો સાથે પ્રી‑બજેટ ચર્ચા કરી",
+   "summary_en": "Union Finance Minister Nirmala Sitharaman met chief ministers and other officials in Delhi on Dec 14, 2026 before the 2027‑28 budget.",
+   "summary_gu": "કેન્દ્રિય નાણાંમંત્રિ નિર્મલા સિથારમન 14 ડિસેમ્બર, 2026ને દિલ્હી માં રાજ્યોના મુખ્યમંત્રીઓ અને અન્ય અધિકારીઓ સાથે 2027‑28 બજેટ પહેલાં મળ્યા.",
+   "facts": [
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "Nirmala Sitharaman",
+     "v_gu": "નર્મલા સિથારમન"
+    },
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "pre‑Budget consultation",
+     "v_gu": "પ્રી‑બજેટ પરામર્શ"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "December 14, 2026",
+     "v_gu": "૧૪ ડિસેમ્બર, ૨૦૨૬"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "Delhi, Ministry of Finance",
+     "v_gu": "દિલ્હી, નાણાં મંત્રાલય"
+    },
+    {
+     "k_en": "Attendees",
+     "k_gu": "ભાગ લેનારાઓ",
+     "v_en": "CMs of Assam, Delhi, Karnataka, Kerala, Maharashtra, Manipur, Meghalaya, Nagaland, Sikkim; DCMs of Arunachal Pradesh, Rajasthan, Telangana; state finance ministers",
+     "v_gu": "અસમ, દિલ્હી, કર્નાટક, કેરળ, મહારાષ્ટ્ર, મનિપુર, મેઘાલય, નાગાલેન્ડ, સિક્કિમના મુખ્યમંત્રીઓ; અરુણાચલ પ્રદેશ, રાજસ્થાન, તેલંગાણાના ઉપમુખમંત્રીઓ; રાજ્યોના નાણાંમંત્રીઓ"
+    }
+   ],
+   "points_en": [
+    "The meeting was chaired by the Finance Minister.",
+    "Secretaries of Economic Affairs, Expenditure and Revenue also attended.",
+    "It precedes the Union Budget 2027‑28 scheduled for Feb 1, 2027."
+   ],
+   "points_gu": [
+    "મુલાકાત નાણાંમંત્રીએ અધ્યક્ષતા કરી.",
+    "આર્થિક બાબતો, ખર્ચ અને આવક વિભાગોના સચિવો પણ હાજર હતા.",
+    "આ 1 ફેબ્રુઆરી, 2027ને રજૂ થનારા યુનિયન બજેટ 2027‑28 પહેલાં છે."
+   ],
+   "context_en": "The Union Finance Ministry conducts pre‑Budget consultations with states to gather inputs before presenting the annual Union Budget.",
+   "context_gu": "યુનિયન નાણાં મંત્રાલય રાજ્યઓ સાથે પ્રી‑બજેટ પરામર્શ કરે છે જેથી યુનિયન બજેટ રજૂ કરતા પહેલા તેમની જરૂરિયાતો જાણે.",
+   "remember_en": "Finance Minister Nirmala Sitharaman led the Dec 14, 2026 pre‑Budget meeting.",
+   "remember_gu": "નાણાંમંત્રિ નર્મલા સિથારમને 14 ડિસેમ્બર, 2026ની પ્રી‑બજેટ બેઠકનું નેતૃત્વ કર્યું.",
+   "why_en": "Exam may ask who chaired the pre‑Budget talks and when they occurred.",
+   "why_gu": "પરીક્ષામાં કોણે પ્રી‑બજેટ ચર્ચા અધ્યક્ષતા કરી અને ક્યારે થઈ તે પૂછાઈ શકે.",
+   "details_en": "On December 14, 2026, Union Finance Minister Nirmala Sitharaman chaired a pre‑Budget consultation in Delhi. Chief Ministers of nine states – Assam, Delhi, Karnataka, Kerala, Maharashtra, Manipur, Meghalaya, Nagaland and Sikkim – and Deputy Chief Ministers of Arunachal Pradesh, Rajasthan and Telangana attended, along with state finance ministers and senior officials of the Ministry of Finance. Secretaries of Economic Affairs, Expenditure and Revenue were also present. The meeting is part of a series of stakeholder engagements ahead of the Union Budget 2027‑28, which will be presented on February 1, 2027.",
+   "details_gu": "14 ડિસેમ્બર, 2026ને, યુનિયન નાણાંમંત્રિ નર્મલા સિથારમન દ્વારા દિલ્હી માં પ્રી‑બજેટ પરામર્શનું અધ્યક્ષપદ કરવામાં આવ્યું. અસમ, દિલ્હી, કર્નાટક, કેરળ, મહારાષ્ટ્ર, મનિપુર, મેઘાલય, નાગાલેન્ડ અને સિક્કિમના મુખ્યમંત્રીઓ તેમજ અરુણાચલ પ્રદેશ, રાજસ્થાન અને તેલંગાણાના ઉપમુખમંત્રીઓ, રાજ્યોના નાણાંમંત્રીઓ અને નાણાં મંત્રાલયના સિનિયર અધિકારીઓ હાજર હતા. આર્થિક બાબતો, ખર્ચ અને આવક વિભાગોના સચિવો પણ હાજર હતા. આ બેઠક 2027‑28 યુનિયન બજેટ પહેલાંની stakeholder ચર્ચાઓનો ભાગ છે, જે 1 ફેબ્રુઆરી, 2027ને રજૂ થશે.",
+   "mcq": {
+    "q_en": "Who chaired the pre‑Budget consultation held on December 14, 2026?",
+    "q_gu": "14 ડિસેમ્બર, 2026ને યોજાયેલ પ્રી‑બજેટ પરામર્શનું અધ્યક્ષપદ કોણે કર્યું?",
+    "o_en": [
+     "Chief Minister of Delhi",
+     "Union Finance Minister Nirmala Sitharaman",
+     "Prime Minister of India",
+     "Union Home Minister"
+    ],
+    "o_gu": [
+     "દિલ્હીનું મુખ્યમંત્રિ",
+     "યુનિયન નાણાંમંત્રિ નર્મલા સિથારમન",
+     "ભારતના પ્રધાનમંત્રી",
+     "યુનિયન ઘરમંત્રિ"
+    ],
+    "a": 1,
+    "e_en": "The meeting was chaired by Union Finance Minister Nirmala Sitharaman.",
+    "e_gu": "મુલાકાતનું અધ્યક્ષપદ યુનિયન નાણાંમંત્રિ નર્મલા સિથારમને કર્યું."
+   },
+   "id": "ca-finance-minister-holds-pre-budget-talks-with-states-on-dec-1",
+   "source": "https://www.thehindu.com/news/national/nirmala-sitharaman-holds-pre-budget-consultation-with-states-and-uts/article71815551.ece",
+   "exam": {
+    "score": 6,
+    "why": "Pre‑budget consult, fiscal relevance"
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/nirmala-sitharaman-holds-pre-budget-consultation-with-states-and-uts/article71815551.ece"
+    }
+   ],
+   "by": "groq"
+  },
+  {
+   "category": "gujarat",
+   "title_en": "Ketan Construction wins Rs 1.38 bn Daman Ganga barrage contract",
+   "title_gu": "કેતન કન્સ્ટ્રક્શનને ડામન ગંગા બેરેજ માટે ૧.૩૮ બિલિયન રૂપીનું કરાર",
+   "summary_en": "The Gujarat government awarded Ketan Construction a Rs 1.38 bn contract to build and maintain the Daman Ganga barrage near Namdha, Valsad.",
+   "summary_gu": "ગુજરાત સરકારે કેતન કન્સ્ટ્રક્શનને નામ્ધા, વળસાડની નજીક ડામન ગંગા બેરેજનું નિર્માણ અને જાળવણી માટે ૧.૩૮ બિલિયન રૂપી કરાર આપ્યો.",
+   "facts": [
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "Ketan Construction",
+     "v_gu": "કેતન કન્સ્ટ્રક્શન"
+    },
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "Daman Ganga barrage EPC contract",
+     "v_gu": "ડામન ગંગા બેરેજ EPC કરાર"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "Near Namdha village, Vapi taluka, Valsad district",
+     "v_gu": "નમ્ધા ગામ, વાપી તાલુકો, વળસાડ જિલ્લો"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "Tender issued 10 Dec 2026, completion within 30 months",
+     "v_gu": "ટેન્ડર 10 ડિસેમ્બર 2026, 30 મહિનામાં પૂર્ણ"
+    },
+    {
+     "k_en": "Amount",
+     "k_gu": "રકમ",
+     "v_en": "Rs 1,384,056,471.29",
+     "v_gu": "રૂ. ૧,૩૮૪,૦૫૬,૪૭૧.૨૯"
+    },
+    {
+     "k_en": "Post‑contract duty",
+     "k_gu": "પદ",
+     "v_en": "10‑year operation & maintenance",
+     "v_gu": "૧૦ વર્ષની ઓપરેશન‑મેઇન્ટેનન્સ"
+    }
+   ],
+   "points_en": [
+    "Project aims to improve water resource management.",
+    "Bank protection works will safeguard the riverbank.",
+    "Ketan Construction is a subsidiary of Hella Infra Market."
+   ],
+   "points_gu": [
+    "પ્રોજેક્ટ પાણી સંસાધન વ્યવસ્થાપન સુધારે છે.",
+    "બેંક પ્રોટેક્શન કામો નદી કિનારો સુરક્ષિત કરે છે.",
+    "કેતન કન્સ્ટ્રક્શન હેલ્લા ઇન્ફ્રા માર્કેટની સહાયક કંપની છે."
+   ],
+   "context_en": "The Narmada, Water Resources, Water Supply and Kalpsar Department handles water‑related projects in Gujarat.",
+   "context_gu": "નર્મદા, જળસંસાધન, જળ પુરવઠો અને કલ્પસર વિભાગ ગુજરાતમાં જળ સંબંધિત પ્રોજેક્ટો સંભાળે છે.",
+   "remember_en": "Ketan Construction, Rs 1.38 bn, Daman Ganga barrage, 30 months, 10 years O&M.",
+   "remember_gu": "કેતન કન્સ્ટ્રક્શન, ૧.૩૮ બિલિયન, ડામન ગંગા બેરેજ, ૩૦ મહિના, ૧૦ વર્ષ O&M.",
+   "why_en": "Shows Gujarat's focus on water infrastructure and long‑term maintenance contracts.",
+   "why_gu": "ગુજરાતની જળ ઈન્ફ્રાસ્ટ્રક્ચર અને લાંબા ગાળાની જાળવણી કરારોને દર્શાવે છે.",
+   "details_en": "On 10 December 2026 the Narmada, Water Resources, Water Supply and Kalpsar Department issued a tender for the engineering, procurement and construction of a barrage on the Daman Ganga river. Ketan Construction, a subsidiary of Hella Infra Market, won the contract worth Rs 1,384,056,471.29. The work will be carried out near Namdha village in Vapi taluka of Valsad district and must be finished within 30 months. After the barrage is built, the company will also provide operation and maintenance services for ten years, ensuring the structure’s durability and riverbank protection.",
+   "details_gu": "10 ડિસેમ્બર 2026ને નર્મદા, જળસંસાધન, જળ પુરવઠો અને કલ્પસર વિભાગે ડામન ગંગા નદી પર બેરેજની એન્જિનિયરિંગ, પ્રોક્યોરમેન્ટ અને કન્સ્ટ્રક્શન માટે ટેન્ડર જારી કર્યો. હેલ્લા ઇન્ફ્રા માર્કેટની સહાયક કંપની કેતન કન્સ્ટ્રક્શનએ રૂ. ૧,૩૮૪,૦૫૬,૪૭૧.૨૯ મૂલ્યનો કરાર જીતી લીધો. કામ નામ્ધા ગામ, વાપી તાલુકો, વળસાડમાં થશે અને 30 મહિનામાં પૂર્ણ કરવું પડશે. બેરેજ પૂર્ણ થયા પછી કંપની 10 વર્ષની ઓપરેશન‑મેઇન્ટેનન્સ સેવા પણ આપશે, જેથી બંધારણની ટકાઉપણું અને નદી કિનારો સુરક્ષિત રહેશે.",
+   "mcq": {
+    "q_en": "Which company received the Rs 1.38 bn contract to build the Daman Ganga barrage?",
+    "q_gu": "કયા કંપનીને ડામન ગંગા બેરેજનું ૧.૩૮ બિલિયન રૂપી કરાર મળ્યું?",
+    "o_en": [
+     "Berger Paints India",
+     "Hafele",
+     "Ketan Construction",
+     "Sheth Realty"
+    ],
+    "o_gu": [
+     "બર્જર પેઈન્ટ્સ ઈન્ડિયા",
+     "હાફેલે",
+     "કેતન કન્સ્ટ્રક્શન",
+     "શેઠ રિયાલ્ટી"
+    ],
+    "a": 2,
+    "e_en": "Ketan Construction was awarded the contract.",
+    "e_gu": "કેતન કન્સ્ટ્રક્શનને કરાર મળ્યો હતો."
+   },
+   "id": "ca-ketan-construction-wins-rs-1-38-bn-daman-ganga-barrage-contr",
+   "source": "https://www.constructionworld.in/policy-updates-and-economic-news/ketan-construction-wins-rs.-1.38-bn-gujarat-barrage-contract/101912",
+   "exam": {
+    "score": 6,
+    "why": "Barrage contract, infrastructure significance"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://www.constructionworld.in/policy-updates-and-economic-news/ketan-construction-wins-rs.-1.38-bn-gujarat-barrage-contract/101912"
     }
    ],
    "by": "groq"
