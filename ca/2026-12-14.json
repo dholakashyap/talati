@@ -89,6 +89,259 @@
     }
    ],
    "by": "groq"
+  },
+  {
+   "category": "economy",
+   "title_en": "RBI lifts repo rate to 6% amid rising inflation and excess liquidity",
+   "title_gu": "રિઝર્વ બેંક ઓફ ઇન્ડિયાએ રેપો દર 6% સુધી વધાર્યો",
+   "summary_en": "On 4 December the RBI raised the repo rate to 6% as inflation stayed above target and excess money flooded the banking system.",
+   "summary_gu": "4 ડિસેમ્બરે RBIએ રેપો દર 6% સુધી વધાર્યો, કારણ કે મહંગાઈ લક્ષ્યથી ઉપર હતી અને બેંકિંગ સિસ્ટમમાં વધુ નાણાં આવ્યા હતા.",
+   "facts": [
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "Repo rate increased to 6%",
+     "v_gu": "રેપો દર 6% સુધી વધ્યો"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "4 December 2023",
+     "v_gu": "4 ડિસેમ્બર 2023"
+    },
+    {
+     "k_en": "Why",
+     "k_gu": "શા માટે",
+     "v_en": "Retail inflation 6.09% in October",
+     "v_gu": "રિટેલ મહંગાઈ ઓક્ટોબરમાં 6.09%"
+    },
+    {
+     "k_en": "Amount",
+     "k_gu": "રકમ",
+     "v_en": "$143 billion foreign‑currency swap window",
+     "v_gu": "$143 બિલિયન વિદેશી કરન્સી સ્વેપ વિન્ડો"
+    },
+    {
+     "k_en": "Liquidity",
+     "k_gu": "લિક્વિડિટી",
+     "v_en": "Surplus liquidity above ₹11 lakh crore in Sep",
+     "v_gu": "સપ્ટેમ્બરમાં ₹11 લાખ કરોડથી વધુ વધારાની લિક્વિડિટી"
+    }
+   ],
+   "points_en": [
+    "Broad money grew 16.2% YoY, up from 9.8% a year earlier.",
+    "Bank credit expanded 19.3% YoY.",
+    "Core inflation rose to 4.5% early 2024."
+   ],
+   "points_gu": [
+    "બ્રોડ મની વર્ષ-દર-વર્ષ 16.2% વધી, અગાઉ 9.8% હતી.",
+    "બેંક ક્રેડિટ વર્ષ-દર-વર્ષ 19.3% વધ્યો.",
+    "કોર મહંગાઈ 4.5% સુધી વધી."
+   ],
+   "context_en": "The Reserve Bank of India (RBI) is India’s central bank, headquartered in Mumbai, responsible for monetary policy.",
+   "context_gu": "રિઝર્વ બેંક ઓફ ઇન્ડિયા (RBI) ભારતનું કેન્દ્રિય બેંક છે, તેનું મુખ્યાલય મુંબઈમાં છે અને નાણાકીય નીતિ માટે જવાબદાર છે.",
+   "remember_en": "RBI raised repo rate to 6% on 4 Dec 2023.",
+   "remember_gu": "RBIએ 4 ડિસેમ્બર 2023ને રેપો દર 6% સુધી વધાર્યો.",
+   "why_en": "Shows how RBI tackles inflation and excess money supply.",
+   "why_gu": "મહંગાઈ અને વધારાની નાણાકીય પુરવઠા સામે RBIની કાર્યવાહી દર્શાવે છે.",
+   "details_en": "On 4 December 2023 the Reserve Bank of India increased the repo rate by 50 basis points to 6%. The move came after retail inflation hit 6.09% in October, driven by food price spikes. Earlier, the RBI had attracted about $143 billion through a special foreign‑currency swap window, which helped steady the rupee but added huge liquidity to banks. By September, surplus liquidity topped ₹11 lakh crore, pushing broad money growth to 16.2% and bank credit growth to 19.3% year‑on‑year. Core inflation also rose to 4.5%, indicating demand‑side pressure despite a strong harvest expected to ease food prices.",
+   "details_gu": "4 ડિસેમ્બર 2023ને રિઝર્વ બેંક ઓફ ઇન્ડિયાએ રેપો દરમાં 50 બેઝિસ પોઇન્ટની વધારાથી 6% સુધી લાવ્યો. આ પગલું ઓક્ટોબરમાં રિટેલ મહંગાઈ 6.09% સુધી પહોંચ્યા પછી લેવાયું, જે ખાદ્ય કિંમતોમાં વધારો કારણે હતું. અગાઉ RBIએ ખાસ વિદેશી કરન્સી સ્વેપ વિન્ડો દ્વારા લગભગ $143 બિલિયન આકર્ષ્યા, જેના કારણે રૂપિયા સ્થિર થયો, પણ બેંકોમાં મોટી લિક્વિડિટી આવી. સપ્ટેમ્બરમાં વધારાની લિક્વિડિટી ₹11 લાખ કરોડથી વધુ થઈ, જેના કારણે બ્રોડ મની વૃદ્ધિ 16.2% અને બેંક ક્રેડિટ વૃદ્ધિ 19.3% વર્ષ‑દર‑વર્ષ થઈ. કોર મહંગાઈ 4.5% સુધી વધીને માંગ‑પક્ષી દબાણ દર્શાવ્યું, જ્યારે રબીની પાકથી ખાદ્ય કિંમતોમાં રાહતની અપેક્ષા છે.",
+   "mcq": {
+    "q_en": "What was the repo rate set to by the RBI on 4 December 2023?",
+    "q_gu": "4 ડિસેમ્બર 2023ને RBIએ રેપો દર કેટલો નક્કી કર્યો?",
+    "o_en": [
+     "5.5%",
+     "6%",
+     "6.5%",
+     "7%"
+    ],
+    "o_gu": [
+     "5.5%",
+     "6%",
+     "6.5%",
+     "7%"
+    ],
+    "a": 1,
+    "e_en": "The RBI raised the repo rate to 6% on that date.",
+    "e_gu": "RBIએ તે દિવસે રેપો દર 6% સુધી વધાર્યો."
+   },
+   "id": "ca-rbi-lifts-repo-rate-to-6-amid-rising-inflation-and-excess-li",
+   "source": "https://www.thehindu.com/business/Economy/why-the-rbi-may-raise-rates-further/article71810713.ece",
+   "exam": {
+    "score": 7,
+    "why": "RBI may raise rates further"
+   },
+   "sources": [
+    {
+     "name": "The Hindu (Economy)",
+     "url": "https://www.thehindu.com/business/Economy/why-the-rbi-may-raise-rates-further/article71810713.ece"
+    }
+   ],
+   "by": "groq"
+  },
+  {
+   "category": "economy",
+   "title_en": "RBI raises rates by 0.5% – traders expect tightening to end",
+   "title_gu": "રિઝર્વ બેંક ઓફ ઈન્ડિયા 0.5% દર વધારો – ટ્રેડર્સને લાગે છે કડકતા સમાપ્ત",
+   "summary_en": "The Reserve Bank of India increased the policy rate by half a percentage point, its biggest rise in over four years. Traders now think further hikes may stop.",
+   "summary_gu": "રિઝર્વ બેંક ઓફ ઈન્ડિયાએ નીતિ દરમાં અડધી ટકા વધારો કર્યો, ચાર વર્ષમાં સૌથી મોટો વધારો. ટ્રેડર્સને લાગે છે કે હવે વધુ વધારો નહીં થાય.",
+   "facts": [
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "Policy rate increased by 0.5 percentage points",
+     "v_gu": "નિતી દરમાં 0.5 ટકા વધારો"
+    },
+    {
+     "k_en": "Post",
+     "k_gu": "પદ",
+     "v_en": "Reserve Bank of India (RBI) decision",
+     "v_gu": "રિઝર્વ બેંક ઓફ ઈન્ડિયા (RBI) નો નિર્ણય"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "Most recent meeting (2024)",
+     "v_gu": "તાજેતરની બેઠક (2024)"
+    },
+    {
+     "k_en": "Significance",
+     "k_gu": "મહત્વ",
+     "v_en": "Biggest hike in over four years",
+     "v_gu": "ચાર વર્ષથી સૌથી મોટો વધારો"
+    }
+   ],
+   "points_en": [
+    "Traders see the gap between two‑ and ten‑year swaps narrowing.",
+    "The one‑ to five‑year spread has already turned negative."
+   ],
+   "points_gu": [
+    "ટ્રેડર્સને બે‑અને દસ‑વર્ષની સ્વેપ્સ વચ્ચેનો અંતર ઘટતો દેખાય છે.",
+    "એક‑થી પાંચ‑વર્ષનો સ્પ્રેડ પહેલેથી નકારાત્મક થઈ ગયો છે."
+   ],
+   "context_en": "The Reserve Bank of India is India's central bank, headquartered in Mumbai, responsible for monetary policy.",
+   "context_gu": "રિઝર્વ બેંક ઓફ ઈન્ડિયા ભારતનું કેન્દ્રિય બેંક છે, જેનું મુખ્યાલય મુંબઈમાં છે અને નાણાકીય નીતિ માટે જવાબદાર છે.",
+   "remember_en": "RBI's 0.5% hike was the biggest in over four years.",
+   "remember_gu": "RBI નો 0.5% વધારો ચાર વર્ષથી સૌથી મોટો હતો.",
+   "why_en": "Exam may ask about recent RBI policy moves and market expectations.",
+   "why_gu": "પરીક્ષામાં RBI ની તાજી નીતિ અને બજારની અપેક્ષાઓ વિશે પ્રશ્નો હોઈ શકે.",
+   "details_en": "The Reserve Bank of India raised its policy rate by half a percentage point, marking the largest increase in more than four years. Nomura Holdings analysts say this move may have lessened the need for further tightening, and traders now see the end of rate hikes approaching. Market data shows the spread between two‑ and ten‑year interest rate swaps is close to inverting, while the one‑ to five‑year spread has already turned negative, indicating reduced inflation pressure.",
+   "details_gu": "રિઝર્વ બેંક ઓફ ઈન્ડિયાએ નીતિ દરમાં અડધી ટકા વધારો કર્યો, જે ચાર વર્ષથી સૌથી મોટો વધારો છે. નોમુરા હોલ્ડિંગ્સના વિશ્લેષકોનું માનવું છે કે આ પગલાંથી વધુ કડકતા જરૂરી ન રહી શકે, અને ટ્રેડર્સને લાગે છે કે દર વધારાની પ્રક્રિયા સમાપ્ત થવાની છે. બજાર ડેટા દર્શાવે છે કે બે‑અને દસ‑વર્ષની સ્વેપ્સ વચ્ચેનો અંતર ઇન્વર્ટ થવાના કિનારે છે, જ્યારે એક‑થી પાંચ‑વર્ષનો સ્પ્રેડ પહેલેથી નકારાત્મક થઈ ગયો છે, જે મહંગાઈનું દબાણ ઘટતું દર્શાવે છે.",
+   "mcq": {
+    "q_en": "What was the size of the recent RBI policy rate increase?",
+    "q_gu": "RBI ના તાજા નીતિ દર વધારાનો કદ કેટલો હતો?",
+    "o_en": [
+     "0.25%",
+     "0.5%",
+     "0.75%",
+     "1%"
+    ],
+    "o_gu": [
+     "0.25%",
+     "0.5%",
+     "0.75%",
+     "1%"
+    ],
+    "a": 1,
+    "e_en": "The RBI raised the rate by half a percentage point (0.5%).",
+    "e_gu": "RBI એ દરમાં અડધી ટકા (0.5%) વધારો કર્યો."
+   },
+   "id": "ca-rbi-raises-rates-by-0-5-traders-expect-tightening-to-end",
+   "source": "https://www.business-standard.com/economy/news/traders-see-rbi-nearing-end-of-rate-hikes-despite-inflation-concerns-126121400109_1.html",
+   "exam": {
+    "score": 7,
+    "why": "Traders see RBI nearing end of rate hikes"
+   },
+   "sources": [
+    {
+     "name": "Business Standard (Economy)",
+     "url": "https://www.business-standard.com/economy/news/traders-see-rbi-nearing-end-of-rate-hikes-despite-inflation-concerns-126121400109_1.html"
+    }
+   ],
+   "by": "groq"
+  },
+  {
+   "category": "economy",
+   "title_en": "India's October retail inflation hits 6.09%, above RBI limit",
+   "title_gu": "ઓક્ટોબરમાં ભારતની રિટેલ મહંગાઈ 6.09% સુધી, RBI મર્યાદા ઉપર",
+   "summary_en": "Retail inflation rose to 6.09% in October, crossing the Reserve Bank of India's 6% tolerance band.",
+   "summary_gu": "રિટેલ મહંગાઈ ઓક્ટોબરમાં 6.09% સુધી વધીને RBIની 6% મર્યાદા પાર કરી.",
+   "facts": [
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "Retail inflation 6.09%",
+     "v_gu": "રિટેલ મહંગાઈ 6.09%"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "October 2023",
+     "v_gu": "ઓક્ટોબર 2023"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "India",
+     "v_gu": "ભારત"
+    },
+    {
+     "k_en": "Limit",
+     "k_gu": "મર્યાદા",
+     "v_en": "RBI upper tolerance 6%",
+     "v_gu": "RBIની ઉપરની સહનશક્તિ 6%"
+    }
+   ],
+   "points_en": [
+    "Inflation data is a key focus for policymakers this week.",
+    "Higher inflation may affect interest‑rate decisions.",
+    "The figure exceeds the Reserve Bank of India's comfort zone."
+   ],
+   "points_gu": [
+    "મહંગાઈ ડેટા આ અઠવાડિયે નીતિનિર્માતાઓ માટે મુખ્ય છે.",
+    "વધેલી મહંગાઈ વ્યાજદર નિર્ણયને અસર કરી શકે છે.",
+    "આ આંકડો RBIની સહનશક્તિ મર્યાદા કરતાં વધારે છે."
+   ],
+   "context_en": "The Reserve Bank of India (RBI) aims to keep inflation within 2‑6% band.",
+   "context_gu": "રિઝર્વ બેંક ઓફ ઈન્ડિયા (RBI) મહંગાઈને 2‑6% વચ્ચે રાખવા પ્રયત્ન કરે છે.",
+   "remember_en": "October 2023 retail inflation = 6.09%, above RBI limit.",
+   "remember_gu": "ઓક્ટોબર 2023 રિટેલ મહંગાઈ = 6.09%, RBI મર્યાદા ઉપર.",
+   "why_en": "Exam may ask inflation rate and RBI tolerance level.",
+   "why_gu": "પરીક્ષામાં મહંગાઈ દર અને RBIની સહનશક્તિ પૂછાઈ શકે.",
+   "details_en": "In October, India's retail price index rose to 6.09 per cent, crossing the Reserve Bank of India's upper tolerance limit of 6 per cent. The rise is part of the weekly policy focus on inflation and unemployment data, which influences monetary policy decisions.",
+   "details_gu": "ઓક્ટોબરમાં, ભારતનું રિટેલ કિંમતો સૂચકાંક 6.09 ટકા સુધી વધ્યું, જે RBIની ઉપરની સહનશક્તિ 6 ટકા પાર કરે છે. આ વધારો અઠવાડિયાની નીતિ ચર્ચામાં મહંગાઈ અને બેરોજગારી ડેટા સાથે જોડાયેલો છે, જે મોનિટરી નીતિ નિર્ણયને અસર કરે છે.",
+   "mcq": {
+    "q_en": "What was India's retail inflation rate in October 2023?",
+    "q_gu": "ઓક્ટોબર 2023માં ભારતની રિટેલ મહંગાઈ દર શું હતી?",
+    "o_en": [
+     "5.5%",
+     "6.09%",
+     "6.5%",
+     "7.0%"
+    ],
+    "o_gu": [
+     "5.5%",
+     "6.09%",
+     "6.5%",
+     "7.0%"
+    ],
+    "a": 1,
+    "e_en": "The sources state retail inflation rose to 6.09% in October.",
+    "e_gu": "સ્રોતો મુજબ ઓક્ટોબરમાં રિટેલ મહંગાઈ 6.09% સુધી વધેલી."
+   },
+   "id": "ca-india-s-october-retail-inflation-hits-6-09-above-rbi-limit",
+   "source": "https://www.business-standard.com/economy/news/inflation-data-india-eu-trade-deal-fta-pmi-forex-reserves-modi-visit-cpi-126121400204_1.html",
+   "exam": {
+    "score": 6,
+    "why": "Weekly policy watch: inflation, EU trade deal"
+   },
+   "sources": [
+    {
+     "name": "Business Standard (Economy)",
+     "url": "https://www.business-standard.com/economy/news/inflation-data-india-eu-trade-deal-fta-pmi-forex-reserves-modi-visit-cpi-126121400204_1.html"
+    }
+   ],
+   "by": "groq"
   }
  ]
 }
