@@ -2,6 +2,75 @@
  "date": "2026-12-14",
  "items": [
   {
+   "category": "economy",
+   "title_en": "Retail inflation rises to 6.17% in November",
+   "title_gu": "નવેમ્બર માં રિટેલ મોંઘવારી 6.17% સુધી વધી",
+   "summary_en": "Retail inflation reached 6.17% in November, above the RBI's 6% ceiling.",
+   "summary_gu": "નવેમ્બરમાં રિટેલ મોંઘવારી 6.17% સુધી પહોંચી, RBI ની 6% મર્યાદા કરતાં વધુ.",
+   "facts": [
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "Retail inflation 6.17%",
+     "v_gu": "રિટેલ મોંઘવારી 6.17%"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "November",
+     "v_gu": "નવેમ્બર"
+    },
+    {
+     "k_en": "Previous rate",
+     "k_gu": "પહેલાનો દર",
+     "v_en": "6.09% in October",
+     "v_gu": "ઓક્ટોબરમાં 6.09%"
+    }
+   ],
+   "points_en": [],
+   "points_gu": [],
+   "context_en": "Retail inflation measures price changes of consumer goods and services.",
+   "context_gu": "રિટેલ મોંઘવારી ઉપભોક્તા માલ અને સેવાઓની કિંમતોમાં ફેરફારોને માપે છે.",
+   "remember_en": "Retail inflation stayed above RBI's 6% ceiling in November.",
+   "remember_gu": "રિટેલ મોંઘવારી નવેમ્બરમાં RBI ની 6% મર્યાદા ઉપર રહી.",
+   "why_en": "Shows price pressure and RBI's monetary policy challenge.",
+   "why_gu": "મોંઘવારી દબાણ અને RBI ની નાણાકીય નીતિની પડકાર દર્શાવે છે.",
+   "details_en": "",
+   "details_gu": "",
+   "mcq": {
+    "q_en": "What was the retail inflation rate in India for November 2023?",
+    "q_gu": "નવેમ્બર 2023 માં ભારતની રિટેલ મોંઘવારીનો દર શું હતો?",
+    "o_en": [
+     "6.09%",
+     "6.17%",
+     "5.95%",
+     "6.25%"
+    ],
+    "o_gu": [
+     "6.09%",
+     "6.17%",
+     "5.95%",
+     "6.25%"
+    ],
+    "a": 1,
+    "e_en": "Retail inflation was reported at 6.17% in November.",
+    "e_gu": "રિટેલ મોંઘવારી નવેમ્બરમાં 6.17% હતી."
+   },
+   "id": "ca-retail-inflation-rises-to-6-17-in-november",
+   "source": "https://www.business-standard.com/economy/news/retail-inflation-stays-above-rbi-s-6-ceiling-for-2nd-month-at-6-17-in-nov-126121400876_1.html",
+   "exam": {
+    "score": 8,
+    "why": "Retail inflation above RBI ceiling"
+   },
+   "sources": [
+    {
+     "name": "Business Standard (Economy)",
+     "url": "https://www.business-standard.com/economy/news/retail-inflation-stays-above-rbi-s-6-ceiling-for-2nd-month-at-6-17-in-nov-126121400876_1.html"
+    }
+   ],
+   "by": "groq"
+  },
+  {
    "category": "schemes",
    "title_en": "Over 34,000 Amreli consumers join PM Surya Ghar solar rooftop scheme",
    "title_gu": "અમરેલીમાં ૩૪,૦૫૫ ગ્રાહકો પ્રધાનમંત્રી સૂર્ય ઘર યોજનામાં જોડાયા",
@@ -256,6 +325,95 @@
     {
      "name": "Business Standard (Economy)",
      "url": "https://www.business-standard.com/economy/news/traders-see-rbi-nearing-end-of-rate-hikes-despite-inflation-concerns-126121400109_1.html"
+    }
+   ],
+   "by": "groq"
+  },
+  {
+   "category": "schemes",
+   "title_en": "Gujarat launches four‑year development report and new welfare figures",
+   "title_gu": "ગુજરાતે ચાર‑વર્ષીય વિકાસ રિપોર્ટ અને નવી કલ્યાણ આંકડાઓ રજૂ કર્યા",
+   "summary_en": "Deputy Chief Minister Harsh Sanghavi released a report on Gujarat's progress and welfare schemes on Dec 13 2026.",
+   "summary_gu": "ઉપમુખ्यमंत्री હર્ષ સંગવીએ 13 ડિસેમ્બર 2026 ને ગુજરાતની પ્રગતિ અને કલ્યાણ યોજનાઓનો રિપોર્ટ રજૂ કર્યો.",
+   "facts": [
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "Harsh Sanghavi",
+     "v_gu": "હર્ષ સંગવી"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "13 December 2026",
+     "v_gu": "13 ડિસેમ્બર 2026"
+    },
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "Report titled ‘4 Varsh Agresar Gujarat na, Avirat Vikas na’",
+     "v_gu": "‘4 વર્ષ આગળસર ગુજરાત ના, અવિરત વિકાસ ના’ રિપોર્ટ"
+    },
+    {
+     "k_en": "Key scheme",
+     "k_gu": "મુખ્ય યોજના",
+     "v_en": "Kisan Suryoday Yojana – 17,250 villages with daytime electricity",
+     "v_gu": "કિસાન સૂર્યોદય યોજના – 17,250 ગામોમાં દિવસની વીજળી"
+    },
+    {
+     "k_en": "Housing",
+     "k_gu": "ઘર",
+     "v_en": "3.50 lakh rural and 2.35 lakh urban houses built",
+     "v_gu": "3.50 લાખ ગ્રામ્ય અને 2.35 લાખ શહેરી ઘરો નિર્મિત"
+    }
+   ],
+   "points_en": [
+    "Gujarat’s budget is ₹4.8 lakh crore.",
+    "Six of India’s 11 semiconductor plants are in Gujarat.",
+    "27.9 crore trees were planted under Ek Ped Maa Ke Naam."
+   ],
+   "points_gu": [
+    "ગુજરાતનો બજેટ ₹4.8 લાખ કરોડ છે.",
+    "ભારતનાં 11 સેમિકન્ડક્ટર પ્લાન્ટમાં 6 ગુજરાતમાં છે.",
+    "એક પેડ મા કે નામ અભિયાન હેઠળ 27.9 કરોડ વૃક્ષો લગાવ્યા."
+   ],
+   "context_en": "Gujarat’s government releases periodic development reports to showcase policy outcomes.",
+   "context_gu": "ગુજરાત સરકાર સમયાંતરે વિકાસ રિપોર્ટો પ્રકાશિત કરે છે જેથી નીતિ પરિણામો દર્શાવી શકાય.",
+   "remember_en": "Dec 13 2026 – Harsh Sanghavi’s four‑year Gujarat progress report.",
+   "remember_gu": "13 ડિસેમ્બર 2026 – હર્ષ સંગવીનું ચાર‑વર્ષીય ગુજરાત પ્રગતિ રિપોર્ટ.",
+   "why_en": "Exam asks about recent state schemes, budgets and development highlights.",
+   "why_gu": "પરીક્ષામાં તાજેતરની રાજ્ય યોજનાઓ, બજેટ અને વિકાસ હાઇલાઇટ્સ પૂછાય છે.",
+   "details_en": "On 13 December 2026, Deputy Chief Minister Harsh Sanghavi released a book‑style report called ‘4 Varsh Agresar Gujarat na, Avirat Vikas na’ at the Sardar Patel Memorial in Ahmedabad. The report summarised Gujarat’s achievements over the past four years, noting a state budget of ₹4.8 lakh crore and a per‑capita income 62 % above the national average. It highlighted the Kisan Suryoday Yojana, which now supplies daytime electricity to 17,250 villages, and the construction of 3.50 lakh rural and 2.35 lakh urban houses for poor families. The document also mentioned that six of India’s eleven semiconductor plants are located in Gujarat, with four already in commercial production, creating over 11,000 jobs.",
+   "details_gu": "13 ડિસેમ્બર 2026 ને ઉપમુખ्यमंत्री હર્ષ સંગવી એ અમદાવાદના સરદાર પટેલ સ્મારકમાં ‘4 વર્ષ આગળસર ગુજરાત ના, અવિરત વિકાસ ના’ નામનું પુસ્તક‑રિપોર્ટ રજૂ કર્યું. રિપોર્ટમાં છેલ્લા ચાર વર્ષમાં રાજ્યની સિદ્ધિઓ દર્શાવી, રાજ્યનું બજેટ ₹4.8 લાખ કરોડ અને પ્રત્યેક વ્યક્તિનું આવક રાષ્ટ્રીય સરેરાશથી 62 % વધારે હોવાનું ઉલ્લેખિત. કિસાન સૂર્યોદય યોજના હેઠળ 17,250 ગામોમાં દિવસની વીજળી પહોંચાડવામાં આવી છે, અને ગરીબ પરિવારો માટે 3.50 લાખ ગ્રામ્ય અને 2.35 લાખ શહેરી ઘરો નિર્મિત થયા છે. additionally, ભારતનાં 11 સેમિકન્ડક્ટર પ્લાન્ટમાં 6 ગુજરાતમાં છે, જેમાંથી 4 પહેલેથી વ્યાપારી ઉત્પાદન કરે છે, જે 11,000 કરતાં વધુ નોકરીઓ સર્જી છે.",
+   "mcq": {
+    "q_en": "Which scheme gave daytime electricity to over 17,000 villages in Gujarat?",
+    "q_gu": "કઈ યોજના દ્વારા ગુજરાતમાં 17,000 કરતાં વધુ ગામોમાં દિવસની વીજળી મળી?",
+    "o_en": [
+     "Kisan Suryoday Yojana",
+     "Mahila Shakti Yojana",
+     "Janjatiya Kalyan Yojana",
+     "Garvi Gujarat High-Speed Corridor"
+    ],
+    "o_gu": [
+     "કિસાન સૂર્યોદય યોજના",
+     "મહિલા શક્તિ યોજના",
+     "જાતિ કળ્યાણ યોજના",
+     "ગરવી ગુજરાત હાઇ-સ્પીડ કોરિડોર"
+    ],
+    "a": 0,
+    "e_en": "The report links daytime electricity to the Kisan Suryoday Yojana.",
+    "e_gu": "રિપોર્ટમાં દિવસની વીજળી કિસાન સૂર્યોદય યોજનાથી જોડાયેલી છે."
+   },
+   "id": "ca-gujarat-launches-four-year-development-report-and-new-welfar",
+   "source": "https://www.livemint.com/focus/gujarat-highlights-semiconductor-manufacturing-and-welfare-push-in-four-year-report-11797254979817.html",
+   "exam": {
+    "score": 7,
+    "why": "State semiconductor push, key scheme"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://www.livemint.com/focus/gujarat-highlights-semiconductor-manufacturing-and-welfare-push-in-four-year-report-11797254979817.html"
     }
    ],
    "by": "groq"
