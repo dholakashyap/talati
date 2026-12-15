@@ -11336,6 +11336,332 @@
    ],
    "by": "groq",
    "date": "2026-12-15"
+  },
+  {
+   "category": "schemes",
+   "title_en": "Minority Affairs Ministry holds workshop on Jiyo Parsi Scheme",
+   "title_gu": "માઇનોરિટી મામલાઓ મંત્રાલયએ જીયો પારસી યોજના પર વર્કશોપ યોજી",
+   "summary_en": "A workshop was held in Ahmedabad to inform beneficiaries about the Jiyo Parsi Scheme.",
+   "summary_gu": "અમદાવાદમાં જીયો પારસી યોજના વિશે લાભાર્થીઓને જાણ કરવા માટે વર્કશોપ યોજાઈ.",
+   "facts": [
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "Minority Affairs Ministry",
+     "v_gu": "માઇનોરિટી મામલાઓ મંત્રાલય"
+    },
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "Workshop on Jiyo Parsi Scheme",
+     "v_gu": "જીયો પારસી યોજના પર વર્કશોપ"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "Ahmedabad",
+     "v_gu": "અમદાવાદ"
+    }
+   ],
+   "points_en": [],
+   "points_gu": [],
+   "context_en": "",
+   "context_gu": "",
+   "remember_en": "Workshop educated Jiyo Parsi Scheme beneficiaries.",
+   "remember_gu": "વર્કશોપે જીયો પારસી યોજના ના લાભાર્થીઓને શિક્ષિત કર્યા.",
+   "why_en": "Shows government outreach for minority welfare schemes.",
+   "why_gu": "અલ્પસંખ્યક કલ્યાણ યોજનાઓ માટે સરકારની પહોંચ દર્શાવે છે.",
+   "details_en": "",
+   "details_gu": "",
+   "mcq": {
+    "q_en": "Which ministry organized the workshop on the Jiyo Parsi Scheme in Ahmedabad?",
+    "q_gu": "જિયો પારસી યોજના પર વર્કશોપ કયા મંત્રાલયે આયોજિત કરી?",
+    "o_en": [
+     "Ministry of Health",
+     "Minority Affairs Ministry",
+     "Ministry of Education",
+     "Ministry of Finance"
+    ],
+    "o_gu": [
+     "મંત્રાલય આરોગ્ય",
+     "માઇનોરિટી મામલાઓ મંત્રાલય",
+     "મંત્રાલય શિક્ષણ",
+     "મંત્રાલય નાણાં"
+    ],
+    "a": 1,
+    "e_en": "The workshop was held by the Minority Affairs Ministry.",
+    "e_gu": "વર્કશોપ માઇનોરિટી મામલાઓ મંત્રાલય દ્વારા આયોજિત હતી."
+   },
+   "id": "ca-minority-affairs-ministry-holds-workshop-on-jiyo-parsi-schem",
+   "source": "https://www.thehawk.in/news/india/ahmedabad-minority-affairs-ministry-holds-workshop-to-educate-beneficiaries-on-jiyo-parsi-scheme",
+   "exam": {
+    "score": 6,
+    "why": "Minority Ministry workshop on Jiyo Parsi Scheme"
+   },
+   "sources": [
+    {
+     "name": "Google News: schemes, appointments, MoUs",
+     "url": "https://www.thehawk.in/news/india/ahmedabad-minority-affairs-ministry-holds-workshop-to-educate-beneficiaries-on-jiyo-parsi-scheme"
+    }
+   ],
+   "by": "groq",
+   "date": "2026-12-15"
+  },
+  {
+   "category": "economy",
+   "title_en": "States seek GST loss compensation and SASCI continuation",
+   "title_gu": "રાજ્યોએ જી.એસ.ટી. નુકસાન માટે વળતર અને એસ.એ.એસ.સી.આઈ. ચાલુ રાખવાની માંગ કરી",
+   "summary_en": "Several states asked the Centre to compensate GST revenue loss after September 2025 rate changes and to keep the interest‑free capital loan scheme alive.",
+   "summary_gu": "કેટલાક રાજ્યોએ સપ્ટેમ્બર 2025 ના જી.એસ.ટી. દર બદલાવ પછીની આવકની હાનિ માટે કેન્દ્રને વળતર અને વ્યાજ‑મુક્ત મૂડી લોન યોજના ચાલુ રાખવાની વિનંતી કરી.",
+   "facts": [
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "September 2025",
+     "v_gu": "સપ્ટેમ્બર 2025"
+    },
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "GST rate slabs 12% and 28% removed",
+     "v_gu": "જી.એસ.ટી. 12% અને 28% દરો દૂર"
+    },
+    {
+     "k_en": "New slabs",
+     "k_gu": "નવા દરો",
+     "v_en": "5% and 18% slabs",
+     "v_gu": "5% અને 18% slabs"
+    },
+    {
+     "k_en": "Who asked",
+     "k_gu": "કોણ માંગ્યો",
+     "v_en": "Karnataka, West Bengal, Jharkhand",
+     "v_gu": "કર્ણાટક, પશ્ચિમ બંગાળ, ઝારખંડ"
+    },
+    {
+     "k_en": "Scheme name",
+     "k_gu": "યોજનાનું નામ",
+     "v_en": "Scheme for Special Assistance to States for Capital Investment (SASCI)",
+     "v_gu": "રાજ્યો માટે મૂડી રોકાણ સહાય યોજના (SASCI)"
+    }
+   ],
+   "points_en": [
+    "GST changes shifted most items to 5% or 18% rates.",
+    "States claim revenue loss and want compensation.",
+    "They also want SASCI to continue with higher funding."
+   ],
+   "points_gu": [
+    "જી.એસ.ટી. બદલાવથી મોટાભાગની વસ્તુઓ 5% અથવા 18% પર આવી.",
+    "રાજ્યો આવકની હાનિનું વળતર માંગે છે.",
+    "તેઓ એસ.એ.એસ.સી.આઈ.ને વધારાના ફંડ સાથે ચાલુ રાખવા માંગે છે."
+   ],
+   "context_en": "The GST Council decides national tax rates; SASCI provides interest‑free loans for state capital projects.",
+   "context_gu": "જી.એસ.ટી. કાઉન્સિલ દેશના કર દર નક્કી કરે છે; એસ.એ.એસ.સી.આઈ. રાજ્યોને મૂડી પ્રોજેક્ટ માટે વ્યાજ‑મુક્ત લોન આપે છે.",
+   "remember_en": "GST rate overhaul happened in September 2025.",
+   "remember_gu": "જી.એસ.ટી. દરોનું પુનઃસંયોજન સપ્ટેમ્બર 2025 માં થયું.",
+   "why_en": "Exam may ask about GST changes and state‑centre fiscal relations.",
+   "why_gu": "પરીક્ષામાં જી.એસ.ટી. બદલાવ અને રાજ્ય‑કેન્દ્ર નાણાકીય સંબંધો પૂછાઈ શકે.",
+   "details_en": "In a pre‑budget meeting with Union Finance Minister Nirmala Sitharaman, chief ministers of Karnataka, West Bengal and other states asked the Centre to assess the revenue impact of the September 2025 GST rate changes, which removed the 12% and 28% slabs and moved most goods to 5% or 18% rates. They sought compensation for the loss and urged continuation of the Scheme for Special Assistance to States for Capital Investment (SASCI), an interest‑free loan programme that supports state asset creation and capital spending. The finance ministry noted SASCI as a key driver of economic growth and recommended enhanced allocations.",
+   "details_gu": "યુનિયન નાણાકીય મંત્રી નિર્મલા સિથારમન સાથેની પ્રી‑બજેટ બેઠકમાં કર્નાટક, પશ્ચિમ બંગાળ અને અન્ય રાજ્યોના મુખ્યમંત્રીઓએ સપ્ટેમ્બર 2025 ના જી.એસ.ટી. દર બદલાવનું આવક પર પડતું પ્રભાવ મૂલ્યાંકન કરવા કેન્દ્રને વિનંતી કરી. આ બદલાવમાં 12% અને 28% દરો દૂર કરીને મોટાભાગની વસ્તુઓને 5% અથવા 18% પર મૂકવામાં આવી. તેઓ આવકની હાનિ માટે વળતર અને રાજ્ય મૂડી રોકાણ સહાય યોજના (SASCI)ની ચાલુ રાખવાની માંગ કરે છે, જે વ્યાજ‑મુક્ત લોન દ્વારા રાજ્યની સંપત્તિ નિર્માણ અને મૂડી ખર્ચને સહાય કરે છે. નાણાકીય મંત્રાલયએ SASCI ને આર્થિક વૃદ્ધિનું મુખ્ય સાધન ગણાવી વધારાના ફંડની ભલામણ કરી.",
+   "mcq": {
+    "q_en": "Which GST rate slabs were removed in September 2025?",
+    "q_gu": "સપ્ટેમ્બર 2025 માં કયા જી.એસ.ટી. દરો દૂર કરવામાં આવ્યા?",
+    "o_en": [
+     "5% and 18%",
+     "12% and 28%",
+     "10% and 20%",
+     "15% and 25%"
+    ],
+    "o_gu": [
+     "5% અને 18%",
+     "12% અને 28%",
+     "10% અને 20%",
+     "15% અને 25%"
+    ],
+    "a": 1,
+    "e_en": "The 12% and 28% slabs were eliminated.",
+    "e_gu": "12% અને 28% દરો દૂર કરવામાં આવ્યા."
+   },
+   "id": "ca-states-seek-gst-loss-compensation-and-sasci-continuation",
+   "source": "https://www.thehindu.com/business/Economy/states-ask-centre-for-gst-revenue-loss-compensation-continuation-of-capex-scheme/article71814945.ece",
+   "exam": {
+    "score": 6,
+    "why": "States request GST compensation, fiscal relevance"
+   },
+   "sources": [
+    {
+     "name": "The Hindu (Economy)",
+     "url": "https://www.thehindu.com/business/Economy/states-ask-centre-for-gst-revenue-loss-compensation-continuation-of-capex-scheme/article71814945.ece"
+    }
+   ],
+   "by": "groq",
+   "date": "2026-12-15"
+  },
+  {
+   "category": "economy",
+   "title_en": "Inflation stays above 6% and trade gap hits record in November",
+   "title_gu": "નવેમ્બરમાં મહંગાઈ 6% ઉપર અને વેપાર ખાધ રેકોર્ડ તોડે",
+   "summary_en": "India's consumer price inflation remained above the Reserve Bank of India's 6% ceiling for the second month in November, while the trade deficit reached a historic high.",
+   "summary_gu": "નવેમ્બરમાં ભારતની મહંગાઈ RBI ની 6% મર્યાદા ઉપર બીજી મહિના રહી, અને વેપાર ખાધ ઇતિહાસિક ઊંચાઈએ પહોંચી.",
+   "facts": [
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "Consumer price inflation above 6%",
+     "v_gu": "મહંગાઈ 6% ઉપર"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "November (second month above limit)",
+     "v_gu": "નવેમ્બર (બીજો મહિનો મર્યાદા ઉપર)"
+    },
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "Record trade deficit",
+     "v_gu": "રેકોર્ડ વેપાર ખાધ"
+    }
+   ],
+   "points_en": [
+    "Inflation stayed above RBI's 6% upper tolerance limit.",
+    "The trade gap was the largest ever recorded for India."
+   ],
+   "points_gu": [
+    "મહંગાઈ RBI ની 6% ઉપરની મર્યાદા ઉપર રહી.",
+    "વેપાર ખાધ ભારત માટે ઇતિહાસિક સૌથી મોટો હતો."
+   ],
+   "context_en": "The Reserve Bank of India (RBI) is India's central bank, responsible for monetary policy.",
+   "context_gu": "રિઝર્વ બેંક ઓફ ઈન્ડિયા (RBI) ભારતનું કેન્દ્રિય બેંક છે, જે નાણાકીય નીતિ માટે જવાબદાર છે.",
+   "remember_en": "Inflation >6% in Nov, trade gap record high.",
+   "remember_gu": "નવેમ્બરમાં મહંગાઈ >6%, વેપાર ખાધ રેકોર્ડ.",
+   "why_en": "Shows pressure on RBI to consider further rate hikes.",
+   "why_gu": "RBI ને વધુ વ્યાજવધારો વિચારવા દબાણ દર્શાવે છે.",
+   "details_en": "In November, India's consumer price inflation stayed above the Reserve Bank of India's 6 per cent upper tolerance limit for the second consecutive month. At the same time, the country's trade deficit widened to a record level, adding to concerns about price stability and the need for possible further monetary tightening.",
+   "details_gu": "નવેમ્બરમાં, ભારતની ગ્રાહક મૂલ્ય મહંગાઈ RBI ની 6 ટકા ઉપરની મર્યાદા ઉપર બીજી સતત મહિના રહી. સાથે સાથે, દેશનો વેપાર ખાધ ઇતિહાસિક સ્તરે વધ્યો, જે કિંમતોની સ્થિરતા અને શક્ય વધુ નાણાકીય કડકતા માટે ચિંતા વધારી.",
+   "mcq": {
+    "q_en": "What was the status of India's inflation in November according to the RBI report?",
+    "q_gu": "RBI ની રિપોર્ટ મુજબ નવેમ્બરમાં ભારતની મહંગાઈની સ્થિતિ શું હતી?",
+    "o_en": [
+     "Below 4% target",
+     "Exactly at 6% limit",
+     "Above 6% limit",
+     "Negative inflation"
+    ],
+    "o_gu": [
+     "4% લક્ષ્યથી નીચે",
+     "ખરેખર 6% મર્યાદા",
+     "6% મર્યાદા ઉપર",
+     "નકારાત્મક મહંગાઈ"
+    ],
+    "a": 2,
+    "e_en": "Inflation stayed above the RBI's 6% upper tolerance limit.",
+    "e_gu": "મહંગાઈ RBI ની 6% ઉપરની મર્યાદા ઉપર રહી."
+   },
+   "id": "ca-inflation-stays-above-6-and-trade-gap-hits-record-in-novembe",
+   "source": "https://www.business-standard.com/economy/news/rbi-faces-twin-pressure-as-inflation-tops-6-trade-gap-hits-record-126121500226_1.html",
+   "exam": {
+    "score": 6,
+    "why": "RBI pressure, inflation and trade gap"
+   },
+   "sources": [
+    {
+     "name": "Business Standard (Economy)",
+     "url": "https://www.business-standard.com/economy/news/rbi-faces-twin-pressure-as-inflation-tops-6-trade-gap-hits-record-126121500226_1.html"
+    }
+   ],
+   "by": "groq",
+   "date": "2026-12-15"
+  },
+  {
+   "category": "environment",
+   "title_en": "Gujarat forms 11‑member committee for quarterly wildlife reviews",
+   "title_gu": "ગુજરાતે બનાવ્યો ૧૧ સભ્યોનો ક્વાર્ટરલી વન્યજીવન સમીક્ષા કમિટી",
+   "summary_en": "The Gujarat government set up an 11‑member committee to review national parks every three months.",
+   "summary_gu": "ગુજરાત સરકારએ ક્વાર્ટરલી નેશનલ પાર્કની સમીક્ષા માટે ૧૧ સભ્યોની કમિટી રચી.",
+   "facts": [
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "**11‑member** state‑level committee",
+     "v_gu": "**૧૧ સભ્યોની** રાજ્ય સ્તરની કમિટી"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "Resolution dated **15 December**",
+     "v_gu": "રિઝોલ્યુશન તારીખ **૧૫ ડિસેમ્બર**"
+    },
+    {
+     "k_en": "Who (head)",
+     "k_gu": "કોણ (મુખ્‍ય)",
+     "v_en": "**Chief Wildlife Warden** and **Principal Chief Conservator of Forests (Wildlife)**",
+     "v_gu": "**ચીફ વાઇલ્ડલાઇફ વોર્ડન** અને **પ્રિન્સિપલ ચીફ કન્સર્વેટર ઓફ ફોરેસ્ટ્સ (વાઇલ્ડલાઇફ)**"
+    },
+    {
+     "k_en": "Who (leadership)",
+     "k_gu": "કોણ (મુખ્ય નેતા)",
+     "v_en": "Announced by **Chief Minister Bhupendra Patel**",
+     "v_gu": "**મુખ્યમંત્રી ભુપેન્દ્ર પટેલ** દ્વારા જાહેરાત"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "State of **Gujarat**",
+     "v_gu": "**ગુજરાત** રાજ્ય"
+    }
+   ],
+   "points_en": [
+    "Committee meets every three months and does an annual review.",
+    "It checks Management Effectiveness Evaluation scores and past recommendations.",
+    "Special reviews cover grasslands, wetlands, marine, desert and lion habitats."
+   ],
+   "points_gu": [
+    "કમિટી દરેક ત્રણ મહિને મળે છે અને વર્ષમાં એક વાર સમીક્ષા કરે છે.",
+    "તે મેનેજમેન્ટ ઇફેક્ટિવનેસ ઈવેલ્યુએશન સ્કોર અને અગાઉની ભલામણો તપાસે છે.",
+    "વિશેષ સમીક્ષા ઘાસમાઈદ, વેટલેન્ડ, સમુદ્રી, રણ અને સિંહ નિવાસસ્થાનો માટે."
+   ],
+   "context_en": "The Forest and Environment Department of Gujarat oversees wildlife protection and national parks.",
+   "context_gu": "ગુજરાતનું ફોરેસ્ટ અને એન્વાયરન્મેન્ટ વિભાગ વન્યજીવન સુરક્ષા અને નેશનલ પાર્કનું નિરીક્ષણ કરે છે.",
+   "remember_en": "Gujarat’s new 11‑member wildlife review committee starts Dec 15.",
+   "remember_gu": "ગુજરાતની નવી ૧૧ સભ્યોની વન્યજીવન સમીક્ષા કમિટી ૧૫ ડિસેમ્બરથી શરૂ.",
+   "why_en": "Exam may ask about the committee’s composition, head and review schedule.",
+   "why_gu": "પરીક્ષામાં કમિટીની રચના, વડા અને સમીક્ષા સમયસૂચિ વિશે પ્રશ્નો હોઈ શકે.",
+   "details_en": "On 15 December, Gujarat’s Forest and Environment Department issued a resolution creating an 11‑member state‑level committee to conduct quarterly reviews of biodiversity and wildlife protection in the state’s national parks and sanctuaries. The committee is headed by the Chief Wildlife Warden and the Principal Chief Conservator of Forests (Wildlife). Members include the Director of the Gujarat Ecological Education and Research (GEER) Foundation, a retired senior Indian Forest Service officer, chief and deputy conservators of forests, a wildlife expert and a GIS expert. It will meet every three months, prepare time‑bound action plans, and conduct special reviews of grasslands, wetlands, marine ecosystems, desert regions and lion habitats. An independent expert body will review its performance annually and submit a report to the department.",
+   "details_gu": "૧૫ ડિસેમ્બરે, ગુજરાતના ફોરેસ્ટ અને એન્વાયરન્મેન્ટ વિભાગે રિઝોલ્યુશન દ્વારા ૧૧ સભ્યોની રાજ્ય સ્તરની કમિટી બનાવી, જે રાજ્યના નેશનલ પાર્ક અને સેનકચુરીમાં જૈવિવૈવિધ્ય અને વન્યજીવન સુરક્ષા માટે ક્વાર્ટરલી સમીક્ષા કરશે. કમિટીને ચીફ વાઇલ્ડલાઇફ વોર્ડન અને પ્રિન્સિપલ ચીફ કન્સર્વેટર ઓફ ફોરેસ્ટ્સ (વાઇલ્ડલાઇફ) વડા તરીકે નિમવામાં આવ્યા છે. સભ્યોમાં ગુજરાત ઇકોલોજીકલ એજ્યુકેશન એન્ડ રિસર્ચ (GEER) ફાઉન્ડેશનના ડિરેક્ટર, નિવૃત્ત સિનિયર ઇન્ડિયન ફોરેસ્ટ સર્વિસ અધિકારી, મુખ્ય અને ઉપ કન્સર્વેટર, વન્યજીવન નિષ્ણાત અને GIS નિષ્ણાત સામેલ છે. કમિટી દરેક ત્રણ મહિને મળે છે, સમયબંધિત ક્રિયાપ્રણાલી તૈયાર કરે છે અને ઘાસમાઈદ, વેટલેન્ડ, સમુદ્રી, રણ અને સિંહ નિવાસસ્થાનોની ખાસ સમીક્ષા કરે છે. સ્વતંત્ર નિષ્ણાત સંગઠન તેની કામગીરીનું વાર્ષિક સમીક્ષણ કરશે અને વિભાગને અહેવાલ આપશે.",
+   "mcq": {
+    "q_en": "When was the resolution issued to form Gujarat’s wildlife review committee?",
+    "q_gu": "ગુજરાતની વન્યજીવન સમીક્ષા કમિટી બનાવવા માટેનું રિઝોલ્યુશન ક્યારે જારી થયું?",
+    "o_en": [
+     "10 December",
+     "15 December",
+     "20 December",
+     "31 December"
+    ],
+    "o_gu": [
+     "૧૦ ડિસેમ્બર",
+     "૧૫ ડિસેમ્બર",
+     "૨૦ ડિસેમ્બર",
+     "૩૧ ડિસેમ્બર"
+    ],
+    "a": 1,
+    "e_en": "The resolution was dated 15 December.",
+    "e_gu": "રિઝોલ્યુશન ૧૫ ડિસેમ્બરનું હતું."
+   },
+   "id": "ca-gujarat-forms-11-member-committee-for-quarterly-wildlife-rev",
+   "source": "https://thenewsmill.com/2026/12/gujarat-govt-to-hold-quarterly-reviews-of-national-parks/",
+   "exam": {
+    "score": 6,
+    "why": "Quarterly reviews of Gujarat national parks"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://thenewsmill.com/2026/12/gujarat-govt-to-hold-quarterly-reviews-of-national-parks/"
+    }
+   ],
+   "by": "groq",
+   "date": "2026-12-15"
   }
  ]
 }
