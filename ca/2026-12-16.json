@@ -176,6 +176,170 @@
    "by": "groq"
   },
   {
+   "category": "gujarat",
+   "title_en": "Prime Minister to open 11th Vibrant Gujarat Summit on Jan 10",
+   "title_gu": "પ્રધાનમંત્રી 10 જાન્યુઆરીએ 11મો વાયબ્રન્ટ ગુજરાત સમિટ ખોલશે",
+   "summary_en": "The Prime Minister will inaugurate the 11th Vibrant Gujarat Summit on Jan 10. So far, 25 nations have joined as partners.",
+   "summary_gu": "પ્રધાનમંત્રી 10 જાન્યુઆરીએ 11મો વાયબ્રન્ટ ગુજરાત સમિટનું ઉદ્ઘાટન કરશે. અત્યાર સુધી 25 દેશો ભાગીદાર તરીકે જોડાયા છે.",
+   "facts": [
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "Prime Minister Narendra Modi",
+     "v_gu": "પ્રધાનમંત્રી નરેન્દ્ર મોદી"
+    },
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "Opening 11th Vibrant Gujarat Summit",
+     "v_gu": "11મો વાયબ્રન્ટ ગુજરાત સમિટનું ઉદ્ઘાટન"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "Jan 10, 2024",
+     "v_gu": "10 જાન્યુઆરી, 2024"
+    },
+    {
+     "k_en": "Partners",
+     "k_gu": "ભાગીદાર",
+     "v_en": "25 nations",
+     "v_gu": "25 દેશો"
+    }
+   ],
+   "points_en": [],
+   "points_gu": [],
+   "context_en": "Vibrant Gujarat is a biennial trade and investment summit organized by the Gujarat government.",
+   "context_gu": "વાયબ્રન્ટ ગુજરાત ગુજરાત સરકાર દ્વારા આયોજિત દ્વિવાર્ષિક વેપાર અને રોકાણ સમિટ છે.",
+   "remember_en": "PM Modi opens 11th Vibrant Gujarat on Jan 10 with 25 partner nations.",
+   "remember_gu": "પ્રધાનમંત્રી મોદી 10 જાન્યુઆરીએ 25 ભાગીદાર દેશો સાથે 11મો વાયબ્રન્ટ ગુજરાત ખોલશે.",
+   "why_en": "Shows Gujarat's global outreach and government‑led trade promotion.",
+   "why_gu": "ગુજરાતની વૈશ્વિક પહોંચ અને સરકાર‑મુખી વેપાર પ્રોત્સાહન દર્શાવે છે.",
+   "details_en": "",
+   "details_gu": "",
+   "mcq": {
+    "q_en": "On which date will the Prime Minister open the 11th Vibrant Gujarat Summit?",
+    "q_gu": "પ્રધાનમંત્રી કયા દિવસે 11મો વાયબ્રન્ટ ગુજરાત સમિટનું ઉદ્ઘાટન કરશે?",
+    "o_en": [
+     "Jan 5",
+     "Jan 10",
+     "Jan 15",
+     "Jan 20"
+    ],
+    "o_gu": [
+     "5 જાન્યુઆરી",
+     "10 જાન્યુઆરી",
+     "15 જાન્યુઆરી",
+     "20 જાન્યુઆરી"
+    ],
+    "a": 1,
+    "e_en": "The summit opens on Jan 10.",
+    "e_gu": "સમિટ 10 જાન્યુઆરીએ શરૂ થાય છે."
+   },
+   "id": "ca-prime-minister-to-open-11th-vibrant-gujarat-summit-on-jan-10",
+   "source": "https://www.theweek.in/wire-updates/business/2026/12/15/pm-to-open-11th-edition-of-vibrant-gujarat-summit-on-jan-10-25-nations-join-as-partners-so-far.html",
+   "exam": {
+    "score": 8,
+    "why": "Vibrant Gujarat Summit opening, major state event"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://www.theweek.in/wire-updates/business/2026/12/15/pm-to-open-11th-edition-of-vibrant-gujarat-summit-on-jan-10-25-nations-join-as-partners-so-far.html"
+    }
+   ],
+   "by": "groq"
+  },
+  {
+   "category": "gujarat",
+   "title_en": "Gujarat to set up first Space Operations Centre in Porbandar",
+   "title_gu": "ગુજરાતમાં પોરબંદર માં પ્રથમ સ્પેસ ઓપરેશન્સ સેન્ટર સ્થાપિત થશે",
+   "summary_en": "Gujarat will build its first Space Operations Centre at Ratiya, Porbandar, and ground stations in Kutch as part of 50 new MoUs signed before the Vibrant Gujarat 2027 summit.",
+   "summary_gu": "ગુજરાત પોરબંદરના રતિયા ખાતે પ્રથમ સ્પેસ ઓપરેશન્સ સેન્ટર અને કચ્છમાં ગ્રાઉન્ડ સ્ટેશનો સ્થાપિત કરશે, જે વીબ્રન્ટ ગુજરાત 2027 સમિટ પહેલાં સહી થયેલા ૫૦ નવા એમઓયુનો ભાગ છે.",
+   "facts": [
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "Space Operations Centre and ground stations",
+     "v_gu": "સ્પેસ ઓપરેશન્સ સેન્ટર અને ગ્રાઉન્ડ સ્ટેશનો"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "Ratiya, Porbandar district; Kutch district",
+     "v_gu": "રતિયા, પોરબંદર જિલ્લો; કચ્છ જિલ્લો"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "MoUs signed 16 December 2026",
+     "v_gu": "મો.યુ. ૧૬ ડિસેમ્બર ૨૦૨૬ ના સહી"
+    },
+    {
+     "k_en": "Employment potential",
+     "k_gu": "રોજગાર ક્ષમતા",
+     "v_en": "97,097 jobs",
+     "v_gu": "૯૭,૦૯૭ નોકરીઓ"
+    },
+    {
+     "k_en": "Event",
+     "k_gu": "કાર્યક્રમ",
+     "v_en": "Vibrant Gujarat Global Summit 2027",
+     "v_gu": "વીબ્રન્ટ ગુજરાત ગ્લોબલ સમિટ ૨૦૨૭"
+    }
+   ],
+   "points_en": [
+    "The centre will support satellite communication and commercial optical operations.",
+    "Investments cover SpaceTech, electronics and semiconductors.",
+    "The projects aim to create jobs for local youth."
+   ],
+   "points_gu": [
+    "સેન્ટર સેટેલાઇટ સંચાર અને ઓપ્ટિકલ ઓપરેશનોને સહાય કરશે.",
+    "નિવેશો સ્પેસટેક, ઇલેક્ટ્રોનિક્સ અને સેમિકન્ડક્ટર્સમાં છે.",
+    "પ્રોજેક્ટો સ્થાનિક યુવાનો માટે નોકરીઓ સર્જશે."
+   ],
+   "context_en": "The Gujarat government signs MoUs to attract investment ahead of the Vibrant Gujarat summit, a biennial trade event.",
+   "context_gu": "વીબ્રન્ટ ગુજરાત સમિટ, દ્વિવાર્ષિક વેપાર કાર્યક્રમ, પહેલાં ગુજરાત સરકાર રોકાણ માટે એમઓયુ સહી કરે છે.",
+   "remember_en": "First Gujarat space centre at Ratiya, Porbandar, 2026 MoUs.",
+   "remember_gu": "રતિયા, પોરબંદર માં પ્રથમ સ્પેસ સેન્ટર, ૨૦૨૬ એમઓયુ.",
+   "why_en": "Exam may ask about new space infrastructure and job creation figures.",
+   "why_gu": "પરીક્ષામાં નવા સ્પેસ ઇન્ફ્રાસ્ટ્રક્ચર અને રોજગાર આંકડા પૂછાઈ શકે છે.",
+   "details_en": "On 16 December 2026, Gujarat signed 50 Memorandums of Understanding before the Vibrant Gujarat Global Summit 2027. The agreements include building a Space Operations Centre and a ground station at Ratiya in Porbandar district, plus two more ground stations in Kutch for satellite communication and commercial optical operations. The state expects the projects to generate about 97,097 jobs and boost the local supply chain for SpaceTech, electronics and semiconductors. The MoUs were witnessed by Chief Minister Bhupendra Patel and Deputy Chief Minister Harsh Sanghavi.",
+   "details_gu": "૧૬ ડિસેમ્બર ૨૦૨૬ ના રોજ, વીબ્રન્ટ ગુજરાત ગ્લોબલ સમિટ ૨૦૨૭ પહેલાં ગુજરાતે ૫૦ એમઓયુ સહી કર્યા. તેમાં પોરબંદર જિલ્લાની રતિયા ખાતે સ્પેસ ઓપરેશન્સ સેન્ટર અને કચ્છમાં બે ગ્રાઉન્ડ સ્ટેશનો બનાવવા સામેલ છે, જે સેટેલાઇટ સંચાર અને વ્યાપારી ઓપ્ટિકલ ઓપરેશનો માટે છે. રાજ્ય આ પ્રોજેક્ટોથી આશા રાખે છે કે લગભગ ૯૭,૦૯૭ નોકરીઓ સર્જાશે અને સ્પેસટેક, ઇલેક્ટ્રોનિક્સ અને સેમિકન્ડક્ટર્સ માટે સપ્લાય ચેઇન મજબૂત થશે. એમઓયુમાં મુખ્યમંત્રી ભુપેન્દ્ર પટેલ અને ઉપમુખ्यमंत्री હર્ષ સાંઘવી હાજર હતા.",
+   "mcq": {
+    "q_en": "Which district will host Gujarat's first Space Operations Centre?",
+    "q_gu": "ગુજરાતનું પ્રથમ સ્પેસ ઓપરેશન્સ સેન્ટર કયા જિલ્લામાં હશે?",
+    "o_en": [
+     "Ahmedabad",
+     "Surat",
+     "Porbandar",
+     "Rajkot"
+    ],
+    "o_gu": [
+     "અમદાવાદ",
+     "સુરત",
+     "પોરબંદર",
+     "રાજકોટ"
+    ],
+    "a": 2,
+    "e_en": "The centre is planned at Ratiya in Porbandar district.",
+    "e_gu": "સેન્ટર રતિયા, પોરબંદર જિલ્લામાં બનાવવામાં આવશે."
+   },
+   "id": "ca-gujarat-to-set-up-first-space-operations-centre-in-porbandar",
+   "source": "https://deshgujarat.com/2026/12/16/gujarat-to-have-first-space-operations-centre-in-porbandar-ground-stations-in-kutch/",
+   "exam": {
+    "score": 8,
+    "why": "First Gujarat space centre, notable ISRO link"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://deshgujarat.com/2026/12/16/gujarat-to-have-first-space-operations-centre-in-porbandar-ground-stations-in-kutch/"
+    }
+   ],
+   "by": "groq"
+  },
+  {
    "category": "economy",
    "title_en": "Gujarat arbitration tribunal disposes 300 cases, saves Rs 370 crore",
    "title_gu": "ગુજરાત અર્બિટ્રેશન ટ્રિબ્યુનલે ૩૦૦ કેસ નિકાલ કર્યા, રૂ. ૩૭૦ કરોડ બચાવ્યા",
@@ -240,6 +404,170 @@
     {
      "name": "Google News: Gujarat government",
      "url": "https://www.thehawk.in/news/states-and-uts/gujarat/gujarat-arbitration-tribunal-disposes-of-300-cases-saves-state-rs-370-crore"
+    }
+   ],
+   "by": "groq"
+  },
+  {
+   "category": "gujarat",
+   "title_en": "Tata Motors to set up new plant in Gujarat",
+   "title_gu": "ટાટા મોટર્સનું ગુજરાતમાં નવું પ્લાન્ટ",
+   "summary_en": "Tata Motors will build a new manufacturing plant in Gujarat creating about 1,000 jobs and aiming to produce 1.3 million cars annually.",
+   "summary_gu": "ટાટા મોટર્સ ગુજરાતમાં નવું ઉત્પાદન પ્લાન્ટ બનાવશે, અંદાજે 1,000 નોકરીઓ અને વર્ષમાં 1.3 મિલિયન કારોનું ઉત્પાદન લક્ષ્ય.",
+   "facts": [
+    {
+     "k_en": "Company",
+     "k_gu": "કંપની",
+     "v_en": "Tata Motors",
+     "v_gu": "ટાટા મોટર્સ"
+    },
+    {
+     "k_en": "Location",
+     "k_gu": "સ્થાન",
+     "v_en": "Gujarat, India",
+     "v_gu": "ગુજરાત, ભારત"
+    },
+    {
+     "k_en": "Jobs",
+     "k_gu": "નોકરીઓ",
+     "v_en": "about 1,000",
+     "v_gu": "લગભગ 1,000"
+    },
+    {
+     "k_en": "Annual capacity",
+     "k_gu": "વર્ષિક ક્ષમતા",
+     "v_en": "1.3 million cars",
+     "v_gu": "1.3 મિલિયન કારો"
+    }
+   ],
+   "points_en": [],
+   "points_gu": [],
+   "context_en": "Tata Motors is an Indian automotive manufacturer headquartered in Mumbai.",
+   "context_gu": "ટાટા મોટર્સ ભારતની ઓટોમોબાઇલ કંપની છે, મુખ્યાલય મુંબઈમાં છે.",
+   "remember_en": "Tata Motors' Gujarat plant will create 1,000 jobs.",
+   "remember_gu": "ટાટા મોટર્સનું ગુજરાત પ્લાન્ટ 1,000 નોકરીઓ આપશે.",
+   "why_en": "Shows industrial growth and employment boost in Gujarat.",
+   "why_gu": "ગુજરાતમાં ઔદ્યોગિક વૃદ્ધિ અને રોજગારીમાં વધારો દર્શાવે છે.",
+   "details_en": "",
+   "details_gu": "",
+   "mcq": {
+    "q_en": "How many jobs will Tata Motors' new Gujarat plant create?",
+    "q_gu": "ટાટા મોટર્સના નવા ગુજરાત પ્લાન્ટમાં કેટલાં નોકરીઓ સર્જાશે?",
+    "o_en": [
+     "500",
+     "1,000",
+     "2,000",
+     "5,000"
+    ],
+    "o_gu": [
+     "૫૦૦",
+     "૧,૦૦૦",
+     "૨,૦૦૦",
+     "૫,૦૦૦"
+    ],
+    "a": 1,
+    "e_en": "The plant is planned to create about 1,000 jobs.",
+    "e_gu": "પ્લાન્ટમાં અંદાજે 1,000 નોકરીઓ સર્જાશે."
+   },
+   "id": "ca-tata-motors-to-set-up-new-plant-in-gujarat",
+   "source": "https://www.ndtvprofit.com/business/from-1-000-jobs-to-1-3-million-cars-inside-tata-motors-new-gujarat-plant-plan-12472444",
+   "exam": {
+    "score": 7,
+    "why": "Tata Motors plant plan, large job creation"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://www.ndtvprofit.com/business/from-1-000-jobs-to-1-3-million-cars-inside-tata-motors-new-gujarat-plant-plan-12472444"
+    }
+   ],
+   "by": "groq"
+  },
+  {
+   "category": "gujarat",
+   "title_en": "Bhadran village gets piped natural gas and smart water meters",
+   "title_gu": "ભદ્રાણ ગામમાં પાઇપ્ડ નેચરલ ગેસ અને સ્માર્ટ પાણી મીટર",
+   "summary_en": "Bhadran in Anand district now has household piped natural gas, smart water meters, solar streetlights and digital services.",
+   "summary_gu": "અનંદ જિલ્લામાં આવેલ ભદ્રાણ ગામમાં હવે ઘરગથ્થુ પાઇપ્ડ નેચરલ ગેસ, સ્માર્ટ પાણી મીટર, સોલાર સ્ટ્રીટલાઇટ અને ડિજિટલ સેવાઓ છે.",
+   "facts": [
+    {
+     "k_en": "Village",
+     "k_gu": "ગામ",
+     "v_en": "Bhadran",
+     "v_gu": "ભદ્રાણ"
+    },
+    {
+     "k_en": "District",
+     "k_gu": "જિલ્લો",
+     "v_en": "Anand",
+     "v_gu": "અનંદ"
+    },
+    {
+     "k_en": "Gas type",
+     "k_gu": "ગેસનો પ્રકાર",
+     "v_en": "Piped Natural Gas (PNG)",
+     "v_gu": "પાઇપ્ડ નેચરલ ગેસ (PNG)"
+    },
+    {
+     "k_en": "Water scheme",
+     "k_gu": "પાણી યોજના",
+     "v_en": "Jal Jeevan Mission smart meters",
+     "v_gu": "જલ જીવન મિશન સ્માર્ટ મીટર"
+    },
+    {
+     "k_en": "Funding scheme",
+     "k_gu": "નાણાકીય યોજના",
+     "v_en": "Vatan Prem Yojana (40% donor, 60% state)",
+     "v_gu": "વટન પ્રેમ યોજના (૪૦% દાતાઓ, ૬૦% રાજ્ય)"
+    }
+   ],
+   "points_en": [
+    "Households now cook with piped gas, no LPG cylinders needed.",
+    "Smart meters track water use and cut wastage.",
+    "Solar‑powered streetlights run automatically at night."
+   ],
+   "points_gu": [
+    "ઘરોમાં હવે પાઇપ્ડ ગેસથી રસોઈ, LPG સિલિન્ડર જરૂરી નથી.",
+    "સ્માર્ટ મીટર પાણીનું ઉપયોગ ટ્રેક કરે છે અને બગાડ ઘટાડે છે.",
+    "સોલાર સ્ટ્રીટલાઇટો રાત્રે આપમેળે ચાલુ થાય છે."
+   ],
+   "context_en": "The Jal Jeevan Mission aims to provide safe drinking water to all rural households. The Vatan Prem Yojana encourages NRI contributions for village development.",
+   "context_gu": "જલ જીવન મિશનનું લક્ષ્ય ગ્રામિણ ઘરોને સુરક્ષિત પીવાનું પાણી પૂરું પાડવું છે. વટન પ્રેમ યોજના એનઆરઆઈ યોગદાનને ગામ વિકાસ માટે પ્રોત્સાહિત કરે છે.",
+   "remember_en": "Bhadran village, Anand district, now has PNG and smart water meters.",
+   "remember_gu": "ભદ્રાણ ગામ, આનંદ જિલ્લો, હવે PNG અને સ્માર્ટ પાણી મીટર ધરાવે છે.",
+   "why_en": "Shows how government schemes modernise rural life, a common exam topic.",
+   "why_gu": "સરકારી યોજનાઓ ગ્રામિણ જીવનને આધુનિક બનાવે છે, પરીક્ષાનો સામાન્ય વિષય.",
+   "details_en": "Bhadran village in Anand district has installed household piped natural gas connections, removing the need for LPG cylinders. Under the Jal Jeevan Mission, two overhead tanks and RFID‑enabled smart water meters were added to monitor consumption and reduce wastage. Solar‑powered streetlights now operate automatically, improving energy efficiency. The Vatan Prem Yojana funded about Rs 4 crore of these projects, with 40% contributed by non‑resident Indian donors and 60% by the state. Digital platforms such as e‑Gram help residents access services online.",
+   "details_gu": "અનંદ જિલ્લામાં આવેલ ભદ્રાણ ગામે ઘરગથ્થુ પાઇપ્ડ નેચરલ ગેસ કનેક્શન લગાવ્યા છે, જેના કારણે LPG સિલિન્ડરની જરૂર નથી. જલ જીવન મિશન હેઠળ બે ઓવરહેડ ટાંકીઓ અને RFID સક્ષમ સ્માર્ટ પાણી મીટર સ્થાપિત કરવામાં આવ્યા છે, જે પાણીનું ઉપયોગ ટ્રેક કરે છે અને બગાડ ઘટાડે છે. સોલાર સ્ટ્રીટલાઇટો આપમેળે ચાલુ થાય છે, જે ઊર્જા કાર્યક્ષમતા વધારશે. વટન પ્રેમ યોજના દ્વારા આ પ્રોજેક્ટ્સ માટે લગભગ રૂ. 4 કરોડનું નાણાં મળ્યું, જેમાં 40% એનઆરઆઈ દાતાઓ અને 60% રાજ્યએ આપ્યું. e‑Gram જેવી ડિજિટલ પ્લેટફોર્મ્સ દ્વારા રહેવાસીઓ ઓનલાઇન સેવાઓ મેળવી શકે છે.",
+   "mcq": {
+    "q_en": "Which scheme funded the smart water meters in Bhadran village?",
+    "q_gu": "ભદ્રાણ ગામમાં સ્માર્ટ પાણી મીટર કયા યોજનાથી નાણાં મેળવ્યા?",
+    "o_en": [
+     "Jal Jeevan Mission",
+     "Pradhan Mantri Awas Yojana",
+     "Swachh Bharat Mission",
+     "National Rural Employment Guarantee Act"
+    ],
+    "o_gu": [
+     "જલ જીવન મિશન",
+     "પ્રધાનમંત્રી આવાસ યોજના",
+     "સ્વચ્છ ભારત મિશન",
+     "રાષ્ટ્રીય ગ્રામિણ રોજગારી ગેરંટી અધિનિયમ"
+    ],
+    "a": 0,
+    "e_en": "The smart meters were installed under the Jal Jeevan Mission.",
+    "e_gu": "સ્માર્ટ મીટર જલ જીવન મિશન હેઠળ સ્થાપિત કરવામાં આવ્યા."
+   },
+   "id": "ca-bhadran-village-gets-piped-natural-gas-and-smart-water-meter",
+   "source": "https://m.economictimes.com/news/new-updates/gujarat-village-where-people-dont-need-lpg-cylinders-water-wastage-is-tracked-by-smart-meters-streetlights-run-on-solar-power-shows-what-rural-india-can-look-like/articleshow/136786110.cms",
+   "exam": {
+    "score": 7,
+    "why": "Smart meters village, innovative rural scheme"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://m.economictimes.com/news/new-updates/gujarat-village-where-people-dont-need-lpg-cylinders-water-wastage-is-tracked-by-smart-meters-streetlights-run-on-solar-power-shows-what-rural-india-can-look-like/articleshow/136786110.cms"
     }
    ],
    "by": "groq"
