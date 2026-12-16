@@ -11918,6 +11918,318 @@
    ],
    "by": "groq",
    "date": "2026-12-15"
+  },
+  {
+   "category": "gujarat",
+   "title_en": "Gujarat chief minister clears Namo Shakti Expressway alignment",
+   "title_gu": "ગુજરાત મુખ્યમંત્રીએ નમો શક્તિ એક્સપ્રેસવેનું માર્ગ નિર્ધારિત કર્યું",
+   "summary_en": "The Gujarat chief minister approved the route of the Namo Shakti Expressway, which will pass through nine districts.",
+   "summary_gu": "ગુજરાત મુખ્યમંત્રીએ નમો શક્તિ એક્સપ્રેસવેનો માર્ગ મંજૂર કર્યો, જે નવ જિલ્લાઓમાં જશે.",
+   "facts": [
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "Gujarat chief minister",
+     "v_gu": "ગુજરાત મુખ્યમંત્રી"
+    },
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "Cleared alignment of Namo Shakti Expressway",
+     "v_gu": "નમો શક્તિ એક્સપ્રેસવેનું માર્ગ નિર્ધારિત કર્યું"
+    },
+    {
+     "k_en": "Project",
+     "k_gu": "પ્રોજેક્ટ",
+     "v_en": "Namo Shakti Expressway",
+     "v_gu": "નમો શક્તિ એક્સપ્રેસવે"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "Nine districts of Gujarat",
+     "v_gu": "ગુજરાતના નવ જિલ્લાઓ"
+    }
+   ],
+   "points_en": [],
+   "points_gu": [],
+   "context_en": "",
+   "context_gu": "",
+   "remember_en": "Chief minister approved Namo Shakti Expressway route.",
+   "remember_gu": "મુખ્યમંત્રીએ નમો શક્તિ એક્સપ્રેસવેનો માર્ગ મંજૂર કર્યો.",
+   "why_en": "Shows government focus on road infrastructure development.",
+   "why_gu": "સરકારી માર્ગ માળખા વિકાસ પર ધ્યાન દર્શાવે છે.",
+   "details_en": "",
+   "details_gu": "",
+   "mcq": {
+    "q_en": "Which expressway's alignment was cleared by the Gujarat chief minister?",
+    "q_gu": "ગુજરાત મુખ્યમંત્રીએ કયા એક્સપ્રેસવેનું માર્ગ નિર્ધારિત કર્યું?",
+    "o_en": [
+     "Gujarat Expressway",
+     "Namo Shakti Expressway",
+     "Saurashtra Highway",
+     "Maharashtra Expressway"
+    ],
+    "o_gu": [
+     "ગુજરાત એક્સપ્રેસવે",
+     "નમો શક્તિ એક્સપ્રેસવે",
+     "સૌરાષ્ટ્ર હાઈવે",
+     "મહારાષ્ટ્ર એક્સપ્રેસવે"
+    ],
+    "a": 1,
+    "e_en": "The cleared project is the Namo Shakti Expressway.",
+    "e_gu": "મંજૂર પ્રોજેક્ટ નમો શક્તિ એક્સપ્રેસવે છે."
+   },
+   "id": "ca-gujarat-chief-minister-clears-namo-shakti-expressway-alignme",
+   "source": "https://www.thehawk.in/news/states-and-uts/gujarat/gujarat-cm-clears-namo-shakti-expressway-alignment-project-to-cover-nine-districts",
+   "exam": {
+    "score": 8,
+    "why": "Namo Shakti Expressway, major infrastructure"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://www.thehawk.in/news/states-and-uts/gujarat/gujarat-cm-clears-namo-shakti-expressway-alignment-project-to-cover-nine-districts"
+    }
+   ],
+   "by": "groq",
+   "date": "2026-12-16"
+  },
+  {
+   "category": "economy",
+   "title_en": "Gujarat arbitration tribunal disposes 300 cases, saves Rs 370 crore",
+   "title_gu": "ગુજરાત અર્બિટ્રેશન ટ્રિબ્યુનલે ૩૦૦ કેસ નિકાલ કર્યા, રૂ. ૩૭૦ કરોડ બચાવ્યા",
+   "summary_en": "The Gujarat arbitration tribunal settled 300 pending cases and saved the state about Rs 370 crore.",
+   "summary_gu": "ગુજરાત અર્બિટ્રેશન ટ્રિબ્યુનલે ૩૦૦ બાકી કેસો નિકાલ કર્યા અને રાજ્યને અંદાજે રૂ. ૩૭૦ કરોડ બચાવ્યા.",
+   "facts": [
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "Gujarat arbitration tribunal",
+     "v_gu": "ગુજરાત અર્બિટ્રેશન ટ્રિબ્યુનલ"
+    },
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "Disposed 300 cases",
+     "v_gu": "૩૦૦ કેસો નિકાલ કર્યા"
+    },
+    {
+     "k_en": "Amount",
+     "k_gu": "રકમ",
+     "v_en": "Rs 370 crore saved",
+     "v_gu": "રૂ. ૩૭૦ કરોડ બચાવ્યા"
+    }
+   ],
+   "points_en": [],
+   "points_gu": [],
+   "context_en": "Arbitration tribunals resolve commercial and civil disputes outside courts; Gujarat's tribunal is based in Gandhinagar.",
+   "context_gu": "અર્બિટ્રેશન ટ્રિબ્યુનલ્સ કોર્ટની બહાર વેપારી અને નાગરિક વિવાદોનું નિરાકરણ કરે છે; ગુજરાતનું ટ્રિબ્યુનલ ગાંધીનગરમાં છે.",
+   "remember_en": "Gujarat arbitration tribunal saved Rs 370 crore by disposing 300 cases.",
+   "remember_gu": "ગુજરાત અર્બિટ્રેશન ટ્રિબ્યુનલે ૩૦૦ કેસો નિકાલ કરીને રૂ. ૩૭૦ કરોડ બચાવ્યા.",
+   "why_en": "Shows impact of dispute‑resolution mechanisms on state finances.",
+   "why_gu": "રાજ્યની નાણાકીય સ્થિતિ પર અર્બિટ્રેશનના પ્રભાવને દર્શાવે છે.",
+   "details_en": "",
+   "details_gu": "",
+   "mcq": {
+    "q_en": "How many cases did the Gujarat arbitration tribunal dispose of, and how much money did it save the state?",
+    "q_gu": "ગુજરાત અર્બિટ્રેશન ટ્રિબ્યુનલે કેટલા કેસો નિકાલ કર્યા અને રાજ્યને કેટલું પૈસુ બચાવ્યું?",
+    "o_en": [
+     "200 cases, Rs 250 crore",
+     "300 cases, Rs 370 crore",
+     "400 cases, Rs 500 crore",
+     "150 cases, Rs 100 crore"
+    ],
+    "o_gu": [
+     "૨૦૦ કેસો, રૂ. ૨૫૦ કરોડ",
+     "૩૦૦ કેસો, રૂ. ૩૭૦ કરોડ",
+     "૪૦૦ કેસો, રૂ. ૫૦૦ કરોડ",
+     "૧૫૦ કેસો, રૂ. ૧૦૦ કરોડ"
+    ],
+    "a": 1,
+    "e_en": "The tribunal disposed 300 cases and saved about Rs 370 crore.",
+    "e_gu": "ટ્રિબ્યુનલે ૩૦૦ કેસો નિકાલ કર્યા અને અંદાજે રૂ. ૩૭૦ કરોડ બચાવ્યા."
+   },
+   "id": "ca-gujarat-arbitration-tribunal-disposes-300-cases-saves-rs-370",
+   "source": "https://www.thehawk.in/news/states-and-uts/gujarat/gujarat-arbitration-tribunal-disposes-of-300-cases-saves-state-rs-370-crore",
+   "exam": {
+    "score": 7,
+    "why": "Arbitration saves Rs 370 cr, fiscal impact"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://www.thehawk.in/news/states-and-uts/gujarat/gujarat-arbitration-tribunal-disposes-of-300-cases-saves-state-rs-370-crore"
+    }
+   ],
+   "by": "groq",
+   "date": "2026-12-16"
+  },
+  {
+   "category": "international",
+   "title_en": "Gujarat cabinet praises India trade pacts with Canada and US",
+   "title_gu": "ગુજરાત કેબિનેટે ભારતના કેનેડા અને યુ.એસ. સાથેના વેપાર કરારોની પ્રશંસા કરી",
+   "summary_en": "The Gujarat state cabinet welcomed India's new trade agreements with Canada and the United States.",
+   "summary_gu": "ગુજરાત રાજ્ય કેબિનેટે ભારત અને કેનેડા, યુ.એસ. વચ્ચેના નવા વેપાર કરારોની પ્રશંસા કરી.",
+   "facts": [
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "Gujarat cabinet",
+     "v_gu": "ગુજરાત કેબિનેટ"
+    },
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "hailed trade pacts",
+     "v_gu": "વેપાર કરારોની પ્રશંસા કરી"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "Canada and United States",
+     "v_gu": "કેનેડા અને યુનાઇટેડ સ્ટેટ્સ"
+    },
+    {
+     "k_en": "Theme",
+     "k_gu": "થીમ",
+     "v_en": "International trade agreements",
+     "v_gu": "આંતરરાષ્ટ્રીય વેપાર કરારો"
+    }
+   ],
+   "points_en": [],
+   "points_gu": [],
+   "context_en": "",
+   "context_gu": "",
+   "remember_en": "Gujarat cabinet praised India’s Canada and US trade deals.",
+   "remember_gu": "ગુજરાત કેબિનેટે ભારતના કેનેડા અને યુ.એસ. વેપાર કરારોની પ્રશંસા કરી.",
+   "why_en": "Shows state support for national trade policy, a possible exam topic.",
+   "why_gu": "રાજ્યની રાષ્ટ્રીય વેપાર નીતિ પ્રત્યેની સમર્થન, પરીક્ષાનો વિષય બની શકે.",
+   "details_en": "",
+   "details_gu": "",
+   "mcq": {
+    "q_en": "Which state cabinet praised India's trade agreements with Canada and the United States?",
+    "q_gu": "કયા રાજ્ય કેબિનેટે ભારતના કેનેડા અને યુનાઇટેડ સ્ટેટ્સ સાથેના વેપાર કરારોની પ્રશંસા કરી?",
+    "o_en": [
+     "Maharashtra",
+     "Gujarat",
+     "Rajasthan",
+     "Punjab"
+    ],
+    "o_gu": [
+     "મહારાષ્ટ્ર",
+     "ગુજરાત",
+     "રાજસ્થાન",
+     "પંજાબ"
+    ],
+    "a": 1,
+    "e_en": "The Gujarat cabinet made the statement.",
+    "e_gu": "ગુજરાત કેબિનેટે આ નિવેદન આપ્યું."
+   },
+   "id": "ca-gujarat-cabinet-praises-india-trade-pacts-with-canada-and-us",
+   "source": "https://timesofindia.indiatimes.com/city/ahmedabad/gujarat-cabinet-hails-indias-trade-pacts-with-canada-us/articleshow/136769550.cms",
+   "exam": {
+    "score": 6,
+    "why": "Gujarat praise for Canada/US pacts"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://timesofindia.indiatimes.com/city/ahmedabad/gujarat-cabinet-hails-indias-trade-pacts-with-canada-us/articleshow/136769550.cms"
+    }
+   ],
+   "by": "groq",
+   "date": "2026-12-16"
+  },
+  {
+   "category": "schemes",
+   "title_en": "PM Vishwakarma Scheme boosts artisans’ productivity and income",
+   "title_gu": "પીએમ વિશ્વકર્મા યોજના કારીગરોની ઉત્પાદનક્ષમતા અને આવકમાં વધારો કરે છે",
+   "summary_en": "The PM Vishwakarma Scheme, started in September 2023, has helped traditional artisans improve skills, get modern tools and loans, leading to higher productivity and earnings.",
+   "summary_gu": "પીએમ વિશ્વકર્મા યોજના, સપ્ટેમ્બર 2023માં શરૂ, કારીગરોને કૌશલ્ય, આધુનિક સાધનો અને લોન આપીને ઉત્પાદન અને આવકમાં વધારો કરે છે.",
+   "facts": [
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "**17 September 2023**",
+     "v_gu": "**૧૭ સપ્ટેમ્બર ૨૦૨૩**"
+    },
+    {
+     "k_en": "Outlay",
+     "k_gu": "રકમ",
+     "v_en": "**Rs 13,000 crore**",
+     "v_gu": "**Rs 13,000 કરોડ**"
+    },
+    {
+     "k_en": "Target beneficiaries",
+     "k_gu": "લક્ષ્ય લાભાર્થીઓ",
+     "v_en": "**30 lakh artisans**",
+     "v_gu": "**૩૦ લાખ કારીગરો**"
+    },
+    {
+     "k_en": "Training completed",
+     "k_gu": "પૂર્ણ થયેલ તાલીમ",
+     "v_en": "**25 lakh applicants**",
+     "v_gu": "**૨૫ લાખ અરજદારો**"
+    },
+    {
+     "k_en": "Loan sanctions",
+     "k_gu": "લોન મંજૂરી",
+     "v_en": "**6.5 lakh beneficiaries**",
+     "v_gu": "**૬.૫ લાખ લાભાર્થીઓ**"
+    }
+   ],
+   "points_en": [
+    "95% reported higher productivity after training.",
+    "93% saw moderate to substantial income growth.",
+    "Over 97% used loans for buying machinery or raw material."
+   ],
+   "points_gu": [
+    "પ્રશિક્ષણ પછી ૯૫% ઉત્પાદન વધાર્યું.",
+    "૯૩% આવકમાં નોંધપાત્ર વધારો થયો.",
+    "૯૭% થી વધુ લોન મશીનરી અથવા કાચા માલ માટે ઉપયોગમાં લીધી."
+   ],
+   "context_en": "PM Vishwakarma Scheme is a central government programme to uplift traditional artisans across India, running from 2023‑28.",
+   "context_gu": "પીએમ વિશ્વકર્મા યોજના કેન્દ્ર સરકારની કારીગરોનું સશક્તિકરણ માટેની ૨૦૨૩‑૨૮ સમયગાળાની યોજના છે.",
+   "remember_en": "PM Vishwakarma launched 17 Sep 2023 with Rs 13,000 cr outlay.",
+   "remember_gu": "પીએમ વિશ્વકર્મા ૧૭ સપ્ટેમ્બર ૨૦૨૩ને Rs 13,000 કરોડ સાથે શરૂ.",
+   "why_en": "Exam may ask scheme’s launch, outlay, target and impact percentages.",
+   "why_gu": "પરીક્ષામાં યોજનાનો પ્રારંભ, રકમ, લક્ષ્ય અને અસરનાં ટકા પૂછાઈ શકે.",
+   "details_en": "The PM Vishwakarma Scheme began on 17 September 2023 with a budget of Rs 13,000 crore for 2023‑24 to 2027‑28. It aims to support 30 lakh traditional artisans in 18 trades. By 2025 the target was met, with 25 lakh applicants completing basic skill training and 6.5 lakh receiving collateral‑free concessional loans. An IIM‑Mumbai evaluation (Nov 2025‑Mar 2026) of 773 stakeholders showed that about 95% of beneficiaries reported higher productivity and 93% saw income growth after receiving modern toolkits and credit support.",
+   "details_gu": "પીએમ વિશ્વકર્મા યોજના ૧૭ સપ્ટેમ્બર ૨૦૨૩ને શરૂ થઈ, ૨૦૨૩‑૨૪ થી ૨૦૨૭‑૨૮ સુધી Rs 13,000 કરોડનું બજેટ. 18 વ્યવસાયો માં 30 લાખ કારીગરોનું લક્ષ્ય. 2025 સુધી લક્ષ્ય પૂર્ણ, 25 લાખ અરજદારો મૂળ તાલીમ પૂર્ણ, 6.5 લાખને બિનજામીન સબસિડીયલ લોન મળી. IIM‑મુंबईની (નવેમ્બર 2025‑માર્ચ 2026) 773 સ્ટેકહોલ્ડર્સની મૂલ્યાંકનમાં 95% ઉત્પાદન વધાર્યું, 93% આવકમાં વધારો નોંધાયો, આધુનિક સાધનો અને ક્રેડિટ સહાયથી.",
+   "mcq": {
+    "q_en": "When was the PM Vishwakarma Scheme launched?",
+    "q_gu": "પીએમ વિશ્વકર્મા યોજના ક્યારે શરૂ થઈ?",
+    "o_en": [
+     "17 September 2022",
+     "17 September 2023",
+     "1 January 2023",
+     "15 August 2023"
+    ],
+    "o_gu": [
+     "૧૭ સપ્ટેમ્બર ૨૦૨૨",
+     "૧૭ સપ્ટેમ્બર ૨૦૨૩",
+     "૧ જાન્યુઆરી ૨૦૨૩",
+     "૧૫ ઓગસ્ટ ૨૦૨૩"
+    ],
+    "a": 1,
+    "e_en": "The scheme was launched on 17 September 2023.",
+    "e_gu": "યોજનાનો પ્રારંભ ૧૭ સપ્ટેમ્બર ૨૦૨૩ને થયો."
+   },
+   "id": "ca-pm-vishwakarma-scheme-boosts-artisans-productivity-and-incom",
+   "source": "https://contentmediasolution.com/business/pm-vishwakarma-scheme-95-pc-artisans-report-higher-productivity-93-pc-see-income-growth/",
+   "exam": {
+    "score": 6,
+    "why": "PM Vishwakarma Scheme impact data"
+   },
+   "sources": [
+    {
+     "name": "Google News: schemes, appointments, MoUs",
+     "url": "https://contentmediasolution.com/business/pm-vishwakarma-scheme-95-pc-artisans-report-higher-productivity-93-pc-see-income-growth/"
+    }
+   ],
+   "by": "groq",
+   "date": "2026-12-16"
   }
  ]
 }
