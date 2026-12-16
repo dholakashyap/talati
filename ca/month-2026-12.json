@@ -11996,6 +11996,106 @@
    "date": "2026-12-16"
   },
   {
+   "category": "science",
+   "title_en": "ISRO tests new two‑stage parachute for Gaganyaan",
+   "title_gu": "ગગનયાન માટે ISROએ નવી બે‑સ્ટેજ પેરાશૂટનું પરીક્ષણ કર્યું",
+   "summary_en": "On Dec 15 2026 ISRO successfully dropped a test platform in Sheopur to validate a two‑stage parachute design for Gaganyaan.",
+   "summary_gu": "15 ડિસેમ્બર 2026 ને ISROએ શિયોપુરમાં પરીક્ષણ પ્લેટફોર્મ છોડીને ગગનયાન માટેની બે‑સ્ટેજ પેરાશૂટ ડિઝાઇનની પુષ્ટિ કરી.",
+   "facts": [
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "**15 December 2026**",
+     "v_gu": "**15 ડિસેમ્બર 2026**"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "**Sheopur, Madhya Pradesh**",
+     "v_gu": "**શિયોપુર, મધ્ય પ્રદેશ**"
+    },
+    {
+     "k_en": "Weight",
+     "k_gu": "વજન",
+     "v_en": "**5.25 tons**",
+     "v_gu": "**5.25 ટન**"
+    },
+    {
+     "k_en": "Altitude of drop",
+     "k_gu": "છોડવાનો ઊંચાઈ",
+     "v_en": "**2.5 km**",
+     "v_gu": "**2.5 કિ.મી.**"
+    },
+    {
+     "k_en": "Parachute type",
+     "k_gu": "પેરાશૂટ પ્રકાર",
+     "v_en": "**Two‑stage reefing main parachute**",
+     "v_gu": "**બે‑સ્ટેજ રીફિંગ મુખ્ય પેરાશૂટ**"
+    },
+    {
+     "k_en": "Agencies involved",
+     "k_gu": "સંસ્થાઓ",
+     "v_en": "**ISRO, DRDO, Indian Air Force, Indian Army**",
+     "v_gu": "**ISRO, DRDO, ભારતીય વાયુસેના, ભારતીય સેના**"
+    }
+   ],
+   "points_en": [
+    "Test used an IL‑76 aircraft",
+    "Main parachutes opened at 1 km altitude",
+    "First two‑stage reefing test in India"
+   ],
+   "points_gu": [
+    "પરીક્ષણમાં IL‑76 વિમાનો ઉપયોગ થયો",
+    "મુખ્ય પેરાશૂટ 1 કિ.મી. ઊંચાઈએ ખૂલ્યા",
+    "ભારતમાં પ્રથમ બે‑સ્ટેજ રીફિંગ પરીક્ષણ"
+   ],
+   "context_en": "Indian Space Research Organisation (ISRO) is India's national space agency, headquartered in Bengaluru.",
+   "context_gu": "ઇન્ડિયન સ્પેસ રિસર્ચ ઓર્ગેનાઇઝેશન (ISRO) ભારતની રાષ્ટ્રીય અવકાશ એજન્સી છે, જેનું મુખ્યાલય બેંગલોરમાં છે.",
+   "remember_en": "Two‑stage reefing reduces load on Gaganyaan crew module.",
+   "remember_gu": "બે‑સ્ટેજ રીફિંગ ગગનયાન ક્રુ મોડ્યુલ પરનું ભાર ઘટાડે છે.",
+   "why_en": "Shows progress in safe crew‑module landing for India's human spaceflight.",
+   "why_gu": "ભારતના માનવ અવકાશયાન માટે સુરક્ષિત ક્રુ મોડ્યુલ ઉતરણમાં પ્રગતિ દર્શાવે છે.",
+   "details_en": "On 15 December 2026 ISRO dropped a 5.25‑ton test platform from an Indian Air Force IL‑76 at 2.5 km over Sheopur, Madhya Pradesh. After a drogue parachute slowed it, the main parachutes opened at 1 km using a new two‑stage reefing process, a first in India. This reduces structural loads during deployment, improving safety margins for the Gaganyaan crew module’s sea landing. The test was jointly carried out by ISRO, Defence Research and Development Organisation, Indian Air Force and Indian Army.",
+   "details_gu": "15 ડિસેમ્બર 2026 ને ISROએ મધ્ય પ્રદેશના શિયોપુર ઉપર 2.5 કિ.મી. ઊંચાઈએ ભારતીય વાયુસેનાના IL‑76માંથી 5.25 ટનનું પરીક્ષણ પ્લેટફોર્મ છોડ્યું. ડ્રોગુ પેરાશૂટથી ધીમું કર્યા પછી મુખ્ય પેરાશૂટ 1 કિ.મી. ઊંચાઈએ નવી બે‑સ્ટેજ રીફિંગ પ્રક્રિયા દ્વારા ખૂલ્યા, જે ભારતમાં પ્રથમ છે. આ ડિઝાઇન પેરાશૂટની તાણને ઘટાડે છે, ગગનયાન ક્રુ મોડ્યુલની સમુદ્ર ઉતરણની સુરક્ષા વધારશે. પરીક્ષણ ISRO, DRDO, ભારતીય વાયુસેના અને ભારતીય સેનાએ સાથે કર્યું.",
+   "mcq": {
+    "q_en": "Where was ISRO’s two‑stage parachute test for Gaganyaan conducted?",
+    "q_gu": "ગગનયાન માટે ISROનું બે‑સ્ટેજ પેરાશૂટ પરીક્ષણ ક્યાં કરવામાં આવ્યું?",
+    "o_en": [
+     "Mumbai",
+     "Sheopur",
+     "Hyderabad",
+     "Chennai"
+    ],
+    "o_gu": [
+     "મુंबई",
+     "શિયોપુર",
+     "હૈદરાબાદ",
+     "ચેન્નાઈ"
+    ],
+    "a": 1,
+    "e_en": "The test took place in Sheopur, Madhya Pradesh.",
+    "e_gu": "પરીક્ષણ શિયોપુર, મધ્ય પ્રદેશમાં થયું હતું."
+   },
+   "id": "ca-isro-tests-new-two-stage-parachute-for-gaganyaan",
+   "source": "https://www.thehindu.com/sci-tech/science/gaganyaan-isro-conducts-new-test-to-validate-design-of-main-parachute/article71819784.ece",
+   "exam": {
+    "score": 8,
+    "why": "ISRO parachute test, major space milestone"
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/sci-tech/science/gaganyaan-isro-conducts-new-test-to-validate-design-of-main-parachute/article71819784.ece"
+    },
+    {
+     "name": "The Hindu (Science)",
+     "url": "https://www.thehindu.com/sci-tech/science/gaganyaan-isro-conducts-new-test-to-validate-design-of-main-parachute/article71819784.ece"
+    }
+   ],
+   "by": "groq",
+   "date": "2026-12-16"
+  },
+  {
    "category": "economy",
    "title_en": "Gujarat arbitration tribunal disposes 300 cases, saves Rs 370 crore",
    "title_gu": "ગુજરાત અર્બિટ્રેશન ટ્રિબ્યુનલે ૩૦૦ કેસ નિકાલ કર્યા, રૂ. ૩૭૦ કરોડ બચાવ્યા",
@@ -12226,6 +12326,186 @@
     {
      "name": "Google News: schemes, appointments, MoUs",
      "url": "https://contentmediasolution.com/business/pm-vishwakarma-scheme-95-pc-artisans-report-higher-productivity-93-pc-see-income-growth/"
+    }
+   ],
+   "by": "groq",
+   "date": "2026-12-16"
+  },
+  {
+   "category": "schemes",
+   "title_en": "National NAKSHA 2026 conference to plan expansion to 1,000 ULBs",
+   "title_gu": "રાષ્ટ્રીય નકશા 2026 કોન્ફરન્સ 1,000 યુએલબી સુધી વિસ્તરણની યોજના બનાવશે",
+   "summary_en": "A two‑day national conference on NAKSHA 2026 will be held in New Delhi to review the pilot and design a roadmap for 1,000 urban local bodies.",
+   "summary_gu": "ન્યૂ દિલ્હી માં નકશા 2026 પર બે દિવસની રાષ્ટ્રીય સેમિનાર યોજાશે, પાઇલટની સમીક્ષા અને 1,000 શહેરી સ્થાનિક બોડીઓ માટે માર્ગનકશો તૈયાર કરવા.",
+   "facts": [
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "National NAKSHA 2026 conference",
+     "v_gu": "રાષ્ટ્રીય નકશા 2026 કોન્ફરન્સ"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "17‑18 December 2026",
+     "v_gu": "૧૭‑૧૮ ડિસેમ્બર ૨૦૨૬"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "India Pavilion, New Delhi",
+     "v_gu": "ઇન્ડિયા પેવિલિયન, ન્યૂ દિલ્હી"
+    },
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "Ministry of Rural Development, Department of Land Resources",
+     "v_gu": "મંત્રાલય ઓફ રુરલ ડેવલપમેન્ટ, ડિપાર્ટમેન્ટ ઓફ લેન્ડ રિસોર્સિસ"
+    },
+    {
+     "k_en": "Goal",
+     "k_gu": "લક્ષ્ય",
+     "v_en": "Create roadmap to expand to 1,000 urban local bodies",
+     "v_gu": "1,000 યુએલબી સુધી વિસ્તરણ માટે માર્ગનકશો તૈયાર કરવો"
+    }
+   ],
+   "points_en": [
+    "The pilot runs in 150 ULBs across states and UTs.",
+    "Seven technical sessions will discuss mapping, AI, and data integration.",
+    "Awards for outstanding NAKSHA contributions will be presented."
+   ],
+   "points_gu": [
+    "પાઇલટ 150 યુએલબીમાં વિવિધ રાજ્યો અને યુટીઓમાં ચાલી રહ્યું છે.",
+    "સાત તકનીકી સત્રો નકશા, AI અને ડેટા ઇન્ટિગ્રેશન પર ચર્ચા કરશે.",
+    "ઉત્તમ નકશા યોગદાન માટે પુરસ્કારો આપવામાં આવશે."
+   ],
+   "context_en": "NAKSHA is a Digital India Land Records Modernisation Programme (DILRMP) initiative for urban land management.",
+   "context_gu": "નકશા ડિજિટલ ઈન્ડિયા લેન્ડ રેકોર્ડ્સ મોડર્નાઇઝેશન પ્રોગ્રામ (DILRMP) ની શહેરી જમીન વ્યવસ્થાપન માટેની પહેલ છે.",
+   "remember_en": "Conference dates: 17‑18 Dec 2026, venue: India Pavilion, Delhi.",
+   "remember_gu": "કોન્ફરન્સ તારીખો: ૧૭‑૧૮ ડિસેમ્બર ૨૦૨૬, સ્થળ: ઇન્ડિયા પેવિલિયન, દિલ્હી.",
+   "why_en": "Exam may ask about NAKSHA expansion target and responsible ministry.",
+   "why_gu": "પરીક્ષામાં નકશા વિસ્તરણ લક્ષ્ય અને જવાબદાર મંત્રાલય વિશે પ્રશ્નો આવી શકે.",
+   "details_en": "The Ministry of Rural Development, through its Department of Land Resources, will host a two‑day national symposium on NAKSHA 2026 at the India Pavilion in New Delhi on 17‑18 December 2026. The event will review the pilot project, which is currently active in 150 urban local bodies across states and union territories, and share experiences of states and ULBs. Seven technical sessions will cover topics such as aerial surveys, ortho‑rectified imagery, web‑GIS, AI‑based mapping and data analytics. Participants will discuss challenges, propose corrective actions and develop a roadmap to extend the programme to 1,000 ULBs. Outstanding contributions will be recognised with NAKSHA Excellence Awards.",
+   "details_gu": "મંત્રાલય ઓફ રુરલ ડેવલપમેન્ટ, ડિપાર્ટમેન્ટ ઓફ લેન્ડ રિસોર્સિસ દ્વારા 17‑18 ડિસેમ્બર 2026 ના રોજ ન્યૂ દિલ્હી ના ઇન્ડિયા પેવિલિયન માં નકશા 2026 પર બે દિવસનું રાષ્ટ્રીય સેમિનાર આયોજિત કરવામાં આવશે. આ ઇવેન્ટ પાઇલટ પ્રોજેક્ટની સમીક્ષા કરશે, જે હાલમાં 150 યુએલબીમાં વિવિધ રાજ્યો અને યુટીઓમાં ચાલી રહ્યું છે, અને રાજ્યો અને યુએલબીના અનુભવને શેર કરશે. સાત તકનીકી સત્રો હવાઈ સર્વે, ઓર્થો‑રેક્ટિફાઇડ ઇમેજરી, વેબ‑જીઆઇએસ, AI‑આધારિત નકશા અને ડેટા એનાલિટિક્સ જેવા વિષયો આવરી લેશે. ભાગલેદારો પડકારો પર ચર્ચા કરશે, સુધારાત્મક પગલાં પ્રસ્તાવિત કરશે અને કાર્યક્રમને 1,000 યુએલબી સુધી વિસ્તૃત કરવા માટે માર્ગનકશો તૈયાર કરશે. ઉત્તમ યોગદાનને નકશા ઉત્કૃષ્ટતા પુરસ્કારો દ્વારા સન્માનિત કરવામાં આવશે.",
+   "mcq": {
+    "q_en": "Which ministry is organising the NAKSHA 2026 conference?",
+    "q_gu": "નકશા 2026 કોન્ફરન્સ કયું મંત્રાલય આયોજિત કરે છે?",
+    "o_en": [
+     "Ministry of Urban Development",
+     "Ministry of Rural Development",
+     "Ministry of Housing and Urban Affairs",
+     "Ministry of Finance"
+    ],
+    "o_gu": [
+     "મંત્રાલય ઓફ અર્બન ડેવલપમેન્ટ",
+     "મંત્રાલય ઓફ રુરલ ડેવલપમેન્ટ",
+     "મંત્રાલય ઓફ હાઉસિંગ એન્ડ અર્બન અફેર્સ",
+     "મંત્રાલય ઓફ ફાઇનાન્સ"
+    ],
+    "a": 1,
+    "e_en": "The conference is organised by the Ministry of Rural Development, Department of Land Resources.",
+    "e_gu": "કોન્ફરન્સ મંત્રાલય ઓફ રુરલ ડેવલપમેન્ટ, ડિપાર્ટમેન્ટ ઓફ લેન્ડ રિસોર્સિસ દ્વારા આયોજિત છે."
+   },
+   "id": "ca-national-naksha-2026-conference-to-plan-expansion-to-1-000-u",
+   "source": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350137",
+   "exam": {
+    "score": 6,
+    "why": "National conference on urban local bodies"
+   },
+   "sources": [
+    {
+     "name": "PIB, Government of India",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350137"
+    }
+   ],
+   "by": "groq",
+   "date": "2026-12-16"
+  },
+  {
+   "category": "sports",
+   "title_en": "IOC launches Olympic Champion Badge for gold medallists",
+   "title_gu": "આઇઓસી દ્વારા ઓલિમ્પિક ચેમ્પિયન બેજનું લોન્ચિંગ",
+   "summary_en": "The International Olympic Committee introduced a badge for reigning Olympic gold medallists to wear at competitions between Games.",
+   "summary_gu": "ઇન્ટરનેશનલ ઓલિમ્પિક કમિટી એ ગોલ્ડ મેડલિસ્ટો માટે બેજ રજૂ કર્યો, જે તેઓ ગેમ્સ વચ્ચેની સ્પર્ધાઓમાં પહેરી શકે.",
+   "facts": [
+    {
+     "k_en": "Organisation",
+     "k_gu": "સંસ્થા",
+     "v_en": "International Olympic Committee (IOC)",
+     "v_gu": "ઇન્ટરનેશનલ ઓલિમ્પિક કમિટી (આઇઓસી)"
+    },
+    {
+     "k_en": "Badge name",
+     "k_gu": "બેજનું નામ",
+     "v_en": "Olympic Champion Badge",
+     "v_gu": "ઓલિમ્પિક ચેમ્પિયન બેજ"
+    },
+    {
+     "k_en": "Who can wear",
+     "k_gu": "પહેરી શકે છે કોણ",
+     "v_en": "Reigning Olympic gold medallists and title‑winning team members",
+     "v_gu": "વર્તમાન ઓલિમ્પિક ગોલ્ડ મેડલિસ્ટો અને શીર્ષક જીતનાર ટીમના સભ્યો"
+    },
+    {
+     "k_en": "When eligibility starts",
+     "k_gu": "યોગ્યતા ક્યારે શરૂ થાય છે",
+     "v_en": "At the closing ceremony of the Games where the title was won",
+     "v_gu": "જે ગેમમાં ખિતાબ મળ્યો તેના સમાપન સમારંભથી"
+    },
+    {
+     "k_en": "When eligibility ends",
+     "k_gu": "યોગ્યતા ક્યારે સમાપ્ત થાય છે",
+     "v_en": "Until the same event at the next Olympic Games",
+     "v_gu": "આગામી ઓલિમ્પિક ગેમ્સમાં સમાન ઇવેન્ટ સુધી"
+    }
+   ],
+   "points_en": [
+    "Badge is circular and golden.",
+    "Can be worn on uniforms, training, press events and medal ceremonies.",
+    "Initiated by the IOC Athletes’ Commission."
+   ],
+   "points_gu": [
+    "બેજ ગોળ અને સોનાનો છે.",
+    "યુનિફોર્મ, ટ્રેનિંગ, પ્રેસ ઇવેન્ટ અને મેડલ સમારંભમાં પહેરી શકાય છે.",
+    "આઇઓસી એથલિટ્સ કમિશન દ્વારા શરૂ કરવામાં આવ્યું."
+   ],
+   "context_en": "The IOC governs the Olympic Movement and organizes the Summer and Winter Games every four years.",
+   "context_gu": "આઇઓસી ઓલિમ્પિક મૂવમેન્ટનું શાસન કરે છે અને દરેક ચાર વર્ષમાં સમર અને વિન્ટર ગેમ્સનું આયોજન કરે છે.",
+   "remember_en": "Badge links athletes to Olympic rings between Games.",
+   "remember_gu": "બેજ ગેમ્સ વચ્ચે ખેલાડીઓને ઓલિમ્પિક રિંગ્સ સાથે જોડે છે.",
+   "why_en": "Exam may ask about new IOC initiatives and athlete recognition.",
+   "why_gu": "પરીક્ષામાં આઇઓસીની નવી પહેલો અને ખેલાડીની માન્યતા વિશે પ્રશ્નો આવી શકે.",
+   "details_en": "The International Olympic Committee (IOC) has introduced the Olympic Champion Badge, a circular golden emblem that reigning Olympic gold medallists and members of title‑winning teams can wear on their competition uniforms. The badge, initiated by the IOC Athletes’ Commission, may also be displayed during training sessions, press conferences, warm‑ups, medal ceremonies and media interviews. Eligibility begins at the closing ceremony of the Games where the gold was won and continues until the same event at the next Olympic Games. The IOC will coordinate with international federations to apply the badge across sports.",
+   "details_gu": "ઇન્ટરનેશનલ ઓલિમ્પિક કમિટી (આઇઓસી) એ ઓલિમ્પિક ચેમ્પિયન બેજ રજૂ કર્યો, જે ગોળ અને સોનાનો ચિહ્ન છે. વર્તમાન ઓલિમ્પિક ગોલ્ડ મેડલિસ્ટો અને શીર્ષક જીતનાર ટીમના સભ્યો તેને સ્પર્ધા યુનિફોર્મમાં પહેરી શકે છે. આ બેજ આઇઓસી એથલિટ્સ કમિશન દ્વારા શરૂ કરવામાં આવ્યો છે અને ટ્રેનિંગ, પ્રેસ કોન્ફરન્સ, વોર્મ‑અપ, મેડલ સમારંભ અને મીડિયા ઇન્ટરવ્યુમાં પણ દેખાડવામાં આવી શકે છે. યોગ્યતા તે ગેમ્સના સમાપન સમારંભથી શરૂ થાય છે જ્યાં ખિતાબ મળ્યો અને આગામી ઓલિમ્પિક ગેમ્સમાં સમાન ઇવેન્ટ સુધી ચાલે છે. આઇઓસી આંતરરાષ્ટ્રીય ફેડરેશનો સાથે સહકારથી બેજને વિવિધ ક્રીડાઓમાં લાગુ કરશે.",
+   "mcq": {
+    "q_en": "When does the eligibility to wear the Olympic Champion Badge begin?",
+    "q_gu": "ઓલિમ્પિક ચેમ્પિયન બેજ પહેરવાની યોગ્યતા ક્યારે શરૂ થાય છે?",
+    "o_en": [
+     "At the opening ceremony of the next Games",
+     "At the closing ceremony of the Games where the gold was won",
+     "One year after the gold medal win",
+     "During the athlete's first training session after the Games"
+    ],
+    "o_gu": [
+     "આગામી ગેમ્સની ખુલ્લી સમારંભમાં",
+     "ગોલ્ડ મળેલી ગેમ્સના સમાપન સમારંભમાં",
+     "ગોલ્ડ મેડલ જીત્યા પછી એક વર્ષમાં",
+     "ગેમ્સ પછીની પ્રથમ ટ્રેનિંગ સેશનમાં"
+    ],
+    "a": 1,
+    "e_en": "Eligibility starts at the closing ceremony of the Games where the title was secured.",
+    "e_gu": "યોગ્યતા ગોલ્ડ ખિતાબ મળેલી ગેમ્સના સમાપન સમારંભથી શરૂ થાય છે."
+   },
+   "id": "ca-ioc-launches-olympic-champion-badge-for-gold-medallists",
+   "source": "https://sportstar.thehindu.com/other-sports/ioc-introduces-olympic-champion-badge-reigning-gold-medallists-eligibility-rules/article71819582.ece",
+   "exam": {
+    "score": 6,
+    "why": "IOC badge, Olympic champion recognition"
+   },
+   "sources": [
+    {
+     "name": "Sportstar",
+     "url": "https://sportstar.thehindu.com/other-sports/ioc-introduces-olympic-champion-badge-reigning-gold-medallists-eligibility-rules/article71819582.ece"
     }
    ],
    "by": "groq",
