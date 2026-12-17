@@ -13278,6 +13278,82 @@
    "date": "2026-12-17"
   },
   {
+   "category": "gujarat",
+   "title_en": "Gujarat launches website for 2030 Commonwealth Games",
+   "title_gu": "ગુજરાતે 2030 કોમનવેલ્થ ગેમ્સની વેબસાઇટ લોન્ચ કરી",
+   "summary_en": "The Gujarat government opened the official site for the 2030 Commonwealth Games to be held in Ahmedabad.",
+   "summary_gu": "ગુજરાત સરકારએ અમદાવાદમાં યોજાનારી 2030 કોમનવેલ્થ ગેમ્સ માટેની અધિકૃત વેબસાઇટ શરૂ કરી.",
+   "facts": [
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "Official website launch",
+     "v_gu": "અધિકૃત વેબસાઇટ લોન્ચ"
+    },
+    {
+     "k_en": "Event",
+     "k_gu": "ઇવેન્ટ",
+     "v_en": "2030 Commonwealth Games",
+     "v_gu": "2030 કોમનવેલ્થ ગેમ્સ"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "Ahmedabad, Gujarat",
+     "v_gu": "અમદાવાદ, ગુજરાત"
+    },
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "Gujarat government",
+     "v_gu": "ગુજરાત સરકાર"
+    }
+   ],
+   "points_en": [],
+   "points_gu": [],
+   "context_en": "The Commonwealth Games is a multi‑sport event for member nations of the Commonwealth.",
+   "context_gu": "કોમનવેલ્થ ગેમ્સ સભ્ય દેશો માટેનું બહુ‑ખેલ ઇવેન્ટ છે.",
+   "remember_en": "Ahmedabad will host the 2030 Commonwealth Games.",
+   "remember_gu": "અમદાવાદ 2030 કોમનવેલ્થ ગેમ્સનું આયોજન કરશે.",
+   "why_en": "Shows Gujarat's role in a major international sports event.",
+   "why_gu": "ગુજરાતની મહત્વપૂર્ણ આંતરરાષ્ટ્રીય ક્રીડા ઇવેન્ટમાં ભૂમિકા દર્શાવે છે.",
+   "details_en": "",
+   "details_gu": "",
+   "mcq": {
+    "q_en": "Which city will host the 2030 Commonwealth Games according to the new website?",
+    "q_gu": "નવા વેબસાઇટ મુજબ 2030 કોમનવેલ્થ ગેમ્સ કયા શહેરમાં થશે?",
+    "o_en": [
+     "Surat",
+     "Vadodara",
+     "Ahmedabad",
+     "Rajkot"
+    ],
+    "o_gu": [
+     "સુરત",
+     "વડોદરા",
+     "અમદાવાદ",
+     "રાજકોટ"
+    ],
+    "a": 2,
+    "e_en": "The website states Ahmedabad as the host city.",
+    "e_gu": "વેબસાઇટમાં હોસ્ટ શહેર તરીકે અમદાવાદ દર્શાવાયું છે."
+   },
+   "id": "ca-gujarat-launches-website-for-2030-commonwealth-games",
+   "source": "https://currentaffairs.adda247.com/gujarat-launches-official-website-for-2030-commonwealth-games-in-ahmedabad/",
+   "exam": {
+    "score": 8,
+    "why": "Commonwealth Games website, major event for Gujarat"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://currentaffairs.adda247.com/gujarat-launches-official-website-for-2030-commonwealth-games-in-ahmedabad/"
+    }
+   ],
+   "by": "groq",
+   "date": "2026-12-17"
+  },
+  {
    "category": "economy",
    "title_en": "Tourism Secretary says fresh data may raise GDP share",
    "title_gu": "ટુરિઝમ સચિવ કહે છે કે નવા આંકડાઓથી જીડીપીમાં હિસ્સો વધે",
@@ -13544,6 +13620,208 @@
    "date": "2026-12-17"
   },
   {
+   "category": "schemes",
+   "title_en": "Gujarat signs MoU with Dee Development Engineers for spool plant",
+   "title_gu": "ગુજરાતે ડી ઇ વિકાસ એન્જિનિયર્સ સાથે સ્પૂલ પ્લાન્ટ માટે કરાર કર્યો",
+   "summary_en": "The Gujarat government signed a memorandum of understanding with Dee Development Engineers Ltd to set up a heavy and specialised spool fabrication unit in Kachchh.",
+   "summary_gu": "ગુજરાત સરકારે ડી ઇ વિકાસ એન્જિનિયર્સ લિમિટેડ સાથે કચ્છમાં ભારે અને વિશેષ સ્પૂલ ફેબ્રિકેશન યુનિટ સ્થાપવા માટે કરાર કર્યો.",
+   "facts": [
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "Dee Development Engineers Ltd",
+     "v_gu": "ડી ઇ વિકાસ એન્જિનિયર્સ લિમિટેડ"
+    },
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "Memorandum of Understanding",
+     "v_gu": "મેમોરેન્ડમ ઓફ અન્ડરસ્ટેન્ડિંગ"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "Lakhapar, Anjar, Kachchh, Gujarat",
+     "v_gu": "લાખાપર, અંજાર, કચ્છ, ગુજરાત"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "16 December 2026",
+     "v_gu": "૧૬ ડિસેમ્બર ૨૦૨૬"
+    },
+    {
+     "k_en": "Project",
+     "k_gu": "પ્રોજેક્ટ",
+     "v_en": "Heavy & Specialized Spool Fabrication Services",
+     "v_gu": "ભારે અને વિશેષ સ્પૂલ ફેબ્રિકેશન સેવાઓ"
+    }
+   ],
+   "points_en": [
+    "Government will help obtain permissions, registrations and clearances.",
+    "The project aims for time‑bound establishment.",
+    "Facilitation follows existing Gujarat state policies."
+   ],
+   "points_gu": [
+    "સરકાર પરવાનગીઓ, નોંધણી અને મંજૂરી મેળવવામાં મદદ કરશે.",
+    "પ્રોજેક્ટ સમયબંધ રીતે સ્થાપિત કરવાનો હેતુ છે.",
+    "સુવિધા ગુજરાત રાજ્યની હાલની નીતિઓ અનુસાર છે."
+   ],
+   "context_en": "MoUs are common tools for state governments to attract private investment in industrial projects.",
+   "context_gu": "મેમોરેન્ડમ ઓફ અન્ડરસ્ટેન્ડિંગ રાજ્ય સરકારો દ્વારા ખાનગી રોકાણ આકર્ષવા માટે સામાન્ય સાધન છે.",
+   "remember_en": "Dee Development Engineers – spool plant MoU, 16 Dec 2026, Kachchh.",
+   "remember_gu": "ડી ઇ વિકાસ એન્જિનિયર્સ – સ્પૂલ પ્લાન્ટ કરાર, ૧૬ ડિસેમ્બર ૨૦૨૬, કચ્છ.",
+   "why_en": "Shows Gujarat's push for industrial growth and facilitation policies.",
+   "why_gu": "ગુજરાતની ઔદ્યોગિક વિકાસ અને સુવિધા નીતિઓ દર્શાવે છે.",
+   "details_en": "On 16 December 2026, the Gujarat government signed a memorandum of understanding with Dee Development Engineers Ltd. The agreement will help the company set up a heavy and specialised spool fabrication services unit at Lakhapar in Anjar, Kachchh district. Under the MoU, the state will assist the firm in obtaining all required permissions, registrations, approvals and clearances from relevant departments, following existing state policies and regulations, to ensure the project is established within a set timeframe.",
+   "details_gu": "૧૬ ડિસેમ્બર ૨૦૨૬ ના રોજ, ગુજરાત સરકારે ડી ઇ વિકાસ એન્જિનિયર્સ લિમિટેડ સાથે મેમોરેન્ડમ ઓફ અન્ડરસ્ટેન્ડિંગ પર હસ્તાક્ષર કર્યા. આ કરાર હેઠળ કંપની લાખાપર, અંજાર, કચ્છમાં ભારે અને વિશેષ સ્પૂલ ફેબ્રિકેશન સેવા યુનિટ સ્થાપિત કરશે. રાજ્ય સંબંધિત વિભાગો પાસેથી જરૂરી પરવાનગીઓ, નોંધણી, મંજૂરી અને ક્લિયરેન્સ મેળવવામાં સહાય કરશે, હાલની નીતિઓ અને નિયમોનું પાલન કરીને, જેથી પ્રોજેક્ટ સમયબંધ રીતે પૂર્ણ થાય.",
+   "mcq": {
+    "q_en": "Which company signed an MoU with Gujarat on 16 December 2026 for a spool fabrication plant?",
+    "q_gu": "કયા કંપનીએ ૧૬ ડિસેમ્બર ૨૦૨૬ ના રોજ કચ્છમાં સ્પૂલ ફેબ્રિકેશન પ્લાન્ટ માટે ગુજરાત સાથે કરાર કર્યો?",
+    "o_en": [
+     "Dee Development Engineers Ltd",
+     "Reliance Industries Ltd",
+     "Tata Steel Ltd",
+     "Adani Ports Ltd"
+    ],
+    "o_gu": [
+     "ડી ઇ વિકાસ એન્જિનિયર્સ લિમિટેડ",
+     "રિલાયન્સ ઇન્ડસ્ટ્રીઝ લિમિટેડ",
+     "ટાટા સ્ટીલ લિમિટેડ",
+     "અદાની પોર્ટ્સ લિમિટેડ"
+    ],
+    "a": 0,
+    "e_en": "The MoU was signed with Dee Development Engineers Ltd.",
+    "e_gu": "મેમોરેન્ડમ ડી ઇ વિકાસ એન્જિનિયર્સ લિમિટેડ સાથે સહી થયો."
+   },
+   "id": "ca-gujarat-signs-mou-with-dee-development-engineers-for-spool-p",
+   "source": "https://t.co/pQu8ouuX2C",
+   "exam": {
+    "score": 7,
+    "why": "Large state‑industry MoU, exam‑relevant"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://t.co/pQu8ouuX2C"
+    },
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47S05Q:0-dee-development-engineers-enters-mou-with-government-of-gujarat-on-december-16-2026/"
+    },
+    {
+     "name": "Google News: schemes, appointments, MoUs",
+     "url": "https://t.co/pQu8ouuX2C"
+    }
+   ],
+   "by": "groq",
+   "date": "2026-12-17"
+  },
+  {
+   "category": "economy",
+   "title_en": "Sudeep Advanced Materials signs ₹1,200 crore MoU for battery plant in Dahej",
+   "title_gu": "સુદીપ એડવાન્સ્ડ મટિરિયલ્સે દાહેજમાં બેટરી પ્લાન્ટ માટે ₹1,200 કરોડનું MoU કર્યું",
+   "summary_en": "Sudeep Advanced Materials, a Sudeep Pharma unit, signed a MoU with Gujarat to invest ₹1,200 crore in a battery‑materials factory at Dahej. Phase 1 will start production by June 2027.",
+   "summary_gu": "સુદીપ એડવાન્સ્ડ મટિરિયલ્સ, સુદીપ ફાર્મા ની સબસિડિયરી, ગુજરાત સાથે દાહેજમાં બેટરી મટિરિયલ્સ ફેક્ટરી માટે ₹1,200 કરોડનું MoU કર્યું. ફેઝ 1નું ઉત્પાદન જૂન 2027માં શરૂ થશે.",
+   "facts": [
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "Sudeep Advanced Materials (SAM)",
+     "v_gu": "સુદીપ એડવાન્સ્ડ મટિરિયલ્સ (SAM)"
+    },
+    {
+     "k_en": "Post",
+     "k_gu": "પદ",
+     "v_en": "Wholly owned subsidiary of Sudeep Pharma",
+     "v_gu": "સુદીપ ફાર્માની સંપૂર્ણ માલિકીની સબસિડિયરી"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "Dahej, Gujarat",
+     "v_gu": "દાહેજ, ગુજરાત"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "MoU signed December 2026; Phase 1 production by June 2027",
+     "v_gu": "MoU ડિસેમ્બર 2026માં, ફેઝ 1નું ઉત્પાદન જૂન 2027માં"
+    },
+    {
+     "k_en": "Amount",
+     "k_gu": "રકમ",
+     "v_en": "₹1,200 crore",
+     "v_gu": "₹1,200 કરોડ"
+    },
+    {
+     "k_en": "Capacity",
+     "k_gu": "ક્ષમતા",
+     "v_en": "2,00,000 MTPA total, 25,000 MTPA Phase 1",
+     "v_gu": "2,00,000 મેટ્રિક ટન પ્રતિ વર્ષ કુલ, 25,000 મેટ્રિક ટન ફેઝ 1"
+    }
+   ],
+   "points_en": [
+    "Investment is under the Vibrant Gujarat programme.",
+    "Phase 1 will help meet growing demand for electric‑vehicle batteries.",
+    "SAM claims to be among the first non‑Chinese firms with this technology."
+   ],
+   "points_gu": [
+    "નિવેશ વૈબ્રન્ટ ગુજરાત કાર્યક્રમ હેઠળ છે.",
+    "ફેઝ 1 ઇલેક્ટ્રિક વાહન બેટરીની વધતી માંગ પૂરી કરશે.",
+    "SAM ચીન બહારની પ્રથમ કંપનીઓમાંની એક છે."
+   ],
+   "context_en": "Vibrant Gujarat is a state‑run initiative to attract investment and promote industrial growth.",
+   "context_gu": "વૈબ્રન્ટ ગુજરાત રાજ્યનું રોકાણ આકર્ષણ અને ઔદ્યોગિક વિકાસ માટેનું કાર્યક્રમ છે.",
+   "remember_en": "₹1,200 crore MoU for battery materials plant at Dahej, Phase 1 by June 2027.",
+   "remember_gu": "દાહેજમાં બેટરી મટિરિયલ્સ પ્લાન્ટ માટે ₹1,200 કરોડનું MoU, ફેઝ 1 જૂન 2027માં.",
+   "why_en": "Shows Gujarat’s push for domestic battery supply chain and clean‑energy jobs.",
+   "why_gu": "ગુજરાતની ઘરેલુ બેટરી સપ્લાય ચેઇન અને સ્વચ્છ ઊર્જા નોકરીઓ માટેની કોશિશ દર્શાવે છે.",
+   "details_en": "In December 2026, Sudeep Advanced Materials, a wholly owned subsidiary of Sudeep Pharma, signed a Memorandum of Understanding with the Gujarat government under the Vibrant Gujarat programme. The MoU outlines a proposed ₹1,200 crore investment to build a greenfield battery‑materials manufacturing facility at Dahej. The plant will be developed in phases, aiming for a total capacity of 2,00,000 metric tonnes per year. Phase 1, with 25,000 metric tonnes capacity, is already under construction and is expected to start commercial production by June 2027. The project is intended to strengthen India’s domestic battery‑materials ecosystem and support the growing electric‑vehicle and energy‑storage markets.",
+   "details_gu": "ડિસેમ્બર 2026માં, સુદીપ એડવાન્સ્ડ મટિરિયલ્સ, સુદીપ ફાર્માની સંપૂર્ણ માલિકીની સબસિડિયરી, વૈબ્રન્ટ ગુજરાત કાર્યક્રમ હેઠળ ગુજરાત સરકાર સાથે MoU પર હસ્તાક્ષર કરે છે. આ MoU દાહેજમાં ગ્રીનફિલ્ડ બેટરી મટિરિયલ્સ ઉત્પાદન સુવિધા માટે ₹1,200 કરોડનું રોકાણ દર્શાવે છે. પ્લાન્ટને અનેક તબક્કાઓમાં વિકસાવવામાં આવશે, કુલ ક્ષમતા 2,00,000 મેટ્રિક ટન પ્રતિ વર્ષ. ફેઝ 1, 25,000 મેટ્રિક ટન ક્ષમતા સાથે, પહેલેથી નિર્માણમાં છે અને જૂન 2027માં વ્યાપારી ઉત્પાદન શરૂ થશે. આ પ્રોજેક્ટ ભારતની ઘરેલુ બેટરી મટિરિયલ્સ ઇકોસિસ્ટમને મજબૂત બનાવવા અને ઇલેક્ટ્રિક વાહન અને ઊર્જા સંગ્રહ બજારોની વધતી માંગને સપોર્ટ કરવા માટે છે.",
+   "mcq": {
+    "q_en": "When is Phase 1 of Sudeep Advanced Materials’ battery plant expected to start production?",
+    "q_gu": "સુદીપ એડવાન્સ્ડ મટિરિયલ્સની બેટરી પ્લાન્ટનું ફેઝ 1 ક્યારે ઉત્પાદન શરૂ કરશે?",
+    "o_en": [
+     "December 2026",
+     "June 2027",
+     "January 2028",
+     "March 2029"
+    ],
+    "o_gu": [
+     "ડિસેમ્બર 2026",
+     "જૂન 2027",
+     "જાન્યુઆરી 2028",
+     "માર્ચ 2029"
+    ],
+    "a": 1,
+    "e_en": "Phase 1 production is targeted for June 2027.",
+    "e_gu": "ફેઝ 1નું ઉત્પાદન જૂન 2027માં નિર્ધારિત છે."
+   },
+   "id": "ca-sudeep-advanced-materials-signs-1-200-crore-mou-for-battery-",
+   "source": "https://energetica-india.net/news/sudeep-advanced-materials-signs-mou-for-inr-1200-crore-gujarat-plant",
+   "exam": {
+    "score": 7,
+    "why": "Major 1,200 cr plant investment in Gujarat"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://energetica-india.net/news/sudeep-advanced-materials-signs-mou-for-inr-1200-crore-gujarat-plant"
+    },
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://manufacturing.economictimes.indiatimes.com/news/energy/sudeep-pharma-subsidiary-inks-1200-crore-mou-with-gujarat-for-battery-materials-plant/136789166"
+    },
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://www.sahi.com/news/sudeep-pharma-unit-signs-1-200-crore-gujarat-mou-for-battery-materials-facility"
+    }
+   ],
+   "by": "groq",
+   "date": "2026-12-17"
+  },
+  {
    "category": "international",
    "title_en": "India and EU sign historic free trade deal",
    "title_gu": "ભારત‑યુરોપીયન યુનિયનનું ઐતિહાસિક મુક્ત વેપાર કરાર",
@@ -13628,6 +13906,96 @@
     {
      "name": "The Hindu",
      "url": "https://www.thehindu.com/news/national/india-european-union-free-trade-agreement-why-is-it-called-the-mother-of-all-deals/article71826226.ece"
+    }
+   ],
+   "by": "groq",
+   "date": "2026-12-17"
+  },
+  {
+   "category": "schemes",
+   "title_en": "Gujarat relaxes rules for new private primary schools",
+   "title_gu": "ગુજરાતે ખાનગી પ્રાથમિક શાળાઓ માટે નિયમો સરળ કર્યા",
+   "summary_en": "The Gujarat government eased approval rules for private primary schools, allowing nearby playgrounds and dropping the essentiality certificate.",
+   "summary_gu": "ગુજરાત સરકારએ ખાનગી પ્રાથમિક શાળાઓ માટે મંજૂરીના નિયમો સરળ કર્યા, નજીકના રમણસ્થળની મંજૂરી અને આવશ્યકતા પ્રમાણપત્રને દૂર કર્યું.",
+   "facts": [
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "December 17, 2026",
+     "v_gu": "૧૭ ડિસેમ્બર ૨૦૨૬"
+    },
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "Relaxed Gujarat Primary Education Rules, 2026",
+     "v_gu": "ગુજરાત પ્રાથમિક શિક્ષણ નિયમો, ૨૦૨૬માં સુધારા"
+    },
+    {
+     "k_en": "Playground distance",
+     "k_gu": "રમણસ્થળનું અંતર",
+     "v_en": "Within 500 metres of school entrance",
+     "v_gu": "શાળાના પ્રવેશદ્વારથી ૫૦૦ મીટર અંદર"
+    },
+    {
+     "k_en": "Document count",
+     "k_gu": "દસ્તાવેજોની સંખ્યા",
+     "v_en": "Six documents required",
+     "v_gu": "છ દસ્તાવેજો જરૂરી"
+    },
+    {
+     "k_en": "Class size limit",
+     "k_gu": "વર્ગનું મહત્તમ કદ",
+     "v_en": "45 students per class",
+     "v_gu": "પ્રત્યેક વર્ગમાં ૪૫ વિદ્યાર્થીઓ"
+    }
+   ],
+   "points_en": [
+    "Playground can be shared ground with 15‑year lease or MoU.",
+    "Essentiality Certificate no longer needed.",
+    "Rules now apply to fresh applications only."
+   ],
+   "points_gu": [
+    "રમણસ્થળ ૧૫ વર્ષની લીઝ અથવા સ્મૃતિપત્ર (MoU) સાથે શેર કરી શકાય.",
+    "આવશ્યકતા પ્રમાણપત્ર હવે જરૂરી નથી.",
+    "નવા અરજીઓ માટે જ આ નિયમો લાગુ પડશે."
+   ],
+   "context_en": "The Gujarat Primary Education Rules govern establishment of schools in Gujarat; the 2026 amendment aligns primary rules with earlier secondary‑level relaxations.",
+   "context_gu": "ગુજરાત પ્રાથમિક શિક્ષણ નિયમો ગુજરાતમાં શાળાઓની સ્થાપનાને નિયંત્રિત કરે છે; ૨૦૨૬નું સુધારો મધ્યમ સ્તરની સરળતાઓને સમાન કરે છે.",
+   "remember_en": "New private primary schools need only six documents and a nearby playground.",
+   "remember_gu": "નવા ખાનગી પ્રાથમિક શાળાઓને માત્ર છ દસ્તાવેજો અને નજીકનું રમણસ્થળ જોઈએ.",
+   "why_en": "Exam may ask about recent education‑policy changes and specific limits.",
+   "why_gu": "પરીક્ષામાં તાજેતરના શિક્ષણ નીતિ ફેરફારો અને ખાસ મર્યાદાઓ પૂછાઈ શકે.",
+   "details_en": "On December 17, 2026 Gujarat updated its Primary Education Rules, 2026. The amendment lets private primary schools without their own playground use a ground within 500 metres, provided a 15‑year lease or Memorandum of Understanding is in place. The Essentiality Certificate, previously required for recognition, is removed. Applicants now submit only six documents, and each class may have up to 45 students. The changes apply to new applications, while pending cases continue under the old rules. Safety clearances and building approvals remain mandatory.",
+   "details_gu": "૧૭ ડિસેમ્બર ૨૦૨૬એ ગુજરાતે પ્રાથમિક શિક્ષણ નિયમો, ૨૦૨૬માં સુધારો કર્યો. હવે ખાનગી પ્રાથમિક શાળાઓ પાસે પોતાનું રમણસ્થળ ન હોય તો ૫૦૦ મીટર અંદરના જમીનનો ઉપયોગ કરી શકે, بشرط ૧૫ વર્ષની લીઝ અથવા સ્મૃતિપત્ર (MoU) હોય. અગાઉ જરૂરી આવશ્યકતા પ્રમાણપત્ર હવે જરૂરી નથી. અરજદારોને માત્ર છ દસ્તાવેજો જ સબમિટ કરવા પડશે, અને દરેક વર્ગમાં મહત્તમ ૪૫ વિદ્યાર્થીઓની મંજૂરી છે. આ નિયમો નવા અરજીઓ માટે લાગુ પડે છે, જ્યારે પહેલાની અરજીઓ જૂના નિયમો હેઠળ જ રહેશે. સુરક્ષા પ્રમાણપત્રો અને બિલ્ડિંગ મંજૂરીઓ હજુ પણ આવશ્યક છે.",
+   "mcq": {
+    "q_en": "Which document requirement was removed for new private primary schools in Gujarat?",
+    "q_gu": "ગુજરાતમાં નવી ખાનગી પ્રાથમિક શાળાઓ માટે કયું દસ્તાવેજ જરૂરી નથી?",
+    "o_en": [
+     "Land ownership certificate",
+     "Essentiality Certificate",
+     "Fire safety clearance",
+     "Building plan approval"
+    ],
+    "o_gu": [
+     "જમીન માલિકી પ્રમાણપત્ર",
+     "આવશ્યકતા પ્રમાણપત્ર",
+     "અગ્નિ સુરક્ષા પ્રમાણપત્ર",
+     "બિલ્ડિંગ યોજના મંજૂરી"
+    ],
+    "a": 1,
+    "e_en": "The Essentiality Certificate requirement was waived.",
+    "e_gu": "આવશ્યકતા પ્રમાણપત્રની જરૂરિયાત દૂર કરવામાં આવી."
+   },
+   "id": "ca-gujarat-relaxes-rules-for-new-private-primary-schools",
+   "source": "https://www.educationtimes.com/news/gujarat-relaxes-rules-for-new-private-primary-schools-playground-within-500-metres-six-documents-no-essentiality-certificate-needed/articleshow/136814287.cms",
+   "exam": {
+    "score": 6,
+    "why": "New private school rules affect villages"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://www.educationtimes.com/news/gujarat-relaxes-rules-for-new-private-primary-schools-playground-within-500-metres-six-documents-no-essentiality-certificate-needed/articleshow/136814287.cms"
     }
    ],
    "by": "groq",
