@@ -13186,6 +13186,178 @@
    ],
    "by": "groq",
    "date": "2026-12-16"
+  },
+  {
+   "category": "economy",
+   "title_en": "Tourism Secretary says fresh data may raise GDP share",
+   "title_gu": "ટુરિઝમ સચિવ કહે છે કે નવા આંકડાઓથી જીડીપીમાં હિસ્સો વધે",
+   "summary_en": "Tourism Secretary Bhuvnesh Kumar says new surveys could show tourism's share of India's GDP is higher than the official 5.22%. The ministry will restart the tourism satellite account and international passenger survey.",
+   "summary_gu": "ટુરિઝમ સચિવ ભુવનેશ કુમાર કહે છે કે નવા સર્વે દ્વારા ટુરિઝમનો ભારતના જીડીપીમાં હિસ્સો 5.22% કરતાં વધુ હોઈ શકે. મંત્રાલય ટુરિઝમ સેટેલાઇટ અકાઉન્ટ અને આંતરરાષ્ટ્રીય મુસાફર સર્વે ફરી શરૂ કરશે.",
+   "facts": [
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "Bhuvnesh Kumar",
+     "v_gu": "ભુવનેશ કુમાર"
+    },
+    {
+     "k_en": "Post",
+     "k_gu": "પદ",
+     "v_en": "Tourism Secretary",
+     "v_gu": "ટુરિઝમ સચિવ"
+    },
+    {
+     "k_en": "Current estimate",
+     "k_gu": "વર્તમાન અંદાજ",
+     "v_en": "5.22% of GDP",
+     "v_gu": "જીડીપીનું 5.22%"
+    },
+    {
+     "k_en": "Planned action",
+     "k_gu": "યોજનાબદ્ધ ક્રિયા",
+     "v_en": "Revive tourism satellite account and passenger survey",
+     "v_gu": "ટુરિઝમ સેટેલાઇટ અકાઉન્ટ અને મુસાફર સર્વે ફરી શરૂ કરવું"
+    }
+   ],
+   "points_en": [
+    "Fresh surveys aim to capture tourism's real economic impact.",
+    "Higher GDP share could influence policy and investment."
+   ],
+   "points_gu": [
+    "નવા સર્વે ટુરિઝમની વાસ્તવિક આર્થિક અસર પકડશે.",
+    "ઉચ્ચ જીડીપી હિસ્સો નીતિ અને રોકાણને અસર કરી શકે."
+   ],
+   "context_en": "The Ministry of Tourism prepares a tourism satellite account to estimate sector contribution.",
+   "context_gu": "મંત્રાલય ટુરિઝમ સેટેલાઇટ અકાઉન્ટ તૈયાર કરે છે જેથી ક્ષેત્રનું યોગદાન અંદાજી શકાય.",
+   "remember_en": "Tourism Secretary Bhuvnesh Kumar expects higher GDP share.",
+   "remember_gu": "ટુરિઝમ સચિવ ભુવનેશ કુમાર ઊંચો જીડીપી હિસ્સો અપેક્ષા કરે છે.",
+   "why_en": "Exam may ask about tourism's GDP share and new data plans.",
+   "why_gu": "પરીક્ષામાં ટુરિઝમના જીડીપી હિસ્સા અને નવા આંકડાઓ વિશે પ્રશ્નો હોઈ શકે.",
+   "details_en": "Tourism Secretary Bhuvnesh Kumar told that upcoming government surveys could reveal a much larger contribution of tourism to India's gross domestic product than the current official estimate of 5.22%. To capture this, the ministry plans to revive the tourism satellite account and conduct an international passenger survey, tools that help measure sectoral output more accurately.",
+   "details_gu": "ટુરિઝમ સચિવ ભુવનેશ કુમાર જણાવે છે કે આવનારા સરકારના સર્વે દ્વારા ટુરિઝમનું ભારતના ગ્રોસ ડોમેસ્ટિક પ્રોડક્ટમાં યોગદાન વર્તમાન 5.22% કરતાં ઘણું વધુ દેખાઈ શકે છે. આ માટે મંત્રાલય ટુરિઝમ સેટેલાઇટ અકાઉન્ટ ફરી શરૂ કરશે અને આંતરરાષ્ટ્રીય મુસાફર સર્વે કરશે, જે ક્ષેત્રની આઉટપુટને વધુ સચોટ રીતે માપવામાં મદદ કરે છે.",
+   "mcq": {
+    "q_en": "What is the current official estimate of tourism's share in India's GDP?",
+    "q_gu": "ભારતના જીડીપીમાં ટુરિઝમનો વર્તમાન અધિકારીક હિસ્સો કેટલો છે?",
+    "o_en": [
+     "4.5%",
+     "5.22%",
+     "6.8%",
+     "7.1%"
+    ],
+    "o_gu": [
+     "4.5%",
+     "5.22%",
+     "6.8%",
+     "7.1%"
+    ],
+    "a": 1,
+    "e_en": "The official estimate is 5.22% of GDP.",
+    "e_gu": "અધિકારીક અંદાજ જીડીપીનું 5.22% છે."
+   },
+   "id": "ca-tourism-secretary-says-fresh-data-may-raise-gdp-share",
+   "source": "https://www.business-standard.com/economy/news/fresh-data-may-show-tourism-s-gdp-share-far-higher-than-5-22-secretary-126121601106_1.html",
+   "exam": {
+    "score": 7,
+    "why": "tourism GDP share revision, potential exam data"
+   },
+   "sources": [
+    {
+     "name": "Business Standard (Economy)",
+     "url": "https://www.business-standard.com/economy/news/fresh-data-may-show-tourism-s-gdp-share-far-higher-than-5-22-secretary-126121601106_1.html"
+    }
+   ],
+   "by": "groq",
+   "date": "2026-12-17"
+  },
+  {
+   "category": "economy",
+   "title_en": "RBI sets 2029 deadline for post‑quantum security",
+   "title_gu": "રિઝર્વ બેંક ઓફ ઈન્ડિયાએ 2029 સુધી પોસ્ટ‑ક્વાન્ટમ સુરક્ષા માટે સમયમર્યાદા નક્કી કરી",
+   "summary_en": "The Reserve Bank of India asked banks to switch to post‑quantum cryptography by 2029, after the Controller of Certifying Authorities ordered longer keys for new digital signatures.",
+   "summary_gu": "રિઝર્વ બેંક ઓફ ઈન્ડિયાએ બેંકોને 2029 સુધી પોસ્ટ‑ક્વાન્ટમ ક્રિપ્ટોગ્રાફી અપનાવવા કહ્યું, જ્યારે સર્ટિફાઇંગ ઓથોરિટીઝ કંટ્રોલરે નવા ડિજિટલ સહી માટે લાંબી કીઓની માંગ કરી.",
+   "facts": [
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "Reserve Bank of India",
+     "v_gu": "રિઝર્વ બેંક ઓફ ઈન્ડિયા"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "December 9, 2023",
+     "v_gu": "9 ડિસેમ્બર 2023"
+    },
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "Post‑quantum cryptography deadline 2029",
+     "v_gu": "પોસ્ટ‑ક્વાન્ટમ ક્રિપ્ટોગ્રાફી માટે 2029 સમયમર્યાદા"
+    },
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "Controller of Certifying Authorities",
+     "v_gu": "કન્ટ્રોલર ઓફ સર્ટિફાઇંગ ઓથોરિટીઝ"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "December 8, 2023",
+     "v_gu": "8 ડિસેમ્બર 2023"
+    }
+   ],
+   "points_en": [
+    "RBI released Q‑SAFE report on Dec 9.",
+    "CCA ordered longer keys for new signature certificates on Dec 8.",
+    "Both steps aim to protect digital payments from future quantum computers."
+   ],
+   "points_gu": [
+    "RBI એ 9 ડિસેમ્બરે Q‑SAFE રિપોર્ટ જારી કર્યો.",
+    "CCA એ 8 ડિસેમ્બરે નવા સહી પ્રમાણપત્રો માટે લાંબી કીઓની માંગ કરી.",
+    "બંને પગલાં ક્વાન્ટમ કમ્પ્યુટર્સથી ડિજિટલ ચુકવણીની સુરક્ષા માટે છે."
+   ],
+   "context_en": "RBI is India’s central bank; CCA regulates electronic signatures under the Information Technology Act.",
+   "context_gu": "RBI ભારતનું કેન્દ્રિય બેંક છે; CCA ઇલેક્ટ્રોનિક સહીનું નિયમન કરે છે.",
+   "remember_en": "RBI deadline for post‑quantum security is 2029.",
+   "remember_gu": "RBI ની પોસ્ટ‑ક્વાન્ટમ સુરક્ષા માટેની સમયમર્યાદા 2029 છે.",
+   "why_en": "Exam may ask about new security measures for digital finance.",
+   "why_gu": "પરીક્ષામાં ડિજિટલ નાણાકીય સુરક્ષા માટે的新 પગલાં વિશે પ્રશ્નો આવી શકે.",
+   "details_en": "On December 9, the Reserve Bank of India released the Quantum Secure and Adaptive Financial Ecosystem (Q‑SAFE) report, urging banks to adopt post‑quantum cryptography by 2029. A day earlier, the Controller of Certifying Authorities, which oversees electronic signatures, instructed that all new signature certificates use longer cryptographic keys as a temporary safety step. Both actions address the risk that quantum computers could break current public‑key cryptography, which secures online payments and digital signatures.",
+   "details_gu": "9 ડિસેમ્બરે, રિઝર્વ બેંક ઓફ ઈન્ડિયાએ ક્વાન્ટમ સિક્યોર અને એડેપ્ટિવ ફાઇનાન્શિયલ ઇકોસિસ્ટમ (Q‑SAFE) રિપોર્ટ જારી કર્યો, જેમાં બેંકોને 2029 સુધી પોસ્ટ‑ક્વાન્ટમ ક્રિપ્ટોગ્રાફી અપનાવવા કહ્યું. એક દિવસ પહેલા, કન્ટ્રોલર ઓફ સર્ટિફાઇંગ ઓથોરિટીઝ, જે ઇલેક્ટ્રોનિક સહીનું નિયમન કરે છે, તમામ નવા સહી પ્રમાણપત્રો માટે લાંબી કીઓની માંગ કરી, તાત્કાલિક સુરક્ષા પગલું તરીકે. બંને પગલાં ક્વાન્ટમ કમ્પ્યુટર્સ દ્વારા હાલની પબ્લિક‑કી ક્રિપ્ટોગ્રાફી તોડાઈ શકે તેવી જોખમને પહોંચી વળવા માટે છે.",
+   "mcq": {
+    "q_en": "By which year did the RBI ask banks to adopt post‑quantum cryptography?",
+    "q_gu": "RBI એ બેંકોને પોસ્ટ‑ક્વાન્ટમ ક્રિપ્ટોગ્રાફી અપનાવવા કયા વર્ષ સુધી કહ્યું?",
+    "o_en": [
+     "2025",
+     "2027",
+     "2029",
+     "2031"
+    ],
+    "o_gu": [
+     "2025",
+     "2027",
+     "2029",
+     "2031"
+    ],
+    "a": 2,
+    "e_en": "The RBI set the deadline for 2029.",
+    "e_gu": "RBI એ સમયમર્યાદા 2029 નક્કી કરી."
+   },
+   "id": "ca-rbi-sets-2029-deadline-for-post-quantum-security",
+   "source": "https://www.thehindu.com/sci-tech/science/the-new-math-behind-rbi-panels-2029-post-quantum-deadline/article71824255.ece",
+   "exam": {
+    "score": 7,
+    "why": "RBI post‑quantum deadline, banking security"
+   },
+   "sources": [
+    {
+     "name": "The Hindu (Science)",
+     "url": "https://www.thehindu.com/sci-tech/science/the-new-math-behind-rbi-panels-2029-post-quantum-deadline/article71824255.ece"
+    }
+   ],
+   "by": "groq",
+   "date": "2026-12-17"
   }
  ]
 }
