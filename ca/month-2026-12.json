@@ -14410,6 +14410,76 @@
    "date": "2026-12-18"
   },
   {
+   "category": "schemes",
+   "title_en": "India considers Rs 33,500 crore jet purchase incentive",
+   "title_gu": "ભારતમાં ૩૩,૫૦૦ કરોડની જેટ ખરીદી પ્રોત્સાહન યોજના",
+   "summary_en": "The government is weighing a large incentive to promote buying Indian‑made regional jets.",
+   "summary_gu": "સરકાર ભારતીય બનાવેલ પ્રાદેશિક જેટની ખરીદી માટે મોટી પ્રોત્સાહન યોજના પર વિચાર કરે છે.",
+   "facts": [
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "**Incentive scheme** for regional jets",
+     "v_gu": "**પ્રાદેશિક જેટ માટે પ્રોત્સાહન યોજના**"
+    },
+    {
+     "k_en": "Amount",
+     "k_gu": "રકમ",
+     "v_en": "**Rs 33,500 crore**",
+     "v_gu": "**૩૩,૫૦૦ કરોડ રૂપિયા**"
+    },
+    {
+     "k_en": "Purpose",
+     "k_gu": "મુદ્દો",
+     "v_en": "Boost purchases of **domestically manufactured** jets",
+     "v_gu": "ભારતીય બનાવેલ જેટની ખરીદીમાં વધારો"
+    }
+   ],
+   "points_en": [],
+   "points_gu": [],
+   "context_en": "",
+   "context_gu": "",
+   "remember_en": "Large jet incentive amount: Rs 33,500 crore.",
+   "remember_gu": "જેટ પ્રોત્સાહન રકમ: ૩૩,૫૦૦ કરોડ રૂપિયા.",
+   "why_en": "Shows government's push for domestic aerospace industry.",
+   "why_gu": "દેશની એરોસ્પેસ ઉદ્યોગને પ્રોત્સાહન આપવાનો પ્રયાસ.",
+   "details_en": "",
+   "details_gu": "",
+   "mcq": {
+    "q_en": "What is the amount of the incentive scheme being considered for regional jets?",
+    "q_gu": "પ્રાદેશિક જેટ માટે વિચારવામાં આવતી પ્રોત્સાહન યોજનાની રકમ કેટલી છે?",
+    "o_en": [
+     "Rs 10,000 crore",
+     "Rs 20,000 crore",
+     "Rs 33,500 crore",
+     "Rs 50,000 crore"
+    ],
+    "o_gu": [
+     "૧૦,૦૦૦ કરોડ રૂપિયા",
+     "૨૦,૦૦૦ કરોડ રૂપિયા",
+     "૩૩,૫૦૦ કરોડ રૂપિયા",
+     "૫૦,૦૦૦ કરોડ રૂપિયા"
+    ],
+    "a": 2,
+    "e_en": "The scheme is valued at Rs 33,500 crore.",
+    "e_gu": "યોજનાની કિંમત ૩૩,૫૦૦ કરોડ રૂપિયા છે."
+   },
+   "id": "ca-india-considers-rs-33-500-crore-jet-purchase-incentive",
+   "source": "https://www.aninews.in/news/business/india-weighs-rs-33500-crore-incentive-scheme-to-boost-purchases-of-domestically-manufactured-regional-jets-report20261218202028/",
+   "exam": {
+    "score": 8,
+    "why": "33,500 cr jet incentive, major national scheme"
+   },
+   "sources": [
+    {
+     "name": "Google News: schemes, appointments, MoUs",
+     "url": "https://www.aninews.in/news/business/india-weighs-rs-33500-crore-incentive-scheme-to-boost-purchases-of-domestically-manufactured-regional-jets-report20261218202028/"
+    }
+   ],
+   "by": "groq",
+   "date": "2026-12-18"
+  },
+  {
    "category": "gujarat",
    "title_en": "Gujarat AI Summit 2026 Calls for Intelligent Governance",
    "title_gu": "ગુજરાત AI સમિટ 2026 માં બુદ્ધિશાળી શાસન માટે આહ્વાન",
@@ -14852,6 +14922,96 @@
     {
      "name": "The Hindu (Economy)",
      "url": "https://www.thehindu.com/business/Economy/govt-to-bring-bill-to-raise-fdi-limit-in-public-sector-banks/article71831540.ece"
+    }
+   ],
+   "by": "groq",
+   "date": "2026-12-18"
+  },
+  {
+   "category": "gujarat",
+   "title_en": "Gujarat approves Rs 1,186 crore high‑speed corridor to Salangpur",
+   "title_gu": "ગુજરાતે સળંગપુર માટે ૧,૧૮૬ કરોડની હાઇ‑સ્પીડ કૉરિડોર મંજૂર કરી",
+   "summary_en": "The state government approved Rs 1,186.44 crore to build 11 structures on a 57.51 km Bagodara‑Fedra‑Dhandhuka road, speeding travel from Ahmedabad to Salangpur.",
+   "summary_gu": "રાજ્ય સરકારએ ૫૭.૫૧ કિ.મી. બાગોડરા‑ફેડરા‑ધંધૂકા માર્ગ પર ૧૧ માળખાં બનાવવા માટે ૧,૧૮૬.૪૪ કરોડ રૂપિયા મંજૂર કર્યા, જે અમદાવાદથી સળંગપુરની મુસાફરી ઝડપી કરશે.",
+   "facts": [
+    {
+     "k_en": "Amount",
+     "k_gu": "રકમ",
+     "v_en": "Rs 1,186.44 crore",
+     "v_gu": "૧,૧૮૬.૪૪ કરોડ રૂપિયા"
+    },
+    {
+     "k_en": "Length",
+     "k_gu": "લંબાઈ",
+     "v_en": "57.51 km",
+     "v_gu": "૫૭.૫૧ કિ.મી."
+    },
+    {
+     "k_en": "Location",
+     "k_gu": "જગ્યા",
+     "v_en": "Bagodara‑Fedra‑Dhandhuka road, Ahmedabad district",
+     "v_gu": "બાગોડરા‑ફેડરા‑ધંધૂકા માર્ગ, અમદાવાદ જિલ્લો"
+    },
+    {
+     "k_en": "Structures",
+     "k_gu": "માળખાં",
+     "v_en": "11 structures (6 underpasses, 3 flyovers, 2 railway overbridges)",
+     "v_gu": "૧૧ માળખાં (૬ અંડરપાસ, ૩ ફ્લાયઓવર, ૨ રેલવે ઓવરબ્રિજ)"
+    },
+    {
+     "k_en": "Purpose",
+     "k_gu": "ઉદ્દેશ",
+     "v_en": "Reduce travel time to Salangpur, improve connectivity",
+     "v_gu": "સળંગપુર સુધીનો સમય ઘટાડો, કનેક્ટિવિટી સુધારો"
+    }
+   ],
+   "points_en": [
+    "Six vehicular underpasses cost Rs 483.01 crore.",
+    "Three flyover bridges cost Rs 246.72 crore.",
+    "Two railway overbridges cost Rs 456.75 crore."
+   ],
+   "points_gu": [
+    "૬ અંડરપાસ માટે ૪૮૩.૦૧ કરોડ રૂપિયા ખર્ચ.",
+    "૩ ફ્લાયઓવર માટે ૨૪૬.૭૨ કરોડ રૂપિયા ખર્ચ.",
+    "૨ રેલવે ઓવરબ્રિજ માટે ૪૫૬.૭૫ કરોડ રૂપિયા ખર્ચ."
+   ],
+   "context_en": "The Roads and Buildings Department of Gujarat builds state highways and high‑speed corridors.",
+   "context_gu": "ગુજરાતનું રોડ્સ એન્ડ બિલ્ડિંગ્સ વિભાગ રાજ્ય હાઈવે અને હાઇ‑સ્પીડ કૉરિડોરોનું નિર્માણ કરે છે.",
+   "remember_en": "Rs 1,186.44 crore for 11 structures on 57.51 km corridor.",
+   "remember_gu": "૧,૧૮૬.૪૪ કરોડ રૂપિયા ૫૭.૫૧ કિ.મી. કૉરિડોરમાં ૧૧ માળખાં માટે.",
+   "why_en": "Shows Gujarat's investment in faster road links and rural‑urban connectivity.",
+   "why_gu": "ગુજરાતની ઝડપી માર્ગો અને ગ્રામ‑શહેર કનેક્ટિવિટી માટેની રોકાણ દર્શાવે છે.",
+   "details_en": "The Gujarat government approved a Rs 1,186.44 crore project to build 11 structures along the 57.51‑km Bagodara‑Fedra‑Dhandhuka road in Ahmedabad district. Six vehicular underpasses will cost Rs 483.01 crore, three new three‑lane flyovers at Fedra Junction and Tagdi village will cost Rs 246.72 crore, and two railway overbridges will cost Rs 456.75 crore. Removing all junctions will let vehicles travel without stopping, cutting travel time from Ahmedabad to the pilgrimage town of Salangpur and improving connectivity to Bhavnagar, Amreli and Botad.",
+   "details_gu": "ગુજરાત સરકારએ ૫૭.૫૧ કિ.મી. બાગોડરા‑ફેડરા‑ધંધૂકા માર્ગ પર ૧૧ માળખાં બનાવવા માટે ૧,૧૮૬.૪૪ કરોડ રૂપિયા મંજૂર કર્યા. ૬ અંડરપાસ માટે ૪૮૩.૦૧ કરોડ રૂપિયા, ફેડરા જંકશન અને ટાગડી ગામમાં ૩ નવું ત્રણ‑લેન ફ્લાયઓવર માટે ૨૪૬.૭૨ કરોડ રૂપિયા, અને ૨ રેલવે ઓવરબ્રિજ માટે ૪૫૬.૭૫ કરોડ રૂપિયા ખર્ચ થશે. બધા જંકશન દૂર કરીને વાહનો રોકાણ વગર ચાલશે, જેના કારણે અમદાવાદથી સળંગપુર સુધીનો સમય ઘટશે અને ભવનગર, અમરેલી, બોટાડ સાથેનું કનેક્શન સુધરશે.",
+   "mcq": {
+    "q_en": "How much money did Gujarat approve for the Bagodara‑Fedra‑Dhandhuka high‑speed corridor?",
+    "q_gu": "બાગોડરા‑ફેડરા‑ધંધૂકા હાઇ‑સ્પીડ કૉરિડોર માટે ગુજરાતે કેટલા રૂપિયા મંજૂર કર્યા?",
+    "o_en": [
+     "Rs 983 crore",
+     "Rs 1,186.44 crore",
+     "Rs 1,250 crore",
+     "Rs 1,500 crore"
+    ],
+    "o_gu": [
+     "૯૮૩ કરોડ રૂપિયા",
+     "૧,૧૮૬.૪૪ કરોડ રૂપિયા",
+     "૧,૨૫૦ કરોડ રૂપિયા",
+     "૧,૫૦૦ કરોડ રૂપિયા"
+    ],
+    "a": 1,
+    "e_en": "The approved amount is Rs 1,186.44 crore.",
+    "e_gu": "મંજૂર રકમ ૧,૧૮૬.૪૪ કરોડ રૂપિયા છે."
+   },
+   "id": "ca-gujarat-approves-rs-1-186-crore-high-speed-corridor-to-salan",
+   "source": "https://www.bhaskarenglish.in/local/gujarat/news/gujarat-approves-bagodara-fedra-dhandhuka-high-speed-corridor-140024919.html",
+   "exam": {
+    "score": 6,
+    "why": "Bagodara‑Fedra highway, significant infra"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://www.bhaskarenglish.in/local/gujarat/news/gujarat-approves-bagodara-fedra-dhandhuka-high-speed-corridor-140024919.html"
     }
    ],
    "by": "groq",
