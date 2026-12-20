@@ -621,6 +621,95 @@
    "by": "groq"
   },
   {
+   "category": "schemes",
+   "title_en": "Gujarat launches 14‑day English tour guide training for youth",
+   "title_gu": "ગુજરાતમાં યુવાનો માટે ૧૪‑દિવસની અંગ્રેજી ટુર ગાઈડ તાલીમ શરૂ",
+   "summary_en": "The Gujarat Tourism Board Limited will train youth for 14 days and give a three‑year guide licence.",
+   "summary_gu": "ગુજરાત પ્રવાસન નિગમ લિમિટેડ યુવાનોને ૧૪ દિવસની તાલીમ આપશે અને ૩ વર્ષનું ગાઈડ લાયસન્સ આપશે.",
+   "facts": [
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "Gujarat Tourism Board Limited",
+     "v_gu": "ગુજરાત પ્રવાસન નિગમ લિમિટેડ"
+    },
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "English Tourist Guide Training Programme",
+     "v_gu": "અંગ્રેજી ટુરિસ્ટ ગાઈડ તાલીમ કાર્યક્રમ"
+    },
+    {
+     "k_en": "Duration of training",
+     "k_gu": "પ્રશિક્ષણ સમયગાળો",
+     "v_en": "14 days",
+     "v_gu": "૧૪ દિવસ"
+    },
+    {
+     "k_en": "Licence validity",
+     "k_gu": "લાયસન્સ માન્યતા",
+     "v_en": "3 years",
+     "v_gu": "૩ વર્ષ"
+    },
+    {
+     "k_en": "Registration",
+     "k_gu": "રજીસ્ટ્રેશન",
+     "v_en": "Online at gujarattourism.com/forms/guide-tourist.html",
+     "v_gu": "https://www.gujarattourism.com/forms/guide-tourist.html"
+    }
+   ],
+   "points_en": [
+    "Candidates must pass a spoken English test.",
+    "Successful trainees receive a government‑issued guide licence.",
+    "If 50+ registrations come from one district, local training may be arranged."
+   ],
+   "points_gu": [
+    "ઉમેદવારોને સ્પોકન ઈંગ્લિશ પરીક્ષા પાસ કરવી પડશે.",
+    "સફળતા પછી સરકારનું ગાઈડ લાયસન્સ મળે છે.",
+    "એક જિલ્લામાં ૫૦થી વધુ રજીસ્ટ્રેશન હોય તો સ્થાનિક તાલીમ વિચારાશે."
+   ],
+   "context_en": "Gujarat Tourism Board Limited is a state agency that promotes tourism and runs skill programmes.",
+   "context_gu": "ગુજરાત પ્રવાસન નિગમ લિમિટેડ રાજ્યનું પ્રવાસન પ્રોત્સાહન અને કૌશલ્ય કાર્યક્રમો ચલાવતું એજન્સી છે.",
+   "remember_en": "14‑day training → 3‑year guide licence for youth.",
+   "remember_gu": "૧૪‑દિવસની તાલીમ → યુવાનો માટે ૩‑વર્ષનું ગાઈડ લાયસન્સ.",
+   "why_en": "Shows government effort to create self‑employment in tourism.",
+   "why_gu": "પ્રવાસન ક્ષેત્રમાં સ્વરોજગારી માટે સરકારની કોશિશ દર્શાવે છે.",
+   "details_en": "The Gujarat Tourism Board Limited announced an English Tourist Guide Training Programme for youth seeking self‑employment in tourism. The course lasts 14 days and covers major Gujarat tourist spots. After completing the training, participants receive a government‑issued tourist guide licence valid for three years. Applicants must first clear a spoken English test and register online through the board’s website. If more than fifty candidates register from a single district, the board may consider conducting the training at the district level.",
+   "details_gu": "ગુજરાત પ્રવાસન નિગમ લિમિટેડ યુવાનો માટે અંગ્રેજી ટુરિસ્ટ ગાઈડ તાલીમ કાર્યક્રમ શરૂ કરે છે. તાલીમ ૧૪ દિવસની છે અને ગુજરાતનાં મુખ્ય પ્રવાસન સ્થળો વિશે જાણકારી આપે છે. સફળતા પછી સરકારનું ટુરિસ્ટ ગાઈડ લાયસન્સ મળે છે, જેની માન્યતા ત્રણ વર્ષ સુધી રહે છે. ઉમેદવારોને પહેલા સ્પોકન ઈંગ્લિશ પરીક્ષા પાસ કરવી અને નિગમની વેબસાઈટ પર ઓનલાઈન રજીસ્ટર કરવું પડશે. જો કોઈ એક જિલ્લાથી ૫૦થી વધુ રજીસ્ટ્રેશન થાય તો તે જિલ્લામાં તાલીમનું આયોજન વિચારવામાં આવશે.",
+   "mcq": {
+    "q_en": "What is the validity period of the guide licence awarded after the Gujarat tourism training?",
+    "q_gu": "ગુજરાત પ્રવાસન તાલીમ પૂર્ણ કર્યા પછી મળતા ગાઈડ લાયસન્સની માન્યતા કેટલા વર્ષની છે?",
+    "o_en": [
+     "1 year",
+     "2 years",
+     "3 years",
+     "5 years"
+    ],
+    "o_gu": [
+     "૧ વર્ષ",
+     "૨ વર્ષ",
+     "૩ વર્ષ",
+     "૫ વર્ષ"
+    ],
+    "a": 2,
+    "e_en": "The licence is valid for three years.",
+    "e_gu": "લાયસન્સની માન્યતા ત્રણ વર્ષ છે."
+   },
+   "id": "ca-gujarat-launches-14-day-english-tour-guide-training-for-yout",
+   "source": "https://www.gujaratijagran.com/gujarat/gandhinagar/golden-opportunity-for-gujarat-youth-14-day-tour-guide-training-registration-details-1983222",
+   "exam": {
+    "score": 7,
+    "why": "tour guide licence scheme for youth"
+   },
+   "sources": [
+    {
+     "name": "Google News (ગુજરાતી)",
+     "url": "https://www.gujaratijagran.com/gujarat/gandhinagar/golden-opportunity-for-gujarat-youth-14-day-tour-guide-training-registration-details-1983222"
+    }
+   ],
+   "by": "groq"
+  },
+  {
    "category": "gujarat",
    "title_en": "Gujarat CM releases Yojana Siddhi on Sanskrit achievements",
    "title_gu": "ગુજરાત મુખ્યમંત્રીએ યોજના સિદ્ધિ પ્રકાશિત કરી",
