@@ -166,6 +166,95 @@
    "by": "groq"
   },
   {
+   "category": "gujarat",
+   "title_en": "Gujarat raises revenue talati special allowance to Rs 3,000",
+   "title_gu": "ગુજરાતમાં મહેસુલી તલાટીનું ખાસ ભથ્થું રૂ. 3,000 સુધી વધાર્યું",
+   "summary_en": "From 1 January 2027, revenue talatis will receive a special allowance of Rs 3,000 per month, up from Rs 900.",
+   "summary_gu": "૧ જાન્યુઆરી 2027થી મહેસુલી તલાટીઓને મહિને રૂ. 3,000નું ખાસ ભથ્થું મળશે, જે રૂ. 900થી વધેલું છે.",
+   "facts": [
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "Special allowance increased to Rs 3,000 per month",
+     "v_gu": "ખાસ ભથ્થું મહિને રૂ. 3,000 સુધી વધારેલું"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "Effective from 1 January 2027",
+     "v_gu": "૧ જાન્યુઆરી 2027થી લાગુ"
+    },
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "Revenue talatis of Gujarat",
+     "v_gu": "ગુજરાતના મહેસુલી તલાટી"
+    },
+    {
+     "k_en": "Amount increase",
+     "k_gu": "રકમ",
+     "v_en": "Increase of Rs 2,100",
+     "v_gu": "રૂ. 2,100નો વધારો"
+    },
+    {
+     "k_en": "Pension",
+     "k_gu": "પેન્શન",
+     "v_en": "Allowance not counted for pension calculation",
+     "v_gu": "પેન્શન ગણતરીમાં આ ભથ્થું સામેલ નહીં"
+    }
+   ],
+   "points_en": [
+    "The increase addresses long‑standing demand of talatis.",
+    "It is a direct cash benefit, not part of basic salary.",
+    "The decision was announced through an official government circular."
+   ],
+   "points_gu": [
+    "વધારો તલાટીઓની લાંબા સમયની માંગને પહોંચી વળે છે.",
+    "આ સીધી નગદ સહાય છે, મૂળ પગારમાં સામેલ નથી.",
+    "સરકારની સત્તાવાર પરિપત્ર દ્વારા નિર્ણય જાહેર થયો."
+   ],
+   "context_en": "Revenue talatis are clerical officers who handle land revenue and records in Gujarat.",
+   "context_gu": "મહેસુલી તલાટી એ એવા કળા અધિકારી છે, જે ગુજરાતમાં જમીન કર અને રેકોર્ડનું સંચાલન કરે છે.",
+   "remember_en": "Rs 3,000 allowance starts 1 Jan 2027, not counted for pension.",
+   "remember_gu": "રૂ. 3,000નું ભથ્થું ૧ જાન્યુઆરી 2027થી, પેન્શનમાં ગણતરી નહીં.",
+   "why_en": "Exam may ask about recent salary revisions for Gujarat officials.",
+   "why_gu": "પરીક્ષામાં ગુજરાત અધિકારીઓની તાજેતરની પગાર સુધારાઓ વિશે પ્રશ્નો હોઈ શકે.",
+   "details_en": "The Gujarat government issued a circular raising the special allowance for revenue talatis from Rs 900 to Rs 3,000 per month. The increase of Rs 2,100 will take effect from 1 January 2027. The allowance is a direct cash benefit and will not be included in pension calculations. The move responds to the workload of the revenue department and long‑standing employee demands, and has been welcomed by the staff.",
+   "details_gu": "ગુજરાત સરકારએ પરિપત્ર દ્વારા મહેસુલી તલાટીઓનું ખાસ ભથ્થું રૂ. 900થી રૂ. 3,000 પ્રતિ મહિના સુધી વધાર્યું. રૂ. 2,100નો વધારો ૧ જાન્યુઆરી 2027થી લાગુ પડશે. આ ભથ્થું સીધી નગદ સહાય છે અને પેન્શન ગણતરીમાં સામેલ નહીં થાય. વિભાગની કામની ભાર અને કર્મચારીઓની લાંબા સમયની માંગને ધ્યાનમાં રાખીને આ નિર્ણય લેવાયો, અને સ્ટાફે તેને સ્વીકાર્યો છે.",
+   "mcq": {
+    "q_en": "From which date will Gujarat revenue talatis receive a Rs 3,000 special allowance?",
+    "q_gu": "ગુજરાતના મહેસુલી તલાટીઓને રૂ. 3,000નું ખાસ ભથ્થું કયા તારીખથી મળશે?",
+    "o_en": [
+     "1 January 2026",
+     "1 January 2027",
+     "1 April 2027",
+     "1 April 2026"
+    ],
+    "o_gu": [
+     "૧ જાન્યુઆરી ૨૦૨૬",
+     "૧ જાન્યુઆરી ૨૦૨૭",
+     "૧ એપ્રિલ ૨૦૨૭",
+     "૧ એપ્રિલ ૨૦૨૬"
+    ],
+    "a": 1,
+    "e_en": "The circular states the increase is effective from 1 January 2027.",
+    "e_gu": "પરિપત્રમાં ૧ જાન્યુઆરી ૨૦૨૭થી વધારો લાગુ થશે એવું જણાવાયું છે."
+   },
+   "id": "ca-gujarat-raises-revenue-talati-special-allowance-to-rs-3-000",
+   "source": "https://sandesh.com/gujarat/news/gandhinagar/gujarat-govt-hikes-revenue-talati-special-allowance-from-rs-900-to-rs-3-000",
+   "exam": {
+    "score": 8,
+    "why": "Talati allowance hike, directly exam‑relevant"
+   },
+   "sources": [
+    {
+     "name": "Google News (ગુજરાતી)",
+     "url": "https://sandesh.com/gujarat/news/gandhinagar/gujarat-govt-hikes-revenue-talati-special-allowance-from-rs-900-to-rs-3-000"
+    }
+   ],
+   "by": "groq"
+  },
+  {
    "category": "schemes",
    "title_en": "Gujarat launches Anubandham portal to link jobseekers and employers",
    "title_gu": "ગુજરાતે અનુબંધમ પોર્ટલ શરૂ કર્યું, નોકરી શોધનાર અને નોકરીદાતાઓને જોડવા માટે",
@@ -345,6 +434,95 @@
     {
      "name": "PIB, Government of India",
      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352038"
+    }
+   ],
+   "by": "groq"
+  },
+  {
+   "category": "national",
+   "title_en": "Chennai ranks third in road accidents among Indian million‑plus cities in 2025",
+   "title_gu": "ચેન્નાઈ 2025માં મિલિયન‑પ્લસ શહેરોમાં ત્રીજા ક્રમે રોડ અકસ્માતમાં",
+   "summary_en": "The Ministry of Road Transport and Highways report shows Chennai moved to third place for road accidents in 2025, with over 4,000 crashes and about 500 deaths.",
+   "summary_gu": "મંત્રાલયની રિપોર્ટ મુજબ 2025માં ચેન્નાઈ રોડ અકસ્માતમાં ત્રીજા ક્રમે છે, 4,000થી વધુ અકસ્માતો અને અંદાજે 500 મૃત્યુ.",
+   "facts": [
+    {
+     "k_en": "City",
+     "k_gu": "શહેર",
+     "v_en": "Chennai",
+     "v_gu": "ચેન્નાઈ"
+    },
+    {
+     "k_en": "Rank (accidents)",
+     "k_gu": "ક્રમ (અકસ્માત)",
+     "v_en": "**3rd** among million‑plus cities",
+     "v_gu": "**ત્રીજો** મિલિયન‑પ્લસ શહેરોમાં"
+    },
+    {
+     "k_en": "Accidents recorded",
+     "k_gu": "અકસ્માતની સંખ્યા",
+     "v_en": "**4,116** in 2025",
+     "v_gu": "**4,116** 2025માં"
+    },
+    {
+     "k_en": "Deaths",
+     "k_gu": "મૃત્યુઓ",
+     "v_en": "**503** deaths in 2025",
+     "v_gu": "**503** મૃત્યુ 2025માં"
+    },
+    {
+     "k_en": "Main violation",
+     "k_gu": "મુખ્ય ઉલ્લંઘન",
+     "v_en": "Over‑speeding",
+     "v_gu": "ઓવર‑સ્પીડિંગ"
+    }
+   ],
+   "points_en": [
+    "Accidents rose by 354 from 2024.",
+    "Deaths fell by 39 compared with 2024.",
+    "Most accidents occurred between 18:00‑21:00 hrs."
+   ],
+   "points_gu": [
+    "2024ની તુલનામાં 354 વધુ અકસ્માત.",
+    "મૃત્યુઓ 39 ઘટી 2024ની તુલનામાં.",
+    "સૌથી વધુ અકસ્માત 18:00‑21:00 વચ્ચે."
+   ],
+   "context_en": "The Ministry of Road Transport and Highways (MoRTH) publishes an annual ‘Road Accidents in India’ report using police data from all million‑plus Indian cities.",
+   "context_gu": "મંત્રાલય ઓફ રોડ ટ્રાન્સપોર્ટ એન્ડ હાઈવે (MoRTH) તમામ મિલિયન‑પ્લસ શહેરોના પોલીસ ડેટા પરથી ‘Road Accidents in India’ વાર્ષિક રિપોર્ટ પ્રકાશિત કરે છે.",
+   "remember_en": "Chennai 2025: 3rd rank, 4,116 accidents, 503 deaths.",
+   "remember_gu": "ચેન્નાઈ 2025: ત્રીજો ક્રમ, 4,116 અકસ્માત, 503 મૃત્યુ.",
+   "why_en": "Exam may ask city rankings, accident numbers and safety trends.",
+   "why_gu": "પરીક્ષામાં શહેરનું ક્રમ, અકસ્માતની સંખ્યા અને સુરક્ષા ટ્રેન્ડ પૂછાય શકે.",
+   "details_en": "A Ministry of Road Transport and Highways report for the calendar year 2025 placed Chennai at **third** among Indian cities with populations of one million or more for road accidents. The city recorded **4,116** accidents, an increase of 354 from the previous year, while deaths fell to **503**, a reduction of 39 compared with 2024. Over‑speeding was identified as the leading traffic violation linked to accidents, deaths and injuries. Most crashes happened in the evening slot of 18:00‑21:00, and the highest number of deaths occurred in May. The data are collected from state police departments and compiled by the Transport Research Wing of MoRTH.",
+   "details_gu": "મંત્રાલય ઓફ રોડ ટ્રાન્સપોર્ટ એન્ડ હાઈવેની 2025ની રિપોર્ટમાં ચેન્નાઈને મિલિયન‑પ્લસ જનસંખ્યાવાળા ભારતીય શહેરોમાં રોડ અકસ્માત માટે **ત્રીજો** ક્રમ આપવામાં આવ્યો છે. શહેરમાં **4,116** અકસ્માત નોંધાયા, જે前年ની તુલનામાં 354 વધારે છે, જ્યારે મૃત્યુ **503** સુધી ઘટી, 2024ની તુલનામાં 39 ઓછા. ઓવર‑સ્પીડિંગને મુખ્ય ટ્રાફિક ઉલ્લંઘન તરીકે ઓળખવામાં આવ્યું છે. સૌથી વધુ અકસ્માતો સાંજના 18:00‑21:00 વચ્ચે થયા, અને સૌથી વધુ મૃત્યુ મે મહિનામાં નોંધાયા. આ ડેટા રાજ્ય પોલીસ વિભાગો દ્વારા એકત્રિત કરીને MoRTHની ટ્રાન્સપોર્ટ રિસર્ચ વિંગ દ્વારા તૈયાર કરવામાં આવે છે.",
+   "mcq": {
+    "q_en": "In 2025, what was Chennai's rank among Indian million‑plus cities for road accidents?",
+    "q_gu": "2025માં ચેન્નાઈનું ભારતીય મિલિયન‑પ્લસ શહેરોમાં રોડ અકસ્માત માટેનું ક્રમ શું હતું?",
+    "o_en": [
+     "1st",
+     "2nd",
+     "**3rd**",
+     "4th"
+    ],
+    "o_gu": [
+     "1મો",
+     "2મો",
+     "**ત્રીજો**",
+     "4મો"
+    ],
+    "a": 2,
+    "e_en": "The MoRTH report lists Chennai at third place.",
+    "e_gu": "MoRTHની રિપોર્ટમાં ચેન્નાઈ ત્રીજા ક્રમે છે."
+   },
+   "id": "ca-chennai-ranks-third-in-road-accidents-among-indian-million-p",
+   "source": "https://www.thehindu.com/news/cities/chennai/chennai-records-third-highest-number-of-road-accidents-in-india/article71835499.ece",
+   "exam": {
+    "score": 7,
+    "why": "road‑accident ranking, national index"
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/cities/chennai/chennai-records-third-highest-number-of-road-accidents-in-india/article71835499.ece"
     }
    ],
    "by": "groq"
