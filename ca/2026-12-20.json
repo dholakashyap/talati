@@ -2,6 +2,354 @@
  "date": "2026-12-20",
  "items": [
   {
+   "category": "environment",
+   "title_en": "ReNew Power signs Rs 13,000 crore MoU for 2 GW Gujarat renewables",
+   "title_gu": "રીન્યુ પાવરે 13,000 કરોડનું MoU કરીને 2 GW ગૂજરાત નવિનીકરણ",
+   "summary_en": "ReNew Power and the Gujarat government signed a memorandum of understanding worth Rs 13,000 crore to develop 2 GW of renewable energy projects in the state.",
+   "summary_gu": "રીન્યુ પાવર અને ગૂજરાત સરકારએ 13,000 કરોડ રૂપિયાનો MoU કરીને રાજ્યમાં 2 GW નવિનીકરણીય ઊર્જા પ્રોજેક્ટ્સ શરૂ કરવા સહમતી આપી.",
+   "facts": [
+    {
+     "k_en": "Company",
+     "k_gu": "કંપની",
+     "v_en": "ReNew Power",
+     "v_gu": "રીન્યુ પાવર"
+    },
+    {
+     "k_en": "Partner",
+     "k_gu": "ભાગીદાર",
+     "v_en": "Gujarat government",
+     "v_gu": "ગૂજરાત સરકાર"
+    },
+    {
+     "k_en": "MoU value",
+     "k_gu": "MoU મૂલ્ય",
+     "v_en": "Rs 13,000 crore",
+     "v_gu": "₹13,000 કરોડ"
+    },
+    {
+     "k_en": "Capacity",
+     "k_gu": "ક્ષમતા",
+     "v_en": "2 GW renewable projects",
+     "v_gu": "2 GW નવિનીકરણીય પ્રોજેક્ટ્સ"
+    }
+   ],
+   "points_en": [],
+   "points_gu": [],
+   "context_en": "ReNew Power is an Indian renewable energy company; Gujarat is a western Indian state.",
+   "context_gu": "રીન્યુ પાવર ભારતીય નવિનીકરણીય ઊર્જા કંપની છે; ગૂજરાત પશ્ચિમ ભારતનું રાજ્ય છે.",
+   "remember_en": "Rs 13,000 crore MoU for 2 GW in Gujarat.",
+   "remember_gu": "13,000 કરોડનું MoU ગૂજરાતમાં 2 GW માટે.",
+   "why_en": "Shows large‑scale renewable investment in Gujarat, important for energy exams.",
+   "why_gu": "ગૂજરાતમાં મોટા નવિનીકરણીય રોકાણ દર્શાવે છે, ઊર્જા પરીક્ષાઓ માટે મહત્વપૂર્ણ.",
+   "details_en": "",
+   "details_gu": "",
+   "mcq": {
+    "q_en": "What is the total capacity of renewable projects covered by the MoU signed between ReNew Power and the Gujarat government?",
+    "q_gu": "રીન્યુ પાવર અને ગૂજરાત સરકાર વચ્ચે સહી થયેલ MoU દ્વારા કયા કુલ ક્ષમતા નવિનીકરણીય પ્રોજેક્ટ્સ આવરી લેવામાં આવ્યા છે?",
+    "o_en": [
+     "1 GW",
+     "2 GW",
+     "3 GW",
+     "5 GW"
+    ],
+    "o_gu": [
+     "1 GW",
+     "2 GW",
+     "3 GW",
+     "5 GW"
+    ],
+    "a": 1,
+    "e_en": "The MoU covers 2 GW of projects.",
+    "e_gu": "MoU 2 GW પ્રોજેક્ટ્સને આવરી લે છે."
+   },
+   "id": "ca-renew-power-signs-rs-13-000-crore-mou-for-2-gw-gujarat-renew",
+   "source": "https://technosports.co.in/renew-13000-crore-gujarat-2-gw-renewable-mou/",
+   "exam": {
+    "score": 8,
+    "why": "Rs 13,000 cr MoU for 2 GW renewable projects"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://technosports.co.in/renew-13000-crore-gujarat-2-gw-renewable-mou/"
+    }
+   ],
+   "by": "groq"
+  },
+  {
+   "category": "schemes",
+   "title_en": "PM Surya Ghar Yojana subsidy reaches 3 lakh families in Gujarat",
+   "title_gu": "પી.એમ. સૂર્ય ઘર યોજના સબસિડી ગુજરાતમાં ૩ લાખ પરિવારો સુધી પહોંચી",
+   "summary_en": "Gujarat’s extra ₹1,000 crore subsidy under PM Surya Ghar Yojana now benefits over 3 lakh families, cutting solar panel costs sharply.",
+   "summary_gu": "ગુજરાતમાં પી.એમ. સૂર્ય ઘર યોજના હેઠળની વધારાની રૂ.૧૦૦૦ કરોડની સબસિડી ૩ લાખથી વધુ પરિવારોને લાભ આપે છે, સોલાર પેનલની કિંમતમાં ભારે ઘટાડો કરે છે.",
+   "facts": [
+    {
+     "k_en": "Scheme",
+     "k_gu": "યોજનાનું નામ",
+     "v_en": "PM Surya Ghar Yojana",
+     "v_gu": "પી.એમ. સૂર્ય ઘર યોજના"
+    },
+    {
+     "k_en": "State subsidy",
+     "k_gu": "રાજ્ય સબસિડી",
+     "v_en": "₹1,000 crore",
+     "v_gu": "રૂ.૧૦૦૦ કરોડ"
+    },
+    {
+     "k_en": "Beneficiary families",
+     "k_gu": "લાભાર્થી પરિવારો",
+     "v_en": "over 3 lakh",
+     "v_gu": "૩ લાખથી વધુ"
+    },
+    {
+     "k_en": "Houses linked",
+     "k_gu": "જોડાયેલ ઘરો",
+     "v_en": "8.5 lakh",
+     "v_gu": "૮.૫ લાખ"
+    },
+    {
+     "k_en": "Subsidy per house",
+     "k_gu": "પ્રતિ ઘર સબસિડી",
+     "v_en": "₹78,000 direct to bank",
+     "v_gu": "રૂ.૭૮,૦૦૦ સીધી બેંકમાં"
+    }
+   ],
+   "points_en": [
+    "1 kW panel price fell from ₹21,600 to ₹5,400 for general category.",
+    "SC/ST families pay only ₹2,700 for the same panel.",
+    "Monthly electricity bill can drop by ₹2,000‑₹2,500."
+   ],
+   "points_gu": [
+    "૧ કિલોવોટ પેનલની કિંમત સામાન્ય વર્ગ માટે રૂ.૨૧,૬૦૦ થી રૂ.૫,૪૦૦ થઈ.",
+    "એસ.સી./એસ.ટી. વર્ગ માટે માત્ર રૂ.૨,૭૦૦.",
+    "માસિક વીજ બિલમાં રૂ.૨૦૦૦‑૨૫૦૦ બચત."
+   ],
+   "context_en": "PM Surya Ghar Yojana is a central government scheme to promote rooftop solar in India, launched in 2022.",
+   "context_gu": "પી.એમ. સૂર્ય ઘર યોજના ભારત સરકારની છતની સોલાર પ્રોત્સાહન યોજના છે, ૨૦૨૨માં શરૂ થઈ.",
+   "remember_en": "Gujarat’s extra ₹1,000 crore subsidy boosts solar adoption.",
+   "remember_gu": "ગુજરાતની વધારાની રૂ.૧૦૦૦ કરોડની સબસિડી સોલાર અપનાવને તેજ કરે છે.",
+   "why_en": "Exam may ask about subsidy amount, beneficiaries and cost reduction.",
+   "why_gu": "પરીક્ષામાં સબસિડીની રકમ, લાભાર્થી અને કિંમત ઘટાડો પૂછાઈ શકે.",
+   "details_en": "The Gujarat government added a ₹1,000 crore subsidy to the central PM Surya Ghar Yojana. Over 3 lakh families have received the direct benefit, and more than 8.5 lakh houses are now linked to the scheme. The extra aid reduced the cost of a 1 kW solar panel from ₹21,600 to ₹5,400 for general households and to ₹2,700 for SC/ST families. Each eligible house gets a direct bank transfer of ₹78,000, enabling monthly electricity savings of ₹2,000‑₹2,500 and often eliminating the bill for medium‑usage homes.",
+   "details_gu": "ગુજરાત સરકારે પી.એમ. સૂર્ય ઘર યોજનામાં રૂ.૧૦૦૦ કરોડની વધારાની સબસિડી ઉમેરેલી છે. ૩ લાખથી વધુ પરિવારોને સીધી સહાય મળી છે, અને ૮.૫ લાખથી વધુ ઘરો આ યોજનાથી જોડાઈ ગયા છે. આ સહાયથી ૧ કિલોવોટ સોલાર પેનલની કિંમત સામાન્ય પરિવારો માટે રૂ.૨૧,૬૦૦ થી રૂ.૫,૪૦૦ અને એસ.સી./એસ.ટી. માટે રૂ.૨,૭૦૦ થઈ. દરેક લાયક ઘરને રૂ.૭૮,૦૦૦ સીધી બેંકમાં મળે છે, જે માસિક વીજ બિલમાં રૂ.૨૦૦૦‑૨૫૦૦ બચત કરે છે અને મધ્યમ વપરાશવાળા ઘરોમાં બિલ શૂન્ય થઈ જાય છે.",
+   "mcq": {
+    "q_en": "How much extra subsidy did Gujarat add to the PM Surya Ghar Yojana?",
+    "q_gu": "ગુજરાતે પી.એમ. સૂર્ય ઘર યોજનામાં કેટલો વધારાનો સબસિડી ઉમેર્યો?",
+    "o_en": [
+     "₹500 crore",
+     "₹1,000 crore",
+     "₹1,500 crore",
+     "₹2,000 crore"
+    ],
+    "o_gu": [
+     "રૂ.૫૦૦ કરોડ",
+     "રૂ.૧૦૦૦ કરોડ",
+     "રૂ.૧૫૦૦ કરોડ",
+     "રૂ.૨૦૦૦ કરોડ"
+    ],
+    "a": 1,
+    "e_en": "The state added a ₹1,000 crore subsidy.",
+    "e_gu": "રાજ્યએ રૂ.૧૦૦૦ કરોડની સબસિડી ઉમેરેલી."
+   },
+   "id": "ca-pm-surya-ghar-yojana-subsidy-reaches-3-lakh-families-in-guja",
+   "source": "https://gujarati.connectgujarat.com/vadodara-under-the-pm-surya-ghar-yojana-the-gujarat-government-has-provided-a-subsidy-gift-of-rs-1000-crore-with-over-3-lakh-families-receiving-direct-benefits/",
+   "exam": {
+    "score": 8,
+    "why": "PM Surya Ghar Rs 1000 cr subsidy benefits 3 L families"
+   },
+   "sources": [
+    {
+     "name": "Google News (ગુજરાતી)",
+     "url": "https://gujarati.connectgujarat.com/vadodara-under-the-pm-surya-ghar-yojana-the-gujarat-government-has-provided-a-subsidy-gift-of-rs-1000-crore-with-over-3-lakh-families-receiving-direct-benefits/"
+    }
+   ],
+   "by": "groq"
+  },
+  {
+   "category": "schemes",
+   "title_en": "Gujarat launches Anubandham portal to link jobseekers and employers",
+   "title_gu": "ગુજરાતે અનુબંધમ પોર્ટલ શરૂ કર્યું, નોકરી શોધનાર અને નોકરીદાતાઓને જોડવા માટે",
+   "summary_en": "The Gujarat government started the Anubandham portal on 6 August 2021 to help jobseekers find vacancies and employers find suitable candidates.",
+   "summary_gu": "ગુજરાત સરકારએ 6 ઑગસ્ટ 2021ને અનુબંધમ પોર્ટલ શરૂ કર્યું, જેથી નોકરી શોધનાર અને નોકરીદાતા બંનેને સહેલાઈથી જોડાઈ શકે.",
+   "facts": [
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "Anubandham employment portal",
+     "v_gu": "અનુબંધમ રોજગાર પોર્ટલ"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "6 August 2021",
+     "v_gu": "6 ઑગસ્ટ 2021"
+    },
+    {
+     "k_en": "Who launched",
+     "k_gu": "કોણે શરૂ કર્યું",
+     "v_en": "Chief Minister Vijay Rupani",
+     "v_gu": "મુખ્યમંત્રી વિજય રૂપાણી"
+    },
+    {
+     "k_en": "Managing body",
+     "k_gu": "મંત્રાલય/વિભાગ",
+     "v_en": "Directorate of Employment and Training, Labour, Skill Development and Employment Department",
+     "v_gu": "ડિરેક્ટોરેટ ઓફ એમ્પ્લોયમેન્ટ એન્ડ ટ્રેનિંગ, શ્રમ, કૌશલ વિકાસ અને રોજગારી વિભાગ"
+    },
+    {
+     "k_en": "Registered candidates (as of 20 Jan 2026)",
+     "k_gu": "રજિસ્ટર્ડ ઉમેદવારો (20 જાન્યુઆરી 2026 સુધી)",
+     "v_en": "4,86,723",
+     "v_gu": "4,86,723"
+    },
+    {
+     "k_en": "Registered employers (as of 20 Jan 2026)",
+     "k_gu": "રજિસ્ટર્ડ નોકરીદાતાઓ (20 જાન્યુઆરી 2026 સુધી)",
+     "v_en": "54,157",
+     "v_gu": "54,157"
+    }
+   ],
+   "points_en": [
+    "Portal offers website and mobile app for free registration.",
+    "Jobseekers can upload education, skills and experience details.",
+    "Employers can post vacancies and shortlist candidates online."
+   ],
+   "points_gu": [
+    "પોર્ટલ વેબસાઇટ અને મોબાઇલ એપ દ્વારા મફત નોંધણી આપે છે.",
+    "નૌકરી શોધનાર પોતાની શિક્ષણ, કૌશલ અને અનુભવની માહિતી અપલોડ કરી શકે છે.",
+    "નૌકરીદાતાઓ ખાલી જગ્યાઓ પોસ્ટ કરી અને ઉમેદવારોને શોર્ટલિસ્ટ કરી શકે છે."
+   ],
+   "context_en": "Anubandham is part of Gujarat’s Labour, Skill Development and Employment Department, launched to digitise recruitment.",
+   "context_gu": "અનુબંધમ ગુજરાતના શ્રમ, કૌશલ વિકાસ અને રોજગારી વિભાગનું ડિજિટલ ભરતી પ્રોજેક્ટ છે.",
+   "remember_en": "Anubandham portal launched 6 Aug 2021 by CM Vijay Rupani.",
+   "remember_gu": "અનુબંધમ પોર્ટલ 6 ઑગસ્ટ 2021ને મુખ્યમંત્રી વિજય રૂપાણીએ શરૂ કર્યું.",
+   "why_en": "Shows Gujarat’s move to digital employment services for exam questions.",
+   "why_gu": "પરીક્ષાના પ્રશ્નો માટે ગુજરાતની ડિજિટલ રોજગારી સેવાઓનું ઉદાહરણ.",
+   "details_en": "The Gujarat government introduced the Anubandham portal on 6 August 2021 during a Rojgar Divas event in Surat. Managed by the Directorate of Employment and Training under the Labour, Skill Development and Employment Department, the portal provides a single digital space for jobseekers and employers. Users can register via website or mobile app, upload qualifications, and apply for matching jobs. Employers post vacancies and manage applications online. By 20 January 2026, the portal recorded 4,86,723 jobseekers and 54,157 employers, indicating wide outreach, though usage and placement data are not disclosed.",
+   "details_gu": "ગુજરાત સરકારએ 6 ઑગસ્ટ 2021ને સુરતમાં રોજગાર દિવસ કાર્યક્રમ દરમિયાન અનુબંધમ પોર્ટલ શરૂ કર્યું. શ્રમ, કૌશલ વિકાસ અને રોજગારી વિભાગની ડિરેક્ટોરેટ ઓફ એમ્પ્લોયમેન્ટ એન્ડ ટ્રેનિંગ દ્વારા સંચાલિત, આ પોર્ટલ નોકરી શોધનાર અને નોકરીદાતાઓ માટે એક ડિજિટલ સ્થળ આપે છે. વેબસાઇટ અથવા મોબાઇલ એપ દ્વારા નોંધણી કરી, ઉમેદવારો પોતાની શૈક્ષણિક અને કૌશલ માહિતી અપલોડ કરે છે અને મેળ ખાતી નોકરીઓ માટે અરજી કરે છે. નોકરીદાતાઓ ખાલી જગ્યાઓ પોસ્ટ કરે છે અને અરજી પ્રક્રિયા ઑનલાઇન સંભાળે છે. 20 જાન્યુઆરી 2026 સુધીમાં, પોર્ટલમાં 4,86,723 નોકરી શોધનાર અને 54,157 નોકરીદાતાઓ નોંધાયા, જે વ્યાપક પહોંચ દર્શાવે છે, પરંતુ ઉપયોગ અને નિમણૂકની વિગત ઉપલબ્ધ નથી.",
+   "mcq": {
+    "q_en": "When was Gujarat’s Anubandham portal launched?",
+    "q_gu": "ગુજરાતનું અનુબંધમ પોર્ટલ ક્યારે શરૂ થયું?",
+    "o_en": [
+     "6 August 2020",
+     "6 August 2021",
+     "6 August 2022",
+     "6 August 2023"
+    ],
+    "o_gu": [
+     "6 ઑગસ્ટ 2020",
+     "6 ઑગસ્ટ 2021",
+     "6 ઑગસ્ટ 2022",
+     "6 ઑગસ્ટ 2023"
+    ],
+    "a": 1,
+    "e_en": "The portal was launched on 6 August 2021.",
+    "e_gu": "પોર્ટલ 6 ઑગસ્ટ 2021ને શરૂ થયું હતું."
+   },
+   "id": "ca-gujarat-launches-anubandham-portal-to-link-jobseekers-and-em",
+   "source": "https://www.impriindia.com/insights/policy-update/gujarat-anubandham-portal/",
+   "exam": {
+    "score": 7,
+    "why": "Anubandham portal links jobs and employers"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://www.impriindia.com/insights/policy-update/gujarat-anubandham-portal/"
+    }
+   ],
+   "by": "groq"
+  },
+  {
+   "category": "defence",
+   "title_en": "HTT‑40 ‘Ankur’ trainer joins IAF fleet at Tambaram",
+   "title_gu": "એચટીટી‑40 ‘અંકુર’ ટ્રેનર ભારતીય વાયુસેનામાં તંબરમમાં જોડાયો",
+   "summary_en": "The Indian Air Force added the domestically built HTT‑40 ‘Ankur’ basic trainer at Tambaram Air Force Station on 22 December 2026.",
+   "summary_gu": "ભારતીય વાયુસેનાએ 22 ડિસેમ્બર 2026 ના રોજ તંબરમ એર ફોર્સ સ્ટેશનમાં ઘરેલું બનેલું એચટીટી‑40 ‘અંકુર’ બેઝિક ટ્રેનર ઉમેર્યું.",
+   "facts": [
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "HTT‑40 basic trainer aircraft named ‘Ankur’",
+     "v_gu": "એચટીટી‑40 બેઝિક ટ્રેનર વિમાનો, નામ ‘અંકુર’"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "22 December 2026",
+     "v_gu": "22 ડિસેમ્બર 2026"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "Tambaram Air Force Station, Tamil Nadu",
+     "v_gu": "તંબરમ એર ફોર્સ સ્ટેશન, તામિલ નાડુ"
+    },
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "Air Chief Marshal Ashutosh Dikshit and AOC-in‑C S. Srinivas",
+     "v_gu": "એર ચીફ માર્શલ આશુતોષ દિક્ષિત અને એઓસી‑ઇન‑સી એસ. શ્રીનિવાસ"
+    },
+    {
+     "k_en": "Manufacturer",
+     "k_gu": "નિર્માતા",
+     "v_en": "Hindustan Aeronautics Limited (HAL)",
+     "v_gu": "હિંદુસ્તાન એરોનૉટિક્સ લિમિટેડ (HAL)"
+    }
+   ],
+   "points_en": [
+    "The aircraft has a glass cockpit and modern avionics.",
+    "It will strengthen initial pilot training before jet trainers.",
+    "Its induction shows IAF’s push for self‑reliance."
+   ],
+   "points_gu": [
+    "વિમાને ગ્લાસ કોકપિટ અને આધુનિક એવિઓનિક્સ છે.",
+    "જેટ ટ્રેનર પહેલાં પ્રાથમિક પાઇલોટ તાલીમ મજબૂત કરશે.",
+    "ઇન્ડક્શન સ્વયંસાધન માટે IAFની પ્રતિબદ્ધતા દર્શાવે છે."
+   ],
+   "context_en": "Indian Air Force (IAF) is the aerial warfare branch of the Indian Armed Forces, headquartered in New Delhi.",
+   "context_gu": "ભારતીય વાયુસેના (IAF) ભારતીય સશસ્ત્ર દળોની હવાઈ યુદ્ધ શાખા છે, મુખ્યાલય ન્યૂ દિલ્હી માં છે.",
+   "remember_en": "HTT‑40 ‘Ankur’ entered IAF service on 22 Dec 2026 at Tambaram.",
+   "remember_gu": "એચટીટી‑40 ‘અંકુર’ 22 ડિસેમ્બર 2026 ને તંબરમમાં IAF સેવા માં જોડાયો.",
+   "why_en": "Exam may ask about new trainer aircraft and self‑reliance efforts.",
+   "why_gu": "પરીક્ષામાં નવા ટ્રેનર વિમાનો અને સ્વયંસાધન પ્રયત્નો વિશે પ્રશ્નો આવી શકે.",
+   "details_en": "On 22 December 2026 the Indian Air Force formally inducted the domestically built HTT‑40 basic trainer, named ‘Ankur’, at Tambaram Air Force Station in Tamil Nadu. The ceremony was attended by Air Chief Marshal Ashutosh Dikshit and Air Officer Commanding‑in‑Chief S. Srinivas. Hindustan Aeronautics Limited (HAL) supplied the aircraft, which features a modern glass cockpit and advanced avionics to give trainee pilots better basic training before moving to jet trainers. The induction highlights the IAF’s drive for greater self‑reliance in defence.",
+   "details_gu": "22 ડિસેમ્બર 2026 ના રોજ ભારતીય વાયુસેનાએ તંબરમ એર ફોર્સ સ્ટેશન, તામિલ નાડુમાં ઘરેલું બનેલું એચટીટી‑40 બેઝિક ટ્રેનર, નામ ‘અંકુર’, ઔપચારિક રીતે ઉમેર્યું. સમારંભમાં એર ચીફ માર્શલ આશુતોષ દિક્ષિત અને એઓસી‑ઇન‑સી એસ. શ્રીનિવાસ હાજર રહ્યા. હિંદુસ્તાન એરોનૉટિક્સ લિમિટેડ (HAL) એ વિમાનો પૂરા પાડ્યા, જેમાં ગ્લાસ કોકપિટ અને આધુનિક એવિઓનિક્સ છે, જેથી ટ્રેનિ પાઇલોટો જેટ ટ્રેનર પહેલાં સારી બેઝિક તાલીમ મેળવી શકે. આ ઇંડક્શન IAFની સ્વયંસાધન માટેની પ્રતિબદ્ધતા દર્શાવે છે.",
+   "mcq": {
+    "q_en": "When did the HTT‑40 ‘Ankur’ trainer join the IAF fleet?",
+    "q_gu": "એચટીટી‑40 ‘અંકુર’ ટ્રેનર ક્યારે IAF ના ફ્લીટમાં જોડાયો?",
+    "o_en": [
+     "20 December 2026",
+     "22 December 2026",
+     "24 December 2026",
+     "26 December 2026"
+    ],
+    "o_gu": [
+     "20 ડિસેમ્બર 2026",
+     "22 ડિસેમ્બર 2026",
+     "24 ડિસેમ્બર 2026",
+     "26 ડિસેમ્બર 2026"
+    ],
+    "a": 1,
+    "e_en": "The aircraft was inducted on 22 December 2026.",
+    "e_gu": "વિમાનો 22 ડિસેમ્બર 2026 ને ઇંડક્ટ થયો."
+   },
+   "id": "ca-htt-40-ankur-trainer-joins-iaf-fleet-at-tambaram",
+   "source": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352038",
+   "exam": {
+    "score": 7,
+    "why": "Indigenous HTT‑40 trainer added to IAF fleet"
+   },
+   "sources": [
+    {
+     "name": "PIB, Government of India",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352038"
+    }
+   ],
+   "by": "groq"
+  },
+  {
    "category": "gujarat",
    "title_en": "Gujarat CM releases Yojana Siddhi on Sanskrit achievements",
    "title_gu": "ગુજરાત મુખ્યમંત્રીએ યોજના સિદ્ધિ પ્રકાશિત કરી",
