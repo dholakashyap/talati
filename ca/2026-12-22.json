@@ -1,0 +1,74 @@
+{
+ "date": "2026-12-22",
+ "items": [
+  {
+   "category": "gujarat",
+   "title_en": "Gujarat CM says GIFT City turnover crossed $100 billion",
+   "title_gu": "ગુજરાતી મુખ્યમંત્રીએ ગિફ્ટ સિટીની ટર્નઓવર $૧૦૦ અબજ પાર કરી",
+   "summary_en": "The Gujarat chief minister announced that GIFT City’s annual turnover has exceeded $100 billion.",
+   "summary_gu": "ગુજરાતના મુખ્યમંત્રીએ જણાવ્યું કે ગિફ્ટ સિટીની વાર્ષિક ટર્નઓવર $૧૦૦ અબજથી વધુ થઈ છે.",
+   "facts": [
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "Gujarat chief minister",
+     "v_gu": "ગુજરાત મુખ્યમંત્રીએ"
+    },
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "Turnover crossed $100 billion",
+     "v_gu": "ટર્નઓવર $૧૦૦ અબજ પાર કરી"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "GIFT City, Gujarat",
+     "v_gu": "ગિફ્ટ સિટી, ગુજરાત"
+    }
+   ],
+   "points_en": [],
+   "points_gu": [],
+   "context_en": "GIFT City (Gujarat International Finance Tec-City) is a special economic zone for finance and technology.",
+   "context_gu": "ગિફ્ટ સિટી (ગુજરાત ઇન્ટરનેશનલ ફાઇનાન્સ ટેક-સિટી) નાણાકીય અને ટેકનોલોજી માટેનું વિશેષ આર્થિક ક્ષેત્ર છે.",
+   "remember_en": "GIFT City turnover > $100 billion announced by Gujarat CM.",
+   "remember_gu": "ગિફ્ટ સિટીની ટર્નઓવર $૧૦૦ અબજથી વધુ, ગુજરાત મુખ્યમંત્રીએ જાહેર કરી.",
+   "why_en": "Shows rapid growth of Gujarat’s finance hub, likely exam focus.",
+   "why_gu": "ગુજરાતના નાણાકીય હબની ઝડપી વૃદ્ધિ દર્શાવે છે, પરીક્ષામાં મહત્વનું.",
+   "details_en": "",
+   "details_gu": "",
+   "mcq": {
+    "q_en": "What turnover milestone did GIFT City achieve as announced by the Gujarat chief minister?",
+    "q_gu": "ગુજરાત મુખ્યમંત્રીએ ગિફ્ટ સિટીની કયા ટર્નઓવર માઈલસ્ટોનની જાહેરાત કરી?",
+    "o_en": [
+     "$50 billion",
+     "$75 billion",
+     "$100 billion",
+     "$150 billion"
+    ],
+    "o_gu": [
+     "$૫૦ અબજ",
+     "$૭૫ અબજ",
+     "$૧૦૦ અબજ",
+     "$૧૫૦ અબજ"
+    ],
+    "a": 2,
+    "e_en": "The announcement said turnover crossed $100 billion.",
+    "e_gu": "જાહેરાતમાં ટર્નઓવર $૧૦૦ અબજથી વધુ હોવાનું જણાવાયું."
+   },
+   "id": "ca-gujarat-cm-says-gift-city-turnover-crossed-100-billion",
+   "source": "https://ddnews.gov.in/en/gujarat-cm-highlights-gift-citys-surge-past-100-billion-turnover-mark/",
+   "exam": {
+    "score": 7,
+    "why": "GIFT City $100B turnover, major economic news"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://ddnews.gov.in/en/gujarat-cm-highlights-gift-citys-surge-past-100-billion-turnover-mark/"
+    }
+   ],
+   "by": "groq"
+  }
+ ]
+}
