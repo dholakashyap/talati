@@ -814,6 +814,170 @@
     }
    ],
    "by": "groq"
+  },
+  {
+   "category": "days",
+   "title_en": "World Meditation Day observed by Gujarat Chief Minister",
+   "title_gu": "વિશ્વ ધ્યાન દિવસ પર ગુજરાત મુખ્યમંત્રીનું ધ્યાન",
+   "summary_en": "The Gujarat chief minister meditated and spoke about mental peace on World Meditation Day.",
+   "summary_gu": "ગુજરાત મુખ્યમંત્રી વિશ્વ ધ્યાન દિવસ પર ધ્યાન કરીને માનસિક શાંતિ વિશે વાત કરી.",
+   "facts": [
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "Gujarat chief minister",
+     "v_gu": "ગુજરાત મુખ્યમંત્રી"
+    },
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "practised meditation and gave a message",
+     "v_gu": "ધ્યાન કર્યું અને સંદેશો આપ્યો"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "World Meditation Day",
+     "v_gu": "વિશ્વ ધ્યાન દિવસ"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "Gujarat",
+     "v_gu": "ગુજરાત"
+    }
+   ],
+   "points_en": [],
+   "points_gu": [],
+   "context_en": "",
+   "context_gu": "",
+   "remember_en": "World Meditation Day marks global focus on mental well‑being.",
+   "remember_gu": "વિશ્વ ધ્યાન દિવસ માનસિક સુખાકારી પર વૈશ્વિક ધ્યાન આપે છે.",
+   "why_en": "Exam may ask about observances linked to health and wellness themes.",
+   "why_gu": "પરીક્ષામાં આરોગ્ય‑સુખાકારી સંબંધિત ઉજવણીઓ વિશે પ્રશ્નો હોઈ શકે.",
+   "details_en": "",
+   "details_gu": "",
+   "mcq": {
+    "q_en": "What activity did the Gujarat chief minister perform on World Meditation Day?",
+    "q_gu": "વિશ્વ ધ્યાન દિવસ પર ગુજરાત મુખ્યમંત્રી કયું કાર્ય કર્યું?",
+    "o_en": [
+     "Delivered a speech",
+     "Practised meditation",
+     "Launched a scheme",
+     "Visited a school"
+    ],
+    "o_gu": [
+     "વક્તવ્ય આપ્યું",
+     "ધ્યાન કર્યું",
+     "યોજનાની શરૂઆત કરી",
+     "શાળાની મુલાકાત લીધી"
+    ],
+    "a": 1,
+    "e_en": "The chief minister meditated during the celebration.",
+    "e_gu": "મુખ્યમંત્રી ઉજવણી દરમિયાન ધ્યાન કર્યું."
+   },
+   "id": "ca-world-meditation-day-observed-by-gujarat-chief-minister",
+   "source": "https://www.aninews.in/news/national/general-news/gujarat-cm-practices-meditation-conveys-message-of-mental-peace-inner-awareness-at-world-meditation-day-celebration20261221230413/",
+   "exam": {
+    "score": 6,
+    "why": "World Meditation Day, possible GK question"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://www.aninews.in/news/national/general-news/gujarat-cm-practices-meditation-conveys-message-of-mental-peace-inner-awareness-at-world-meditation-day-celebration20261221230413/"
+    }
+   ],
+   "by": "groq"
+  },
+  {
+   "category": "schemes",
+   "title_en": "Gujarat signs 305 renewable‑energy MoUs creating 5.6 lakh jobs",
+   "title_gu": "ગુજરાતે ૩૦૫ નવિનીકરણ ઊર્જા કરારો સાઇન કર્યા, ૫.૬ લાખ નોકરીઓની શક્યતા",
+   "summary_en": "The Gujarat government signed 305 memorandums of understanding in renewable energy at the Gujarat Green Energy Summit‑2026, projecting 5.6 lakh jobs.",
+   "summary_gu": "ગુજરાત સરકારએ ગૂર્જરાત ગ્રીન એનર્જી સમિટ‑૨૦૨૬માં ૩૦૫ નવિનીકરણ ઊર્જા કરારો સાઇન કર્યા, ૫.૬ લાખ નોકરીઓની શક્યતા દર્શાવી.",
+   "facts": [
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "305 renewable‑energy MoUs",
+     "v_gu": "૩૦૫ નવિનીકરણ ઊર્જા કરારો"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "Gujarat Green Energy Summit‑2026, Gandhinagar",
+     "v_gu": "ગૂર્જરાત ગ્રીન એનર્જી સમિટ‑૨૦૨૬, ગાંધીનગર"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "22 December 2023",
+     "v_gu": "૨૨ ડિસેમ્બર ૨૦૨૩"
+    },
+    {
+     "k_en": "Potential jobs",
+     "k_gu": "સંભવિત નોકરીઓ",
+     "v_en": "5.6 lakh",
+     "v_gu": "૫.૬ લાખ"
+    },
+    {
+     "k_en": "Policy",
+     "k_gu": "પોલિસી",
+     "v_en": "Gujarat Integrated Renewable Energy Policy‑2025",
+     "v_gu": "ગૂર્જરાત ઇન્ટિગ્રેટેડ રિન્યુએબલ એનર્જી પોલિસી‑૨૦૨૫"
+    }
+   ],
+   "points_en": [
+    "The MoUs were signed during the summit’s inauguration.",
+    "Chief Minister Bhupendra Patel highlighted Gujarat’s coastline and solar‑wind potential.",
+    "The state aims to become an energy‑storage hub by 2035."
+   ],
+   "points_gu": [
+    "સમિટની ઉદ્ઘાટન દરમિયાન કરારો સાઇન થયા.",
+    "મુખ्यमंत्री ભુપેન્દ્ર પટેલે રાજ્યની તટરેખા અને સોલાર‑પવન ક્ષમતા પર ભાર મૂક્યો.",
+    "રાજ્ય ૨૦૩૫ સુધી ઊર્જા સંગ્રહ હબ બનવાનું લક્ષ્ય ધરાવે છે."
+   ],
+   "context_en": "Gujarat Integrated Renewable Energy Policy‑2025 promotes clean‑energy production and use in the state.",
+   "context_gu": "ગૂર્જરાત ઇન્ટિગ્રેટેડ રિન્યુએબલ એનર્જી પોલિસી‑૨૦૨૫ રાજ્યમાં સ્વચ્છ ઊર્જા ઉત્પાદન અને ઉપયોગને પ્રોત્સાહિત કરે છે.",
+   "remember_en": "305 MoUs, 5.6 lakh jobs, Gujarat Green Energy Summit‑2026.",
+   "remember_gu": "૩૦૫ કરારો, ૫.૬ લાખ નોકરીઓ, ગૂર્જરાત ગ્રીન એનર્જી સમિટ‑૨૦૨૬.",
+   "why_en": "Exam may ask numbers, policy name and the summit’s role in job creation.",
+   "why_gu": "પરીક્ષામાં આંકડા, પોલિસીનું નામ અને સમિટની નોકરી સર્જન ભૂમિકા પૂછાઈ શકે.",
+   "details_en": "On 22 December 2023, Gujarat signed 305 memorandums of understanding in renewable energy at the Gujarat Green Energy Summit‑2026 in Gandhinagar. Chief Minister Bhupendra Patel said the projects could create about 5.6 lakh jobs. He linked the effort to the state’s Integrated Renewable Energy Policy‑2025 and its coastal, solar and wind advantages. The summit’s theme was “Powering Progress, Energising the Future,” and officials highlighted future focus on green hydrogen, battery storage and pumped hydro to make Gujarat an energy‑storage hub.",
+   "details_gu": "૨૨ ડિસેમ્બર ૨૦૨૩ને, ગાંધીનગરમાં ગૂર્જરાત ગ્રીન એનર્જી સમિટ‑૨૦૨૬ દરમિયાન ગુજરાતે નવિનીકરણ ઊર્જામાં ૩૦૫ કરારો સાઇન કર્યા. મુખ્યમંત્રી ભુપેન્દ્ર પટેલે કહ્યું કે આ પ્રોજેક્ટ્સથી આશરે ૫.૬ લાખ નોકરીઓ સર્જાઈ શકે છે. તેઓએ રાજ્યની ઇન્ટિગ્રેટેડ રિન્યુએબલ એનર્જી પોલિસી‑૨૦૨૫ અને તટરેખા, સોલાર‑પવન ક્ષમતા પર ભાર મૂક્યો. સમિટનું થીમ “પાવરિંગ પ્રોગ્રેસ, એનર્જાઇઝિંગ ધ ફ્યુચર” હતું, અને ભવિષ્યમાં ગ્રીન હાઇડ્રોજન, બેટરી સ્ટોરેજ અને પમ્પ્ડ હાઇડ્રો પર ધ્યાન આપીને ઊર્જા સંગ્રહ હબ બનવાનો ઉદ્દેશ છે.",
+   "mcq": {
+    "q_en": "How many renewable‑energy MoUs did Gujarat sign at the Gujarat Green Energy Summit‑2026?",
+    "q_gu": "ગૂર્જરાત ગ્રીન એનર્જી સમિટ‑૨૦૨૬માં ગુજરાતે કેટલા નવિનીકરણ ઊર્જા કરારો સાઇન કર્યા?",
+    "o_en": [
+     "250",
+     "305",
+     "350",
+     "400"
+    ],
+    "o_gu": [
+     "૨૫૦",
+     "૩૦૫",
+     "૩૫૦",
+     "૪૦૦"
+    ],
+    "a": 1,
+    "e_en": "The reports state Gujarat signed 305 MoUs.",
+    "e_gu": "રિપોર્ટમાં જણાવાયું છે કે ગુજરાતે ૩૦૫ કરારો સાઇન કર્યા."
+   },
+   "id": "ca-gujarat-signs-305-renewable-energy-mous-creating-5-6-lakh-jo",
+   "source": "https://www.socialnews.xyz/2026/12/22/gujarat-signs-305-renewable-energy-mous-projects-5-60-lakh-potential-jobs/",
+   "exam": {
+    "score": 6,
+    "why": "Renewable MoUs, large job potential"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://www.socialnews.xyz/2026/12/22/gujarat-signs-305-renewable-energy-mous-projects-5-60-lakh-potential-jobs/"
+    }
+   ],
+   "by": "groq"
   }
  ]
 }
