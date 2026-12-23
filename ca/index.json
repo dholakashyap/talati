@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-22T21:39",
+ "updated": "2026-12-23T06:54",
  "source": "Official releases (PIB) and news reports; summaries written for exam revision",
  "days": [
+  {
+   "date": "2026-12-23",
+   "n": 4
+  },
   {
    "date": "2026-12-22",
    "n": 12
@@ -237,16 +241,12 @@
   {
    "date": "2026-10-25",
    "n": 15
-  },
-  {
-   "date": "2026-10-24",
-   "n": 4
   }
  ],
  "months": [
   {
    "month": "2026-12",
-   "n": 212
+   "n": 216
   },
   {
    "month": "2026-11",
