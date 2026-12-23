@@ -275,6 +275,81 @@
    "by": "groq"
   },
   {
+   "category": "international",
+   "title_en": "Mansukh Mandaviya to Open BRICS Indigenous Sports Games in Ahmedabad",
+   "title_gu": "મંસુખ મંડવિયા દ્વારા અમદાવાદમાં BRICS પરંપરાગત ક્રીડા ગેમ્સનું ઉદ્ઘાટન",
+   "summary_en": "Union Health Minister Mansukh Mandaviya will inaugurate the BRICS Traditional and Indigenous Sports Games in Ahmedabad on October 12.",
+   "summary_gu": "કેન્દ્રિય આરોગ્ય મંત્રી મંસુખ મંડવિયા 12 ઓક્ટોબરે અમદાવાદમાં BRICS પરંપરાગત અને સ્વદેશી ક્રીડા ગેમ્સનું ઉદ્ઘાટન કરશે.",
+   "facts": [
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "**Mansukh Mandaviya** (Union Health Minister)",
+     "v_gu": "**મંસુખ મંડવિયા** (કેન્દ્રિય આરોગ્ય મંત્રી)"
+    },
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "Inaugurate **BRICS Traditional and Indigenous Sports Games**",
+     "v_gu": "**BRICS પરંપરાગત અને સ્વદેશી ક્રીડા ગેમ્સ**નું ઉદ્ઘાટન"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "**Ahmedabad**, Gujarat",
+     "v_gu": "**અમદાવાદ**, ગુજરાત"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "**October 12**",
+     "v_gu": "**12 ઓક્ટોબર**"
+    }
+   ],
+   "points_en": [],
+   "points_gu": [],
+   "context_en": "BRICS is a grouping of Brazil, Russia, India, China and South Africa.",
+   "context_gu": "BRICS એ બ્રાઝિલ, રશિયા, ભારત, ચીન અને દક્ષિણ આફ્રિકાનું સમૂહ છે.",
+   "remember_en": "Mansukh Mandaviya opens BRICS sports games on Oct 12 in Ahmedabad.",
+   "remember_gu": "મંસુખ મંડવિયા 12 ઓક્ટોબરે અમદાવાદમાં BRICS ક્રીડા ગેમ્સનું ઉદ્ઘાટન કરે છે.",
+   "why_en": "Shows India's role in BRICS cultural cooperation and sports promotion.",
+   "why_gu": "ભારતની BRICS સાંસ્કૃતિક સહકાર અને ક્રીડા પ્રોત્સાહનમાં ભૂમિકા દર્શાવે છે.",
+   "details_en": "",
+   "details_gu": "",
+   "mcq": {
+    "q_en": "Who will inaugurate the BRICS Traditional and Indigenous Sports Games in Ahmedabad?",
+    "q_gu": "કોણ અમદાવાદમાં BRICS પરંપરાગત અને સ્વદેશી ક્રીડા ગેમ્સનું ઉદ્ઘાટન કરશે?",
+    "o_en": [
+     "Prime Minister Narendra Modi",
+     "Union Health Minister Mansukh Mandaviya",
+     "Chief Minister Bhupendra Patel",
+     "Union Home Minister Amit Shah"
+    ],
+    "o_gu": [
+     "પ્રધાનમંત્રી નરેન્દ્ર મોદી",
+     "કેન્દ્રિય આરોગ્ય મંત્રી મંસુખ મંડવિયા",
+     "મુખ્યમંત્રી ભુપેન્દ્ર પટેલ",
+     "કેન્દ્રિય ગૃહ મંત્રી અમિત શાહ"
+    ],
+    "a": 1,
+    "e_en": "Mansukh Mandaviya, the Union Health Minister, is scheduled to open the event.",
+    "e_gu": "મંસુખ મંડવિયા, કેન્દ્રિય આરોગ્ય મંત્રી, આ કાર્યક્રમનું ઉદ્ઘાટન કરશે."
+   },
+   "id": "ca-mansukh-mandaviya-to-open-brics-indigenous-sports-games-in-a",
+   "source": "https://ddnews.gov.in/en/mansukh-mandaviya-to-inaugurate-brics-traditional-and-indigenous-sports-games-in-ahmedabad-on-october-12/",
+   "exam": {
+    "score": 7,
+    "why": "BRICS sports games inauguration in Ahmedabad"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://ddnews.gov.in/en/mansukh-mandaviya-to-inaugurate-brics-traditional-and-indigenous-sports-games-in-ahmedabad-on-october-12/"
+    }
+   ],
+   "by": "groq"
+  },
+  {
    "category": "environment",
    "title_en": "Pan‑India coral reef survey begins amid El Niño",
    "title_gu": "એલ નિનૉ દરમિયાન ભારતભરના પ્રાણીઘન સમુદ્રી પ્રાણીઓની સર્વે શરૂ",
@@ -359,6 +434,170 @@
     {
      "name": "The Hindu (Science)",
      "url": "https://www.thehindu.com/sci-tech/energy-and-environment/divers-from-kutch-to-andamans-join-survey-of-corals-during-el-nino/article71846240.ece"
+    }
+   ],
+   "by": "groq"
+  },
+  {
+   "category": "gujarat",
+   "title_en": "Gujarat Greenergy Summit 2026 Highlights Renewable Investment",
+   "title_gu": "ગુજરાત ગ્રીનએનર્જી સમિટ ૨૦૨૬માં નવિનીકરણીય રોકાણને પ્રાધાન્ય",
+   "summary_en": "The Gujarat government held the Greenergy Summit 2026, focusing on renewable energy investment and sustainable industry.",
+   "summary_gu": "ગુજરાત સરકારે ગ્રીનએનર્જી સમિટ ૨૦૨૬નું આયોજન કર્યું, જેમાં નવિનીકરણીય ઊર્જા રોકાણ અને ટકાઉ ઉદ્યોગને પ્રાધાન્ય આપ્યું.",
+   "facts": [
+    {
+     "k_en": "Event",
+     "k_gu": "કાર્યક્રમ",
+     "v_en": "Gujarat Greenergy Summit 2026",
+     "v_gu": "ગુજરાત ગ્રીનએનર્જી સમિટ ૨૦૨૬"
+    },
+    {
+     "k_en": "Organizer",
+     "k_gu": "આયોજક",
+     "v_en": "Gujarat government",
+     "v_gu": "ગુજરાત સરકાર"
+    },
+    {
+     "k_en": "Focus",
+     "k_gu": "મુખ્ય વિષય",
+     "v_en": "Renewable energy investment",
+     "v_gu": "નવિનીકરણીય ઊર્જા રોકાણ"
+    },
+    {
+     "k_en": "Theme",
+     "k_gu": "થીમ",
+     "v_en": "Sustainable industrial growth",
+     "v_gu": "ટકાઉ ઔદ્યોગિક વૃદ્ધિ"
+    }
+   ],
+   "points_en": [],
+   "points_gu": [],
+   "context_en": "",
+   "context_gu": "",
+   "remember_en": "Gujarat Greenergy Summit 2026 emphasized renewable investment.",
+   "remember_gu": "ગુજરાત ગ્રીનએનર્જી સમિટ ૨૦૨૬માં નવિનીકરણીય રોકાણને ભાર આપ્યો.",
+   "why_en": "Shows Gujarat's push for clean energy and industry.",
+   "why_gu": "ગુજરાતની સ્વચ્છ ઊર્જા અને ઉદ્યોગ પ્રોત્સાહન દર્શાવે છે.",
+   "details_en": "",
+   "details_gu": "",
+   "mcq": {
+    "q_en": "What was the main focus of the Gujarat Greenergy Summit 2026?",
+    "q_gu": "ગુજરાત ગ્રીનએનર્જી સમિટ ૨૦૨૬નો મુખ્ય ધ્યાન શું હતો?",
+    "o_en": [
+     "Agricultural subsidies",
+     "Renewable energy investment",
+     "Tourism promotion",
+     "IT sector growth"
+    ],
+    "o_gu": [
+     "કૃષિ સબસિડી",
+     "નવિનીકરણીય ઊર્જા રોકાણ",
+     "પર્યટન પ્રોત્સાહન",
+     "આઈટી ક્ષેત્રની વૃદ્ધિ"
+    ],
+    "a": 1,
+    "e_en": "The summit highlighted renewable energy investment.",
+    "e_gu": "સમિટમાં નવિનીકરણીય ઊર્જા રોકાણને પ્રાધાન્ય આપ્યું હતું."
+   },
+   "id": "ca-gujarat-greenergy-summit-2026-highlights-renewable-investmen",
+   "source": "https://www.manufacturingtodayindia.com/gujarat-greenergy-summit-2026",
+   "exam": {
+    "score": 6,
+    "why": "Renewable summit impacts state energy policy"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://www.manufacturingtodayindia.com/gujarat-greenergy-summit-2026"
+    }
+   ],
+   "by": "groq"
+  },
+  {
+   "category": "gujarat",
+   "title_en": "Around 200 Gujarat villages still lack 4G‑5G coverage",
+   "title_gu": "લગભગ ૨૦૦ ગુજરાત ગામોમાં 4G‑5G કવરેજ બાકી",
+   "summary_en": "Data shown in Lok Sabha says 200 villages in Gujarat have no 4G or 5G mobile network as of 31 Oct 2026.",
+   "summary_gu": "લોકસભામાં રજૂ થયેલ ડેટા મુજબ 31 ઓક્ટોબર 2026 સુધી 200 ગુજરાત ગામોમાં 4G કે 5G મોબાઇલ નેટવર્ક નથી.",
+   "facts": [
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "200 villages without 4G‑5G mobile coverage",
+     "v_gu": "200 ગામોમાં 4G‑5G મોબાઇલ કવરેજ નથી"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "Gujarat state, India",
+     "v_gu": "ગુજરાત, ભારત"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "31 Oct 2026 (data date)",
+     "v_gu": "31 ઓક્ટોબર 2026 (ડેટા તારીખ)"
+    },
+    {
+     "k_en": "Total villages with connectivity",
+     "k_gu": "કુલ ગામો જેમને કનેક્ટિવિટી છે",
+     "v_en": "18,225 villages",
+     "v_gu": "18,225 ગામો"
+    },
+    {
+     "k_en": "4G covered villages",
+     "k_gu": "4G કવરેજ ધરાવતા ગામો",
+     "v_en": "18,218 villages",
+     "v_gu": "18,218 ગામો"
+    }
+   ],
+   "points_en": [
+    "Only 200 villages lack any 4G‑5G service.",
+    "Almost all villages (18,225) have some mobile connectivity.",
+    "The gap is highlighted in the Lok Sabha."
+   ],
+   "points_gu": [
+    "માત્ર 200 ગામોમાં 4G‑5G સેવા નથી.",
+    "લગભગ બધા ગામો (18,225) પાસે મોબાઇલ કનેક્ટિવિટી છે.",
+    "લોકસભામાં આ ખામી દર્શાવવામાં આવી."
+   ],
+   "context_en": "Digital Bharat Nidhi and Amended BharatNet Programme aim to expand rural 4G/5G infrastructure across India.",
+   "context_gu": "ડિજિટલ ભારત નిధિ અને સુધારેલ ભારતનેટ કાર્યક્રમ દ્વારા ગ્રામ્ય 4G/5G માળખું વિસ્તૃત થાય છે.",
+   "remember_en": "200 Gujarat villages still lack 4G‑5G as of Oct 2026.",
+   "remember_gu": "ઓક્ટોબર 2026 સુધી 200 ગુજરાત ગામોમાં 4G‑5G નથી.",
+   "why_en": "Shows remaining rural digital divide for exam questions on connectivity.",
+   "why_gu": "પરીક્ષામાં ગ્રામ્ય ડિજિટલ ખાડો દર્શાવતી મહત્વની જાણકારી.",
+   "details_en": "Government data presented in the Lok Sabha indicated that out of Gujarat's 18,425 villages, 18,225 had mobile connectivity on 31 Oct 2026. Of these, 18,218 villages enjoyed 4G service and 16,900 had 5G. However, about 200 villages still lacked any 4G‑5G coverage, highlighting a last‑mile gap despite the state's extensive network expansion under Digital Bharat Nidhi and the Amended BharatNet Programme.",
+   "details_gu": "લોકસભામાં રજૂ થયેલ સરકારના ડેટા મુજબ 18,425 ગુજરાત ગામોમાંથી 18,225 ગામોમાં 31 ઓક્ટોબર 2026 સુધી મોબાઇલ કનેક્ટિવિટી હતી. તેમાં 18,218 ગામોમાં 4G અને 16,900 ગામોમાં 5G સેવા હતી. છતાં, લગભગ 200 ગામોમાં 4G‑5G કવરેજ નહોતું, જે ડિજિટલ ભારત નిధિ અને સુધારેલ ભારતનેટ કાર્યક્રમ હેઠળ રાજ્યની વિસ્તૃત નેટવર્ક વિસ્તરણ છતાં છેલ્લી માઈલની ખામી દર્શાવે છે.",
+   "mcq": {
+    "q_en": "As of 31 Oct 2026, how many villages in Gujarat still lacked 4G‑5G mobile coverage?",
+    "q_gu": "31 ઓક્ટોબર 2026 સુધી ગુજરાતમાં કેટલા ગામોમાં 4G‑5G મોબાઇલ કવરેજ નહોતું?",
+    "o_en": [
+     "150",
+     "200",
+     "250",
+     "300"
+    ],
+    "o_gu": [
+     "150",
+     "200",
+     "250",
+     "300"
+    ],
+    "a": 1,
+    "e_en": "The data shows 200 villages without 4G‑5G coverage.",
+    "e_gu": "ડેટા મુજબ 200 ગામોમાં 4G‑5G કવરેજ નહોતું."
+   },
+   "id": "ca-around-200-gujarat-villages-still-lack-4g-5g-coverage",
+   "source": "https://english.gujaratsamachar.com/news/gandhinagar/200-gujarat-villages-still-without-mobile-network-coverage-lok-sabha-told-54539298581",
+   "exam": {
+    "score": 6,
+    "why": "200 villages lacking mobile, rural development issue"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://english.gujaratsamachar.com/news/gandhinagar/200-gujarat-villages-still-without-mobile-network-coverage-lok-sabha-told-54539298581"
     }
    ],
    "by": "groq"
