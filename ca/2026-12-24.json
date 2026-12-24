@@ -350,6 +350,322 @@
    "by": "groq"
   },
   {
+   "category": "gujarat",
+   "title_en": "Gujarat to replace old land laws with single Act",
+   "title_gu": "ગુજરાતમાં જૂના જમીન કાયદાઓને એક કાયદો દ્વારા બદલવામાં આવશે",
+   "summary_en": "The Gujarat government will scrap Bombay State-era land laws and introduce one Act, rule and government resolution.",
+   "summary_gu": "ગુજરાત સરકાર બોમ્બે રાજ્યના જૂના જમીન કાયદાઓને એક કાયદો, નિયમ અને સરકારનું નિર્દેશનથી બદલશે.",
+   "facts": [
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "Jayanti Ravi",
+     "v_gu": "જયંતી રવી"
+    },
+    {
+     "k_en": "Post",
+     "k_gu": "પદ",
+     "v_en": "Revenue Assistant Chief Secretary (ACS)",
+     "v_gu": "રેવન્યુ સહાયક મુખ્ય સચિવ (ACS)"
+    },
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "Replace Bombay State-era land laws with a single Act, rule and GR",
+     "v_gu": "બોમ્બે રાજ્યના જૂના જમીન કાયદાઓને એક કાયદો, નિયમ અને GR દ્વારા બદલવું"
+    }
+   ],
+   "points_en": [],
+   "points_gu": [],
+   "context_en": "",
+   "context_gu": "",
+   "remember_en": "Gujarat will unify land legislation into one Act.",
+   "remember_gu": "ગુજરાત જમીન કાયદાઓને એક કાયદામાં એકીકૃત કરશે.",
+   "why_en": "Shows government's move to simplify land administration.",
+   "why_gu": "જમીન વ્યવસ્થાપનને સરળ બનાવવા સરકારની કોશિશ દર્શાવે છે.",
+   "details_en": "",
+   "details_gu": "",
+   "mcq": {
+    "q_en": "Who announced the replacement of Bombay State-era land laws in Gujarat?",
+    "q_gu": "ગुજરાતમાં બોમ્બે રાજ્ય-era જમીન કાયદાઓના બદલાવની જાહેરાત કોણે કરી?",
+    "o_en": [
+     "Chief Minister",
+     "Revenue Assistant Chief Secretary Jayanti Ravi",
+     "Home Minister",
+     "Finance Minister"
+    ],
+    "o_gu": [
+     "મુખ्यमंत्री",
+     "રેવન્યુ સહાયક મુખ્ય સચિવ જયંતી રવી",
+     "ગૃહ મંત્રી",
+     "વિત્ત મંત્રી"
+    ],
+    "a": 1,
+    "e_en": "Revenue ACS Jayanti Ravi made the announcement.",
+    "e_gu": "રેવન્યુ ACS જયંતી રવીએ જાહેરાત કરી."
+   },
+   "id": "ca-gujarat-to-replace-old-land-laws-with-single-act",
+   "source": "https://goachronicle.com/gujarat-to-replace-bombay-state-era-land-laws-with-a-single-act-rule-and-gr-says-revenue-acs-jayanti-ravi/",
+   "exam": {
+    "score": 7,
+    "why": "major land‑law reform"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://goachronicle.com/gujarat-to-replace-bombay-state-era-land-laws-with-a-single-act-rule-and-gr-says-revenue-acs-jayanti-ravi/"
+    }
+   ],
+   "by": "groq"
+  },
+  {
+   "category": "economy",
+   "title_en": "RBI flags entrenched inflation despite resilient economy",
+   "title_gu": "આરબીઆઈએ મજબૂત અર્થવ્યવસ્થા છતાં કડક મહંગાઈની ચેતવણી આપી",
+   "summary_en": "The Reserve Bank of India said inflation is above its 6% ceiling and raised rates, but the economy stayed strong in Q3 2026‑27.",
+   "summary_gu": "રિઝર્વ બેંક ઓફ ઈન્ડિયાએ કહ્યું કે મહંગાઈ 6% મર્યાદા ઉપર છે અને વ્યાજદરો વધાર્યા, છતાં અર્થવ્યવસ્થા ત્રીજા ત્રિમાસમાં મજબૂત રહી.",
+   "facts": [
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "Reserve Bank of India (RBI)",
+     "v_gu": "રિઝર્વ બેંક ઓફ ઈન્ડિયા (આરબીઆઈ)"
+    },
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "Policy rate increased by 50 basis points",
+     "v_gu": "મોંઘવારી નીતિ દર 50 બેઝિસ પોઇન્ટ વધાર્યો"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "December 2026 bulletin",
+     "v_gu": "ડિસેમ્બર 2026 બુલેટિન"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "India",
+     "v_gu": "ભારત"
+    },
+    {
+     "k_en": "Amount",
+     "k_gu": "રકમ",
+     "v_en": "Inflation above 6% upper tolerance",
+     "v_gu": "મહંગાઈ 6% ઉપર"
+    }
+   ],
+   "points_en": [
+    "Strong growth recorded in July‑September 2026‑27 quarter.",
+    "Merchandise exports grew fast, current account deficit stayed moderate.",
+    "Global oil prices fell, easing external pressure."
+   ],
+   "points_gu": [
+    "જુલાઈ‑સપ્ટેમ્બર 2026‑27 ત્રિમાસમાં મજબૂત વૃદ્ધિ નોંધાઈ.",
+    "માલની નિકાસ ઝડપી વધી, વર્તમાન ખાતા ખાધ મધ્યમ રહી.",
+    "વિશ્વની ક્રૂડ ઓઇલ કિંમતો ઘટી, બાહ્ય દબાણ ઘટ્યું."
+   ],
+   "context_en": "The RBI is India's central bank; it publishes a monthly bulletin on the state of the economy.",
+   "context_gu": "આરબીઆઈ ભારતનું કેન્દ્રિય બેંક છે; તે અર્થવ્યવસ્થાની સ્થિતિ પર માસિક બુલેટિન પ્રકાશિત કરે છે.",
+   "remember_en": "RBI raised rates by 0.5% as inflation crossed 6% in Dec 2026.",
+   "remember_gu": "ડિસેમ્બર 2026માં મહંગાઈ 6% ઉપર ગઈ, આરબીઆઈએ 0.5% દર વધાર્યો.",
+   "why_en": "Exam may ask about RBI's policy response to inflation and growth trends.",
+   "why_gu": "પરીક્ષામાં આરબીઆઈની મહંગાઈ પ્રતિ નીતિ અને વૃદ્ધિની જાણકારી પૂછાઈ શકે.",
+   "details_en": "In its December 2026 bulletin, the Reserve Bank of India noted that inflation had risen above the 6 per cent upper tolerance level. The Monetary Policy Committee responded by raising the policy rate by 50 basis points, continuing a calibrated tightening stance. Despite this, the bulletin highlighted that the Indian economy remained resilient, showing strong growth in the July‑September quarter of 2026‑27. The external sector also improved, with high growth in merchandise exports, a moderate current‑account deficit and a revival of foreign portfolio inflows. Globally, lower crude‑oil prices and favourable geopolitical developments helped, although global liquidity tightening raised borrowing costs.",
+   "details_gu": "ડિસેમ્બર 2026 બુલેટિનમાં રિઝર્વ બેંક ઓફ ઈન્ડિયાએ જણાવ્યું કે મહંગાઈ 6% ઉપર પહોંચી છે. મોંઘવારી નીતિ કમિટી 50 બેઝિસ પોઇન્ટ દર વધારી, કડક નીતિ ચાલુ રાખી. છતાં, ભારતની અર્થવ્યવસ્થા ત્રીજા ત્રિમાસમાં મજબૂત વૃદ્ધિ દર્શાવી. બાહ્ય ક્ષેત્રમાં માલની નિકાસમાં ઊંચી વૃદ્ધિ, વર્તમાન ખાતા ખાધ મધ્યમ અને વિદેશી પોર્ટફોલિયો રોકાણમાં પુનરુત્થાન જોવા મળ્યો. વૈશ્વિક રીતે ક્રૂડ ઓઇલની કિંમતો ઘટી અને રાજકીય પરિસ્થિતિ અનુકૂળ રહી, પણ વૈશ્વિક લિક્વિડિટી કઠોર થવાને કારણે ઉધાર ખર્ચ વધ્યો.",
+   "mcq": {
+    "q_en": "What action did the RBI take in its December 2026 bulletin when inflation crossed 6%?",
+    "q_gu": "જ્યારે મહંગાઈ 6% ઉપર ગઈ, ત્યારે આરબીઆઈએ ડિસેમ્બર 2026 બુલેટિનમાં શું પગલું લીધું?",
+    "o_en": [
+     "Reduced the policy rate by 25 basis points",
+     "Kept the policy rate unchanged",
+     "Raised the policy rate by 50 basis points",
+     "Introduced a new inflation target"
+    ],
+    "o_gu": [
+     "મોંઘવારી નીતિ દર 25 બેઝિસ પોઇન્ટ ઘટાડ્યો",
+     "મોંઘવારી નીતિ દર અપરિવર્તિત રાખ્યો",
+     "મોંઘવારી નીતિ દર 50 બેઝિસ પોઇન્ટ વધાર્યો",
+     "નવો મહંગાઈ લક્ષ્ય રજૂ કર્યો"
+    ],
+    "a": 2,
+    "e_en": "The bulletin said the Monetary Policy Committee raised the rate by 50 basis points.",
+    "e_gu": "બુલેટિનમાં જણાવાયું કે મોંઘવારી નીતિ કમિટીએ દર 50 બેઝિસ પોઇન્ટ વધાર્યો."
+   },
+   "id": "ca-rbi-flags-entrenched-inflation-despite-resilient-economy",
+   "source": "https://www.business-standard.com/economy/news/inflation-risks-deepen-but-indian-economy-remains-resilient-rbi-bulletin-126122401038_1.html",
+   "exam": {
+    "score": 7,
+    "why": "RBI inflation bulletin, exam‑relevant"
+   },
+   "sources": [
+    {
+     "name": "Business Standard (Economy)",
+     "url": "https://www.business-standard.com/economy/news/inflation-risks-deepen-but-indian-economy-remains-resilient-rbi-bulletin-126122401038_1.html"
+    }
+   ],
+   "by": "groq"
+  },
+  {
+   "category": "schemes",
+   "title_en": "Gujarat launches AI course for 5 lakh college students",
+   "title_gu": "ગુજરાતે 5 લાખ કોલેજ વિદ્યાર્થીઓ માટે AI કોર્સ શરૂ કર્યો",
+   "summary_en": "The Gujarat government will make an eight‑hour AI course compulsory for 5 lakh students in engineering, commerce and arts, and has opened registration for its first inter‑university games in January 2027.",
+   "summary_gu": "ગુજરાત સરકાર એ 5 લાખ એન્જિનિયરિંગ, કોમર્સ અને આર્ટ્સ વિદ્યાર્થીઓ માટે 8‑કલાકનું AI કોર્સ ફરજિયાત બનાવી રહ્યું છે અને જાન્યુઆરી 2027માં પ્રથમ ઇન્ટર‑યુનિવર્સિટી ગેમ્સ માટે નોંધણી ખોલી છે.",
+   "facts": [
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "Gujarat government",
+     "v_gu": "ગુજરાત સરકાર"
+    },
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "AI for Every Student Mission",
+     "v_gu": "AI for Every Student Mission"
+    },
+    {
+     "k_en": "Students",
+     "k_gu": "વિદ્યાર્થીઓ",
+     "v_en": "5 lakh college students",
+     "v_gu": "5 લાખ કોલેજ વિદ્યાર્થીઓ"
+    },
+    {
+     "k_en": "Budget",
+     "k_gu": "રકમ",
+     "v_en": "Rs 11 crore for AI programme",
+     "v_gu": "AI કાર્યક્રમ માટે રૂ. 11 કરોડ"
+    },
+    {
+     "k_en": "Games start",
+     "k_gu": "ક્યારે",
+     "v_en": "January 20, 2027",
+     "v_gu": "20 જાન્યુઆરી, 2027"
+    }
+   ],
+   "points_en": [
+    "Eight‑hour AI course will be taught in Gujarati and English.",
+    "Around 2,500 technical and 3,000 other teachers are being trained.",
+    "Each teacher will train about 250 students."
+   ],
+   "points_gu": [
+    "8‑કલાકનું AI કોર્સ ગુજરાતી અને અંગ્રેજીમાં શીખવાશે.",
+    "લગભગ 2,500 ટેકનિકલ અને 3,000 અન્ય શિક્ષકોને તાલીમ આપવામાં આવી રહી છે.",
+    "દરેક શિક્ષક લગભગ 250 વિદ્યાર્થીઓને શીખવશે."
+   ],
+   "context_en": "The National Education Policy 2020 encourages integration of artificial intelligence in higher education.",
+   "context_gu": "રાષ્ટ્રીય શિક્ષણ નીતિ 2020 ઉચ્ચ શિક્ષણમાં કૃત્રિમ બુદ્ધિમત્તા સમાવી લેવાની પ્રોત્સાહન આપે છે.",
+   "remember_en": "AI for Every Student Mission targets 5 lakh students in Gujarat.",
+   "remember_gu": "AI for Every Student Mission ગુજરાતમાં 5 લાખ વિદ્યાર્થીઓને લક્ષ્ય કરે છે.",
+   "why_en": "Exam may ask about new AI education scheme and its scale.",
+   "why_gu": "પરીક્ષામાં નવા AI શિક્ષણ યોજના અને તેના વ્યાપ વિશે પ્રશ્નો આવી શકે છે.",
+   "details_en": "The Gujarat government announced the 'AI for Every Student Mission' to make an eight‑hour artificial intelligence course compulsory for 5 lakh college students across engineering, commerce and arts streams. The programme, budgeted at about Rs 11 crore, will be delivered in Gujarati and English and includes a basic 'AI Foundation' module on prompt engineering and responsible use. Around 2,500 technical faculty and 3,000 other higher‑education teachers are being trained by master trainers from institutes like the Indian Institutes of Technology and National Institutes of Technology; each teacher will then train roughly 250 students. Alongside the AI mission, the state opened registration for its first inter‑university games, to be held from 20 January to 20 February 2027 in Ahmedabad, featuring 30 sports, 212 events and cash awards totalling about Rs 2 crore.",
+   "details_gu": "ગુજરાત સરકારએ 'AI for Every Student Mission' નામની યોજના જાહેર કરી છે, જેના અંતર્ગત એન્જિનિયરિંગ, કોમર્સ અને આર્ટ્સ સ્ટ્રીમમાં 5 લાખ કોલેજ વિદ્યાર્થીઓ માટે 8‑કલાકનું કૃત્રિમ બુદ્ધિમત્તા (AI) કોર્સ ફરજિયાત કરવામાં આવશે. આ કાર્યક્રમ માટે રૂ. 11 કરોડનું બજેટ નક્કી કરવામાં આવ્યું છે અને તે ગુજરાતી અને અંગ્રેજીમાં શીખવાશે, જેમાં પ્રોમ્પ્ટ એન્જિનિયરિંગ અને જવાબદાર ઉપયોગ પર આધારિત 'AI Foundation' મોડ્યુલ શામેલ છે. લગભગ 2,500 ટેકનિકલ અને 3,000 અન્ય ઉચ્ચ શિક્ષણ શિક્ષકોને ભારતીય ટેકનોલોજી સંસ્થાઓ (IITs) અને નેશનલ ઇન્સ્ટિટ્યુટ્સ ઓફ ટેકનોલોજી (NITs) ના નિષ્ણાતો દ્વારા માસ્ટર ટ્રેનર્સ દ્વારા તાલીમ આપવામાં આવી રહી છે; દરેક શિક્ષક આશરે 250 વિદ્યાર્થીઓને શીખવશે. AI મિશન સાથે, રાજ્યએ પ્રથમ ઇન્ટર‑યુનિવર્સિટી ગેમ્સ માટે નોંધણી ખોલી છે, જે 20 જાન્યુઆરીથી 20 ફેબ્રુઆરી 2027 સુધી અમદાવાદમાં યોજાશે, જેમાં 30 રમતો, 212 ઇવેન્ટ્સ અને કુલ રૂ. 2 કરોડની રોકડ ઇનામો હશે.",
+   "mcq": {
+    "q_en": "How many college students will the compulsory AI course cover in Gujarat?",
+    "q_gu": "ગુજરાતમાં ફરજિયાત AI કોર્સ કેટલા કોલેજ વિદ્યાર્થીઓને આવરી લેશે?",
+    "o_en": [
+     "1 lakh",
+     "3 lakh",
+     "5 lakh",
+     "7 lakh"
+    ],
+    "o_gu": [
+     "1 લાખ",
+     "3 લાખ",
+     "5 લાખ",
+     "7 લાખ"
+    ],
+    "a": 2,
+    "e_en": "The scheme targets 5 lakh students.",
+    "e_gu": "યોજનાનો લક્ષ્ય 5 લાખ વિદ્યાર્થીઓ છે."
+   },
+   "id": "ca-gujarat-launches-ai-course-for-5-lakh-college-students",
+   "source": "https://english.gujaratsamachar.com/news/gujarat/gujarat-to-teach-ai-to-5-lakh-students-arts-and-commerce-included-first-state-university-games-in-january-47278941201",
+   "exam": {
+    "score": 7,
+    "why": "AI education for 5 Lakh students"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://english.gujaratsamachar.com/news/gujarat/gujarat-to-teach-ai-to-5-lakh-students-arts-and-commerce-included-first-state-university-games-in-january-47278941201"
+    }
+   ],
+   "by": "groq"
+  },
+  {
+   "category": "gujarat",
+   "title_en": "Gujarat restructures Porbandar forest division for lion habitat",
+   "title_gu": "ગુજરાતે પોરબંદર જંગલ વિભાગનું પુનઃગઠન કર્યુ સિંહોના નિવાસ માટે",
+   "summary_en": "The Gujarat government has reorganised the Porbandar forest division to develop the Barda area as a second habitat for lions.",
+   "summary_gu": "ગુજરાત સરકારએ પોરબંદર જંગલ વિભાગનું પુનઃગઠન કરી બર્ડા વિસ્તારને સિંહો માટે દ્વિતીય નિવાસસ્થાન બનાવવા તૈયાર કર્યું છે.",
+   "facts": [
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "Restructuring of Porbandar forest division",
+     "v_gu": "પોરબંદર જંગલ વિભાગનું પુનઃગઠન"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "Barda area, Porbandar district, Gujarat",
+     "v_gu": "બર્ડા વિસ્તાર, પોરબંદર જિલ્લો, ગુજરાત"
+    },
+    {
+     "k_en": "Purpose",
+     "k_gu": "કારણ",
+     "v_en": "Create second home for lions",
+     "v_gu": "સિંહો માટે દ્વિતીય નિવાસસ્થાન બનાવવું"
+    }
+   ],
+   "points_en": [],
+   "points_gu": [],
+   "context_en": "Gujarat's forest department manages wildlife habitats; lions are a protected species in India.",
+   "context_gu": "ગુજરાતનું જંગલ વિભાગ વન્યજીવન નિવાસસ્થાનોનું સંચાલન કરે છે; સિંહો ભારતમાં સુરક્ષિત પ્રજાતિ છે.",
+   "remember_en": "Barda area to become second lion habitat in Gujarat.",
+   "remember_gu": "બર્ડા વિસ્તાર ગુજરાતમાં સિંહોનું દ્વિતીય નિવાસસ્થાન બનશે.",
+   "why_en": "Shows government's wildlife conservation actions for exam.",
+   "why_gu": "પરીક્ષામાં સરકારની વન્યજીવન સંરક્ષણ ક્રિયાઓ દર્શાવે છે.",
+   "details_en": "",
+   "details_gu": "",
+   "mcq": {
+    "q_en": "What is the purpose of restructuring the Porbandar forest division?",
+    "q_gu": "પોરબંદર જંગલ વિભાગનું પુનઃગઠન કયા હેતુ માટે કરવામાં આવ્યું?",
+    "o_en": [
+     "To build a new industrial zone",
+     "To develop tourism facilities",
+     "To create a second home for lions",
+     "To expand agricultural land"
+    ],
+    "o_gu": [
+     "નવો ઔદ્યોગિક ક્ષેત્ર બનાવવા માટે",
+     "પર્યટન સુવિધાઓ વિકસાવવા માટે",
+     "સિંહો માટે દ્વિતીય નિવાસસ્થાન બનાવવા માટે",
+     "ખેતર વિસ્તાર વધારવા માટે"
+    ],
+    "a": 2,
+    "e_en": "The restructuring aims to prepare Barda area as a second lion habitat.",
+    "e_gu": "પુનઃગઠનનું હેતુ બર્ડા વિસ્તારને સિંહોનું દ્વિતીય નિવાસસ્થાન બનાવવા છે."
+   },
+   "id": "ca-gujarat-restructures-porbandar-forest-division-for-lion-habi",
+   "source": "https://ddnews.gov.in/en/gujarat-restructures-porbandar-forest-division-to-prepare-barda-area-as-second-home-for-lions/",
+   "exam": {
+    "score": 7,
+    "why": "lion habitat expansion project"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://ddnews.gov.in/en/gujarat-restructures-porbandar-forest-division-to-prepare-barda-area-as-second-home-for-lions/"
+    }
+   ],
+   "by": "groq"
+  },
+  {
    "category": "schemes",
    "title_en": "Centre rejects full farm loan waiver for Gujarat farmers",
    "title_gu": "કેન્દ્રે ગુજરાત ખેડૂતો માટે સંપૂર્ણ કૃષિ લોન માફી નકારી",
