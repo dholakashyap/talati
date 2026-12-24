@@ -20347,6 +20347,96 @@
   },
   {
    "category": "schemes",
+   "title_en": "Gujarat to supply water to farmers under Sujalam Sufalam and Sauni Yojana",
+   "title_gu": "ગુજરાતમાં સુજલામ‑સુફલામ અને સૌની યોજનાથી ખેડૂતોને પાણી મળશે",
+   "summary_en": "Agriculture Minister Jitu Vaghani said the state will provide water to farmers till 15 March under Sujalam Sufalam and Sauni Yojana.",
+   "summary_gu": "કૃષિમંત્રી જીતુ વાઘાણીએ કહ્યું કે રાજ્ય સુજલામ‑સુફલામ અને સૌની યોજનાથી 15 માર્ચ સુધી ખેડૂતોને પાણી પૂરું પાડશે.",
+   "facts": [
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "Jitu Vaghani",
+     "v_gu": "જિતુ વાઘાણી"
+    },
+    {
+     "k_en": "Post",
+     "k_gu": "પદ",
+     "v_en": "Agriculture Minister of Gujarat",
+     "v_gu": "ગુજરાત કૃષિમંત્રી"
+    },
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "Water supply under Sujalam Sufalam and Sauni Yojana",
+     "v_gu": "સુજલામ‑સુફલામ અને સૌની યોજનાથી પાણી પુરવઠો"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "Until 15 March 2024",
+     "v_gu": "15 માર્ચ 2024 સુધી"
+    },
+    {
+     "k_en": "Amount",
+     "k_gu": "રકમ",
+     "v_en": "State bears pumping cost, electricity from Madhya Pradesh",
+     "v_gu": "પમ્પિંગ ખર્ચ રાજ્ય ભરે, મધ્ય પ્રદેશથી વીજળી"
+    }
+   ],
+   "points_en": [
+    "Water will be available for kharif crops.",
+    "The scheme covers drought‑prone districts too.",
+    "Government will also arrange fodder for livestock in those areas."
+   ],
+   "points_gu": [
+    "ખરિફ પાક માટે પાણી ઉપલબ્ધ રહેશે.",
+    "દુષ્કાળગ્રસ્ત જિલ્લાઓને પણ આ યોજના આવરી લે છે.",
+    "દુષ્કાળગ્રસ્ત વિસ્તારોમાં પશુઓ માટે ઘાસચારોની વ્યવસ્થા પણ થશે."
+   ],
+   "context_en": "Sujalam Sufalam Yojana is a central‑state water‑management programme started in 2016; Sauni Yojana is Gujarat's state‑level water‑supply scheme.",
+   "context_gu": "સુજલામ‑સુફલામ યોજના 2016માં શરૂ થયેલી કેન્દ્ર‑રાજ્ય પાણી વ્યવસ્થાપન યોજના છે; સૌની યોજના ગુજરાતની રાજ્ય‑સ્તરની પાણી પુરવઠા યોજના છે.",
+   "remember_en": "Water supply till 15 March under Sujalam Sufalam and Sauni Yojana.",
+   "remember_gu": "સુજલામ‑સુફલામ અને સૌની યોજનાથી 15 માર્ચ સુધી પાણી પુરવઠો.",
+   "why_en": "Exam may ask about government water schemes and dates of implementation.",
+   "why_gu": "પરીક્ષામાં સરકારની પાણી યોજનાઓ અને અમલની તારીખો પૂછાઈ શકે છે.",
+   "details_en": "Agriculture Minister Jitu Vaghani announced that Gujarat will ensure water for farmers through Sujalam Sufalam and Sauni Yojana until 15 March 2024. The supply targets kharif crops and includes drought‑prone districts. The state will cover the cost of pumping water and has arranged electricity from Madhya Pradesh to run pumps. Additionally, the government is planning fodder availability for livestock in the affected areas to prevent grass shortage.",
+   "details_gu": "કૃષિમંત્રી જીતુ વાઘાણીએ જાહેરાત કરી કે ગુજરાત સુજલામ‑સુફલામ અને સૌની યોજનાથી 15 માર્ચ 2024 સુધી ખેડૂતોને પાણી પૂરું પાડશે. આ પાણી ખરિફ પાક માટે અને દુષ્કાળગ્રસ્ત જિલ્લાઓ માટે છે. પમ્પિંગ ખર્ચ રાજ્ય ભરે છે અને મધ્ય પ્રદેશથી વીજળીની વ્યવસ્થા કરવામાં આવી છે. સાથે જ, દુષ્કાળગ્રસ્ત વિસ્તારોમાં પશુઓ માટે ઘાસચારોની વ્યવસ્થા પણ કરવામાં આવશે.",
+   "mcq": {
+    "q_en": "Until which date will Gujarat supply water to farmers under Sujalam Sufalam and Sauni Yojana?",
+    "q_gu": "સુજલામ‑સુફલામ અને સૌની યોજનાથી ગુજરાત કયા તારીખ સુધી ખેડૂતોને પાણી પૂરું પાડશે?",
+    "o_en": [
+     "10 March 2024",
+     "15 March 2024",
+     "20 March 2024",
+     "31 March 2024"
+    ],
+    "o_gu": [
+     "10 માર્ચ 2024",
+     "15 માર્ચ 2024",
+     "20 માર્ચ 2024",
+     "31 માર્ચ 2024"
+    ],
+    "a": 1,
+    "e_en": "The minister said water will be available until 15 March 2024.",
+    "e_gu": "મંત્રીએ કહ્યું કે પાણી 15 માર્ચ 2024 સુધી ઉપલબ્ધ રહેશે."
+   },
+   "id": "ca-gujarat-to-supply-water-to-farmers-under-sujalam-sufalam-and",
+   "source": "https://www.vtvgujarati.com/news-details/jitu-vaghani-water-supply-farmers-sujalam-sauni-yojana",
+   "exam": {
+    "score": 7,
+    "why": "Sujalam Sufalam water scheme for farmers"
+   },
+   "sources": [
+    {
+     "name": "Google News (ગુજરાતી)",
+     "url": "https://www.vtvgujarati.com/news-details/jitu-vaghani-water-supply-farmers-sujalam-sauni-yojana"
+    }
+   ],
+   "by": "groq",
+   "date": "2026-12-24"
+  },
+  {
+   "category": "schemes",
    "title_en": "Centre rejects full farm loan waiver for Gujarat farmers",
    "title_gu": "કેન્દ્રે ગુજરાત ખેડૂતો માટે સંપૂર્ણ કૃષિ લોન માફી નકારી",
    "summary_en": "The central government said it will not waive farm loans for Gujarat farmers despite their heavy debt.",
@@ -20430,6 +20520,280 @@
     {
      "name": "Google News (ગુજરાતી)",
      "url": "https://www.gujaratsamachar.com/news/gandhinagar/Gujarat-Farmers-Farm-Loan-Debt-Hits-Rs-74176-Crore-Centre-Rules-Out-Loan-Waiver-80433626918"
+    }
+   ],
+   "by": "groq",
+   "date": "2026-12-24"
+  },
+  {
+   "category": "schemes",
+   "title_en": "PF Trust Amnesty Scheme extended to June 28, 2027",
+   "title_gu": "પી.એફ. ટ્રસ્ટ અમ્નેસ્ટી યોજના ૨૮ જૂન ૨૦૨૭ સુધી વિસ્તારી",
+   "summary_en": "The Ministry of Labour and Employment added six months to the PF Trust Amnesty Scheme, now ending on June 28, 2027, giving firms more time to regularise their trusts.",
+   "summary_gu": "મજૂરી અને રોજગારી મંત્રાલયએ પી.એફ. ટ્રસ્ટ અમ્નેસ્ટી યોજના માટે છ મહિના ઉમેર્યા, નવી અંતિમ તારીખ ૨૮ જૂન ૨૦૨૭, જેથી કંપનીઓને તેમની ટ્રસ્ટો નિયમિત કરવા વધુ સમય મળે.",
+   "facts": [
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "PF Trust Amnesty Scheme extension",
+     "v_gu": "પી.એફ. ટ્રસ્ટ અમ્નેસ્ટી યોજના વિસ્તરણ"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "June 28, 2027 deadline",
+     "v_gu": "૨૮ જૂન ૨૦૨૭ અંતિમ તારીખ"
+    },
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "Ministry of Labour and Employment",
+     "v_gu": "મજૂરી અને રોજગારી મંત્રાલય"
+    },
+    {
+     "k_en": "Applications received",
+     "k_gu": "અરજીઓ",
+     "v_en": "15 applications, ₹6,470 crore corpus",
+     "v_gu": "૧૫ અરજીઓ, ₹૬,૪૭૦ કરોડ નાણાં"
+    }
+   ],
+   "points_en": [
+    "Extension adds six months to the original 2026 scheme.",
+    "Retrospective exemption can be granted from trust inception.",
+    "Minimum employee and corpus requirements are waived."
+   ],
+   "points_gu": [
+    "વિસ્તરણ મૂળ ૨૦૨૬ યોજનામાં છ મહિના ઉમેરે છે.",
+    "ટ્રસ્ટની સ્થાપનાથી પાછલા સમય માટે મુક્તિ મળી શકે છે.",
+    "ન્યૂનતમ કર્મચારી અને નાણાંની આવશ્યકતા માફ કરવામાં આવી છે."
+   ],
+   "context_en": "The Employees' Provident Fund Organisation (EPFO) administers PF trusts under the Income Tax Act, 1961.",
+   "context_gu": "એમ્પ્લોયીઝ પ્રોવિડન્ટ ફંડ ઓર્ગેનાઇઝેશન (EPFO) ૧૯૬૧ ના ઇન્કમ ટેક્સ અધિનિયમ હેઠળ પી.એફ. ટ્રસ્ટોનું સંચાલન કરે છે.",
+   "remember_en": "PF Trust Amnesty Scheme now ends on 28 June 2027.",
+   "remember_gu": "પી.એફ. ટ્રસ્ટ અમ્નેસ્ટી યોજના ૨૮ જૂન ૨૦૨૭ સુધી છે.",
+   "why_en": "Exam may ask about scheme deadline, authority and benefits.",
+   "why_gu": "પરીક્ષામાં સમયમર્યાદા, અધિકારી અને લાભો વિશે પ્રશ્નો આવી શકે.",
+   "details_en": "On December 24, 2026 the Ministry of Labour and Employment announced a six‑month extension of the PF Trust Amnesty Scheme, moving the deadline to June 28, 2027. The scheme lets establishments that run PF trusts recognised under the Income Tax Act, 1961, but lack a formal exemption notification, apply for retrospective exemption. So far EPFO has received 15 applications covering a total corpus of ₹6,470 crore. The extension aims to let more trusts regularise their status, with relaxations such as waiving minimum employee‑strength and corpus requirements and treating pending legal cases as abated if contributions and interest are paid.",
+   "details_gu": "૨૪ ડિસેમ્બર ૨૦૨૬ ના રોજ મજૂરી અને રોજગારી મંત્રાલયએ પી.એફ. ટ્રસ્ટ અમ્નેસ્ટી યોજનાને છ મહિના વધારીને અંતિમ તારીખ ૨૮ જૂન ૨૦૨૭ રાખી. આ યોજના તે કંપનીઓને retrospectives મુક્તિ આપે છે જેઓ ઇન્કમ ટેક્સ અધિનિયમ, ૧૯૬૧ હેઠળ પી.એફ. ટ્રસ્ટ ચલાવે છે પણ સત્તાવાર મુક્તિ સૂચના નથી. EPFOએ અત્યાર સુધી ૧૫ અરજીઓ મેળવી છે, કુલ નાણાં ₹૬,૪૭૦ કરોડ. વિસ્તરણથી વધુ ટ્રસ્ટો નિયમિત થઈ શકે, ન્યૂનતમ કર્મચારી અને નાણાંની આવશ્યકતા માફ થાય અને કાનૂની કેસો ચુકવણીઓ અને વ્યાજ મળતા હોય તો બંધ થઈ જાય.",
+   "mcq": {
+    "q_en": "What is the new deadline for the PF Trust Amnesty Scheme?",
+    "q_gu": "પી.એફ. ટ્રસ્ટ અમ્નેસ્ટી યોજનાની નવી અંતિમ તારીખ કઈ છે?",
+    "o_en": [
+     "June 28, 2026",
+     "December 31, 2026",
+     "June 28, 2027",
+     "December 31, 2027"
+    ],
+    "o_gu": [
+     "૨૮ જૂન ૨૦૨૬",
+     "૩૧ ડિસેમ્બર ૨૦૨૬",
+     "૨૮ જૂન ૨૦૨૭",
+     "૩૧ ડિસેમ્બર ૨૦૨૭"
+    ],
+    "a": 2,
+    "e_en": "The scheme was extended to June 28, 2027.",
+    "e_gu": "યોજનાને ૨૮ જૂન ૨૦૨૭ સુધી વિસ્તારી હતી."
+   },
+   "id": "ca-pf-trust-amnesty-scheme-extended-to-june-28-2027",
+   "source": "https://english.hindusthansamachar.in/Encyc/2026/12/24/EPFO-extends-Amnesty-Scheme-20.php",
+   "exam": {
+    "score": 6,
+    "why": "PF Trust Amnesty extension, national scheme"
+   },
+   "sources": [
+    {
+     "name": "Google News: schemes, appointments, MoUs",
+     "url": "https://english.hindusthansamachar.in/Encyc/2026/12/24/EPFO-extends-Amnesty-Scheme-20.php"
+    },
+    {
+     "name": "Google News: schemes, appointments, MoUs",
+     "url": "https://www.cnbctv18.com/personal-finance/india-extends-pf-trust-amnesty-scheme-2026-six-months-deadline-june-2027-20060297.htm"
+    }
+   ],
+   "by": "groq",
+   "date": "2026-12-24"
+  },
+  {
+   "category": "schemes",
+   "title_en": "Drought‑hit families in five states get 175 days guaranteed work",
+   "title_gu": "પાંચ રાજ્યોમાં સુકા પ્રભાવિત પરિવારોને ૧૭૫ દિવસની ગેરંટીવાળી નોકરી",
+   "summary_en": "The Ministry of Rural Development approved extra 50 days of guaranteed unskilled work for drought‑affected families in Andhra Pradesh, Rajasthan, Telangana, Karnataka and Maharashtra, raising the total to 175 days in FY 2026‑27.",
+   "summary_gu": "ગ્રામીણ વિકાસ મંત્રાલયએ આંધ્ર પ્રદેશ, રાજસ્થાન, તેલંગાણા, કર્નાટક અને મહારાષ્ટ્રમાં સુકા પ્રભાવિત પરિવારોને ૫૦ દિવસ વધારાની ગેરંટીવાળી નોકરી મંજૂર કરી, જેથી ૨૦૨૬‑૨૭ નાણાકીય વર્ષમાં કુલ ૧૭૫ દિવસ મળી રહેશે.",
+   "facts": [
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "Additional 50 days of guaranteed unskilled employment",
+     "v_gu": "ગેરંટીવાળી ૫૦ દિવસની વધારાની અક્ષમ નોકરી"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "Andhra Pradesh, Rajasthan, Telangana, Karnataka, Maharashtra",
+     "v_gu": "આંધ્ર પ્રદેશ, રાજસ્થાન, તેલંગાણા, કર્નાટક, મહારાષ્ટ્ર"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "Financial Year 2026‑27",
+     "v_gu": "નાણાકીય વર્ષ ૨૦૨૬‑૨૭"
+    },
+    {
+     "k_en": "Scheme",
+     "k_gu": "યોજનાનું નામ",
+     "v_en": "Vikasit Bharat – G Ram Ji (Developed India – G Ram Ji)",
+     "v_gu": "વિકસિત ભારત‑જી રામ જી"
+    },
+    {
+     "k_en": "Total guarantee",
+     "k_gu": "કુલ ગેરંટી",
+     "v_en": "175 days of work per family",
+     "v_gu": "પ્રતિ પરિવારમાં ૧૭૫ દિવસની નોકરી ગેરંટી"
+    }
+   ],
+   "points_en": [
+    "Extra days aim to offset loss of agricultural income due to drought.",
+    "Women have contributed over 60% of total person‑days in the scheme.",
+    "More than 3.19 crore families have benefited from the programme overall."
+   ],
+   "points_gu": [
+    "વધારાના દિવસો સુકાથી ખેતીની આવકમાં થયેલ નુકસાનને પૂરવા માટે છે.",
+    "યોજનામાં કુલ માનવ દિવસોમાં ૬૦%થી વધુ સ્ત્રીઓનું યોગદાન છે.",
+    "આગળથી ૩.૧૯ કરોડથી વધુ પરિવારોને આ યોજના દ્વારા લાભ મળ્યો છે."
+   ],
+   "context_en": "Vikasit Bharat – G Ram Ji is the successor to Mahatma Gandhi National Rural Employment Guarantee Scheme, providing up to 125 days of guaranteed work per year.",
+   "context_gu": "વિકસિત ભારત‑જી રામ જી મહાત્મા ગાંધી રાષ્ટ્રીય ગ્રામિણ રોજગારી ગેરંટી યોજના (મનરેજા)નું અનુગામી છે, જે પ્રતિ વર્ષ ૧૨૫ દિવસની ગેરંટી આપે છે.",
+   "remember_en": "175 days guaranteed work for drought families in five states, FY 2026‑27.",
+   "remember_gu": "પાંચ રાજ્યોમાં સુકા પરિવારો માટે ૧૭૫ દિવસની ગેરંટી, નાણાકીય વર્ષ ૨૦૨૬‑૨૭.",
+   "why_en": "Exam may ask about scheme extension, states covered and total work days.",
+   "why_gu": "પરીક્ષામાં યોજના વિસ્તરણ, કવર કરેલા રાજ્યો અને કુલ કામ દિવસો પૂછાઈ શકે છે.",
+   "details_en": "The Ministry of Rural Development approved an addition of 50 days of guaranteed unskilled employment for rural families living in drought‑affected blocks of Andhra Pradesh, Rajasthan, Telangana, Karnataka and Maharashtra. This brings the total guaranteed employment under the Vikasit Bharat – G Ram Ji programme to 175 days for the financial year 2026‑27, up from the usual 125 days. The move is intended to provide extra livelihood support as drought harms agriculture and other activities, helping families meet basic needs and sustain their income during tough conditions.",
+   "details_gu": "ગ્રામીણ વિકાસ મંત્રાલયએ આંધ્ર પ્રદેશ, રાજસ્થાન, તેલંગાણા, કર્નાટક અને મહારાષ્ટ્રમાં સુકા‑પ્રભાવિત બ્લોકોમાં રહેનારા ગ્રામિણ પરિવારો માટે ગેરંટીવાળી અક્ષમ નોકરીમાં ૫૦ દિવસની વધારાની મંજૂરી આપી. આથી વિકસિત ભારત‑જી રામ જી યોજના હેઠળ નાણાકીય વર્ષ ૨૦૨૬‑૨૭ માટે કુલ ગેરંટી ૧૭૫ દિવસ થઈ, જે સામાન્ય ૧૨૫ દિવસથી વધારે છે. સુકાથી ખેતી અને અન્ય ઉપજવણ પ્રવૃત્તિઓને નુકસાન થાય છે, તેથી આ પગલાં પરિવારોને મૂળભૂત જરૂરિયાતો પૂરી કરવા અને કઠિન પરિસ્થિતિમાં આવક જાળવવામાં સહાય કરે છે.",
+   "mcq": {
+    "q_en": "Under Vikasit Bharat – G Ram Ji, how many total guaranteed work days will drought‑affected families receive in FY 2026‑27?",
+    "q_gu": "વિકસિત ભારત‑જી રામ જી હેઠળ, સુકા પ્રભાવિત પરિવારોને નાણાકીય વર્ષ ૨૦૨૬‑૨૭માં કુલ કેટલા ગેરંટીવાળા કામ દિવસ મળશે?",
+    "o_en": [
+     "125 days",
+     "150 days",
+     "175 days",
+     "200 days"
+    ],
+    "o_gu": [
+     "૧૨૫ દિવસ",
+     "૧૫૦ દિવસ",
+     "૧૭૫ દિવસ",
+     "૨૦૦ દિવસ"
+    ],
+    "a": 2,
+    "e_en": "The scheme adds 50 days to the usual 125, making 175 days total.",
+    "e_gu": "યોજનામાં ૫૦ દિવસ ઉમેરવામાં આવ્યા છે, જેથી કુલ ૧૭૫ દિવસ થાય છે."
+   },
+   "id": "ca-drought-hit-families-in-five-states-get-175-days-guaranteed-",
+   "source": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354716",
+   "exam": {
+    "score": 6,
+    "why": "175‑day employment guarantee for drought families"
+   },
+   "sources": [
+    {
+     "name": "PIB, Government of India",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354716"
+    }
+   ],
+   "by": "groq",
+   "date": "2026-12-24"
+  },
+  {
+   "category": "national",
+   "title_en": "Polavaram Irrigation Project receives additional central funding",
+   "title_gu": "પોલાવરમ સિંચાઈ પ્રોજેક્ટને કેન્દ્રિય નાણાં મળ્યા",
+   "summary_en": "The government approved extra funds for Phase‑I of the Polavaram project and has been paying 100% of its irrigation cost since 2014.",
+   "summary_gu": "કેન્દ્રએ પોલાવરમ પ્રોજેક્ટના ચરણ‑I માટે વધારાના નાણાં મંજૂર કર્યા અને 2014થી સિંચાઈ ખર્ચનું 100% ભરણું આપતું રહ્યું છે.",
+   "facts": [
+    {
+     "k_en": "Project",
+     "k_gu": "પ્રોજેક્ટ",
+     "v_en": "Polavaram National Irrigation Project",
+     "v_gu": "પોલાવરમ રાષ્ટ્રીય સિંચાઈ પ્રોજેક્ટ"
+    },
+    {
+     "k_en": "Phase",
+     "k_gu": "ચરણ",
+     "v_en": "Phase‑I",
+     "v_gu": "ચરણ‑I"
+    },
+    {
+     "k_en": "Additional grant",
+     "k_gu": "વધારાનો ગ્રાન્ટ",
+     "v_en": "₹12,157.33 crore",
+     "v_gu": "₹12,157.33 કૃ.રુ"
+    },
+    {
+     "k_en": "Total central aid till March 2024",
+     "k_gu": "માર્ચ 2024 સુધીનું કુલ કેન્દ્રિય સહાય",
+     "v_en": "₹15,146.27 crore",
+     "v_gu": "₹15,146.27 કૃ.રુ"
+    },
+    {
+     "k_en": "Revised cost estimate",
+     "k_gu": "સુધારેલ ખર્ચ અંદાજ",
+     "v_en": "₹30,436.95 crore (2023 price level)",
+     "v_gu": "₹30,436.95 કૃ.રુ (2023 કિંમત સ્તર)"
+    },
+    {
+     "k_en": "Irrigation cost covered",
+     "k_gu": "સિંચાઈ ખર્ચનું કવરેજ",
+     "v_en": "100% since 01‑Apr‑2014",
+     "v_gu": "01‑એપ્રિલ‑2014થી 100%"
+    }
+   ],
+   "points_en": [
+    "Central government bears full irrigation cost.",
+    "Phase‑I aims to store water up to +41.15 m.",
+    "Project will create 7.2 lakh acres of new irrigation."
+   ],
+   "points_gu": [
+    "કેન્દ્ર સિંચાઈ ખર્ચનું સંપૂર્ણ ભરણું કરે છે.",
+    "ચરણ‑Iમાં +41.15 મીટર સુધી પાણી સંગ્રહવાનું છે.",
+    "પ્રોજેક્ટ 7.2 લાખ એકર નવી સિંચાઈ સર્જશે."
+   ],
+   "context_en": "Polavaram project is a large inter‑state irrigation scheme under the Ministry of Water Resources, River Development and Ganga Rejuvenation, headquartered in New Delhi.",
+   "context_gu": "પોલાવરમ પ્રોજેક્ટ ભારતની મિનિસ્ટ્રી ઓફ વોટર રિસોર્સિસ, રિવર ડેવલપમેન્ટ એન્ડ ગંગા રિજૂવનેશન હેઠળનું મોટું આંતરરાજ્ય સિંચાઈ યોજના છે, જેનું મુખ્યાલય ન્યૂ ડેલીમાં છે.",
+   "remember_en": "Phase‑I cost revised to ₹30,436.95 crore with extra ₹12,157.33 crore grant.",
+   "remember_gu": "ચરણ‑I નો ખર્ચ સુધારીને ₹30,436.95 કૃ.રુ, વધારાનો ગ્રાન્ટ ₹12,157.33 કૃ.રુ.",
+   "why_en": "Exam may ask about central funding and cost sharing for major irrigation schemes.",
+   "why_gu": "પરીક્ષામાં મોટા સિંચાઈ યોજનાઓ માટે કેન્દ્રિય નાણાં અને ખર્ચ વહેંચાણ વિશે પ્રશ્નો હોઈ શકે.",
+   "details_en": "After being declared a national project, the Indian government has funded 100% of the irrigation component of the Polavaram National Irrigation Project since 1 April 2014. By March 2024 it had provided ₹15,146.27 crore in central assistance. In August 2024 the cabinet approved a revised cost of ₹30,436.95 crore for completing Phase‑I, which includes raising water storage to +41.15 metres and covering all civil works, land acquisition and rehabilitation. The approval added an extra central grant of ₹12,157.33 crore. During 2024‑26, ₹8,322.62 crore has already been released. Phase‑I will create 7.2 lakh acres of new irrigation and stabilise 10.13 lakh acres in the Godavari delta and 13 lakh acres in the Krishna delta.",
+   "details_gu": "રાષ્ટ્રીય પ્રોજેક્ટ તરીકે ઘોષિત થયા પછી, ભારત સરકાર 1 એપ્રિલ 2014થી પોલાવરમ રાષ્ટ્રીય સિંચાઈ પ્રોજેક્ટના સિંચાઈ ઘટકનો 100% ખર્ચ ભરે છે. માર્ચ 2024 સુધી કેન્દ્રિય સહાય તરીકે ₹15,146.27 કૃ.રુ આપવામાં આવી હતી. ઓગસ્ટ 2024માં કેબિનેટે ચરણ‑I પૂર્ણ કરવા માટે સુધારેલ ખર્ચ ₹30,436.95 કૃ.રુ મંજૂર કર્યો, જેમાં +41.15 મીટર સુધી પાણી સંગ્રહ અને તમામ સિવિલ કામ, જમીન અધિકરણ અને પુનર્વસતી સામેલ છે. આ મંજૂરીમાં વધારાનો કેન્દ્રિય ગ્રાન્ટ ₹12,157.33 કૃ.રુ સામેલ છે. 2024‑26 દરમિયાન પહેલેથી જ ₹8,322.62 કૃ.રુ જારી કરવામાં આવ્યા છે. ચરણ‑I 7.2 લાખ એકર નવી સિંચાઈ સર્જશે અને ગોદાવરી ડેલ્ટામાં 10.13 લાખ એકર અને કૃષ્ના ડેલ્ટામાં 13 લાખ એકર સ્થિર કરશે.",
+   "mcq": {
+    "q_en": "What amount of additional central grant was approved for Phase‑I of the Polavaram project in August 2024?",
+    "q_gu": "ઓગસ્ટ 2024માં પોલાવરમ પ્રોજેક્ટના ચરણ‑I માટે કેટલો વધારાનો કેન્દ્રિય ગ્રાન્ટ મંજૂર થયો?",
+    "o_en": [
+     "₹8,322.62 crore",
+     "₹12,157.33 crore",
+     "₹15,146.27 crore",
+     "₹30,436.95 crore"
+    ],
+    "o_gu": [
+     "₹8,322.62 કૃ.રુ",
+     "₹12,157.33 કૃ.રુ",
+     "₹15,146.27 કૃ.રુ",
+     "₹30,436.95 કૃ.રુ"
+    ],
+    "a": 1,
+    "e_en": "The cabinet approved an extra grant of ₹12,157.33 crore.",
+    "e_gu": "કેબિનેટે વધારાનો ગ્રાન્ટ ₹12,157.33 કૃ.રુ મંજૂર કર્યો."
+   },
+   "id": "ca-polavaram-irrigation-project-receives-additional-central-fun",
+   "source": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354624",
+   "exam": {
+    "score": 6,
+    "why": "Polavaram national irrigation project"
+   },
+   "sources": [
+    {
+     "name": "PIB, Government of India",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354624"
     }
    ],
    "by": "groq",
