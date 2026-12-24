@@ -20082,6 +20082,358 @@
    ],
    "by": "groq",
    "date": "2026-12-23"
+  },
+  {
+   "category": "science",
+   "title_en": "India installs 43 indigenous supercomputers under NSM",
+   "title_gu": "ભારતમાં રાષ્ટ્રીય સુપરકમ્પ્યુટિંગ મિશન હેઠળ ૪૩ દેશી સુપરકમ્પ્યુટર સ્થાપિત",
+   "summary_en": "The National Supercomputing Mission placed 43 home‑grown supercomputers with about 100 petaflops total capacity.",
+   "summary_gu": "રાષ્ટ્રીય સુપરકમ્પ્યુટિંગ મિશન હેઠળ કુલ ૧૦૦ પેટાફ્લોપ્સ ક્ષમતા ધરાવતા ૪૩ દેશી સુપરકમ્પ્યુટર સ્થાપિત થયા.",
+   "facts": [
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "43 indigenous supercomputers installed",
+     "v_gu": "૪૩ દેશી સુપરકમ્પ્યુટર સ્થાપિત"
+    },
+    {
+     "k_en": "Capacity",
+     "k_gu": "ક્ષમતા",
+     "v_en": "~100 petaflops total",
+     "v_gu": "લગભગ ૧૦૦ પેટાફ્લોપ્સ કુલ"
+    },
+    {
+     "k_en": "Mission",
+     "k_gu": "મિશન",
+     "v_en": "National Supercomputing Mission (NSM)",
+     "v_gu": "રાષ્ટ્રીય સુપરકમ્પ્યુટિંગ મિશન (NSM)"
+    },
+    {
+     "k_en": "Start year",
+     "k_gu": "શરૂઆત વર્ષ",
+     "v_en": "April 2015",
+     "v_gu": "એપ્રિલ ૨૦૧૫"
+    },
+    {
+     "k_en": "Beneficiaries",
+     "k_gu": "લાભાર્થીઓ",
+     "v_en": "19,000 researchers, 120+ startups/SMEs",
+     "v_gu": "૧૯,૦૦૦ સંશોધકો, ૧૨૦થી વધુ સ્ટાર્ટઅપ/એસએમઇ"
+    }
+   ],
+   "points_en": [
+    "Installed across IITs, IISc, C‑DAC and many tier‑II/III cities",
+    "Supports AI, genomics, flood forecasting and more",
+    "Training over 30,000 people in high‑performance computing"
+   ],
+   "points_gu": [
+    "IIT, IISc, C‑DAC અને અનેક ટિયર‑II/III શહેરોમાં સ્થાપિત",
+    "AI, જિનૉમિક્સ, પૂર આગાહી વગેરેમાં સહાય કરે છે",
+    "30,000થી વધુ લોકોને હાઇ‑પરફોર્મન્સ કમ્પ્યુટિંગમાં તાલીમ આપી"
+   ],
+   "context_en": "The NSM is run jointly by the Ministry of Electronics and Information Technology and the Department of Science and Technology.",
+   "context_gu": "NSM ને ઇલેક્ટ્રોનિક્સ અને માહિતી ટેકનોલોજી મંત્રાલય અને વિજ્ઞાન અને ટેકનોલોજી વિભાગ સાથે ચલાવે છે.",
+   "remember_en": "NSM started in 2015 with a 4,500 crore budget.",
+   "remember_gu": "NSM 2015માં 4,500 કરોડનું બજેટ સાથે શરૂ થયું.",
+   "why_en": "Exam may ask about India's self‑reliant supercomputing push.",
+   "why_gu": "પરીક્ષામાં ભારતની સ્વનિર્ભર સુપરકમ્પ્યુટિંગ પહેલ વિશે પ્રશ્નો આવી શકે.",
+   "details_en": "Under the National Supercomputing Mission, the government placed 43 indigenous supercomputers that together provide roughly 100 petaflops of computing power. The mission began in April 2015 with a budget of 4,500 crore rupees and is jointly implemented by the Ministry of Electronics and Information Technology and the Department of Science and Technology. The machines are installed at premier institutes like IITs, Indian Institute of Science, Centre for Development of Advanced Computing and also in many tier‑II and tier‑III cities. More than 19,000 researchers and over 120 startups, MSMEs and industries use these facilities, and over 30,000 students and professionals have received HPC training.",
+   "details_gu": "રાષ્ટ્રીય સુપરકમ્પ્યુટિંગ મિશન હેઠળ સરકારએ ૪૩ દેશી સુપરકમ્પ્યુટર સ્થાપિત કર્યા છે, જે કુલ અંદાજે ૧૦૦ પેટાફ્લોપ્સ કમ્પ્યુટિંગ શક્તિ આપે છે. મિશન એપ્રિલ ૨૦૧૫માં ૪,૫૦૦ કરોડનું બજેટ સાથે શરૂ થયું અને ઇલેક્ટ્રોનિક્સ અને માહિતી ટેકનોલોજી મંત્રાલય અને વિજ્ઞાન અને ટેકનોલોજી વિભાગ દ્વારા સંયુક્ત રીતે અમલમાં મૂકવામાં આવે છે. આ મશીનો IIT, ભારતીય વિજ્ઞાન સંસ્થા, સેન્ટર ફોર ડેવલપમેન્ટ ઓફ એડવાન્સ્ડ કમ્પ્યુટિંગ અને અનેક ટિયર‑II અને ટિયર‑III શહેરોમાં સ્થાપિત છે. ૧૯,૦૦૦થી વધુ સંશોધકો અને ૧૨૦થી વધુ સ્ટાર્ટઅપ, એસએમઇ અને ઉદ્યોગો આ સુવિધાનો ઉપયોગ કરે છે, અને ૩૦,૦૦૦થી વધુ વિદ્યાર્થીઓ અને વ્યાવસાયિકો ને HPC તાલીમ મળી છે.",
+   "mcq": {
+    "q_en": "How many indigenous supercomputers were installed under India's National Supercomputing Mission as of the latest report?",
+    "q_gu": "ભારતના રાષ્ટ્રીય સુપરકમ્પ્યુટિંગ મિશન હેઠળ કેટલા દેશી સુપરકમ્પ્યુટર સ્થાપિત થયા?",
+    "o_en": [
+     "30",
+     "43",
+     "55",
+     "70"
+    ],
+    "o_gu": [
+     "૩૦",
+     "૪૩",
+     "૫૫",
+     "૭૦"
+    ],
+    "a": 1,
+    "e_en": "The sources state 43 supercomputers were installed.",
+    "e_gu": "સ્રોતોમાં જણાવાયું છે કે ૪૩ સુપરકમ્પ્યુટર સ્થાપિત થયા."
+   },
+   "id": "ca-india-installs-43-indigenous-supercomputers-under-nsm",
+   "source": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354376",
+   "exam": {
+    "score": 9,
+    "why": "Indigenous supercomputers, major tech achievement"
+   },
+   "sources": [
+    {
+     "name": "PIB, Government of India",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354376"
+    }
+   ],
+   "by": "groq",
+   "date": "2026-12-24"
+  },
+  {
+   "category": "schemes",
+   "title_en": "Gujarat signs Jal Jeevan Mission 2.0 pact with Centre",
+   "title_gu": "ગુજરાતે કેન્દ્ર સાથે જલ જીવન મિશન 2.0 કરાર કર્યો",
+   "summary_en": "Gujarat government and the central government signed a pact to boost rural water supply under Jal Jeevan Mission 2.0.",
+   "summary_gu": "ગુજરાત સરકાર અને કેન્દ્ર સરકારએ જલ જીવન મિશન 2.0 હેઠળ ગ્રામિણ પાણી પુરવઠો મજબૂત કરવા કરાર કર્યો.",
+   "facts": [
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "**Jal Jeevan Mission 2.0**",
+     "v_gu": "**જલ જીવન મિશન 2.0**"
+    },
+    {
+     "k_en": "Who (State)",
+     "k_gu": "કોણ (રાજ્ય)",
+     "v_en": "**Gujarat government**",
+     "v_gu": "**ગુજરાત સરકાર**"
+    },
+    {
+     "k_en": "Who (Centre)",
+     "k_gu": "કોણ (કેન્દ્ર)",
+     "v_en": "**Government of India**",
+     "v_gu": "**કેન્દ્ર સરકાર**"
+    },
+    {
+     "k_en": "Purpose",
+     "k_gu": "હેતુ",
+     "v_en": "strengthen rural water supply system",
+     "v_gu": "ગ્રામિણ પાણી પુરવઠો મજબૂત કરવો"
+    }
+   ],
+   "points_en": [],
+   "points_gu": [],
+   "context_en": "Jal Jeevan Mission aims to provide safe drinking water to all rural households.",
+   "context_gu": "જલ જીવન મિશનનું લક્ષ્ય તમામ ગ્રામિણ ઘરોએ સુરક્ષિત પીવાના પાણીની સુવિધા આપવું છે.",
+   "remember_en": "Gujarat signed Jal Jeevan Mission 2.0 pact with Centre.",
+   "remember_gu": "ગુજરાતે કેન્દ્ર સાથે જલ જીવન મિશન 2.0 કરાર કર્યો.",
+   "why_en": "Exam may ask about new water‑supply schemes and inter‑governmental pacts.",
+   "why_gu": "પરીક્ષામાં નવા પાણી પુરવઠા યોજનાઓ અને કેન્દ્ર-રાજ્ય કરારો વિશે પ્રશ્નો આવી શકે છે.",
+   "details_en": "",
+   "details_gu": "",
+   "mcq": {
+    "q_en": "Which scheme did Gujarat and the Centre sign a pact for?",
+    "q_gu": "ગુજરાત અને કેન્દ્રએ કયા યોજનાનો કરાર કર્યો?",
+    "o_en": [
+     "Pradhan Mantri Awas Yojana",
+     "Jal Jeevan Mission 2.0",
+     "Swachh Bharat Mission",
+     "Pradhan Mantri Gram Sadak Yojana"
+    ],
+    "o_gu": [
+     "પ્રધાનમંત્રી આવાસ યોજના",
+     "જલ જીવન મિશન 2.0",
+     "સ્વચ્છ ભારત મિશન",
+     "પ્રધાનમંત્રી ગ્રામ માર્ગ યોજના"
+    ],
+    "a": 1,
+    "e_en": "The pact was for Jal Jeevan Mission 2.0.",
+    "e_gu": "કારણ કે કરાર જલ જીવન મિશન 2.0 માટે હતો."
+   },
+   "id": "ca-gujarat-signs-jal-jeevan-mission-2-0-pact-with-centre",
+   "source": "https://ddnews.gov.in/en/gujarat-signs-jal-jeevan-mission-2-0-pact-with-centre-to-strengthen-rural-water-supply-system/",
+   "exam": {
+    "score": 8,
+    "why": "Jal Jeevan Mission 2.0, key rural water scheme"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://ddnews.gov.in/en/gujarat-signs-jal-jeevan-mission-2-0-pact-with-centre-to-strengthen-rural-water-supply-system/"
+    }
+   ],
+   "by": "groq",
+   "date": "2026-12-24"
+  },
+  {
+   "category": "schemes",
+   "title_en": "Gujarat enrolls 2.68 lakh candidates in Craftsmen Training Scheme",
+   "title_gu": "ગુજરાતમાં 2.68 લાખ ઉમેદવારો ક્રાફ્ટસમેન ટ્રેનિંગ સ્કીમમાં નોંધાયા",
+   "summary_en": "During FY2024‑FY2026 Gujarat enrolled 2,68,055 candidates in the Craftsmen Training Scheme and added 32 new‑age courses.",
+   "summary_gu": "FY2024‑FY2026 દરમિયાન ગુજરાતમાં ક્રાફ્ટસમેન ટ્રેનિંગ સ્કીમમાં 2,68,055 ઉમેદવારો નોંધાયા અને 32 નવા કોર્સ ઉમેરાયા.",
+   "facts": [
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "Craftsmen Training Scheme enrolments",
+     "v_gu": "ક્રાફ્ટસમેન ટ્રેનિંગ સ્કીમમાં નોંધાણીઓ"
+    },
+    {
+     "k_en": "Number",
+     "k_gu": "સંખ્યા",
+     "v_en": "2,68,055 candidates",
+     "v_gu": "2,68,055 ઉમેદવારો"
+    },
+    {
+     "k_en": "Period",
+     "k_gu": "સમયગાળો",
+     "v_en": "FY2024‑FY2026",
+     "v_gu": "વિત્તીય વર્ષ 2024‑2026"
+    },
+    {
+     "k_en": "New courses",
+     "k_gu": "નવા કોર્સ",
+     "v_en": "32 new‑age courses",
+     "v_gu": "32 નવા‑યુગના કોર્સ"
+    },
+    {
+     "k_en": "Minister",
+     "k_gu": "મંત્રાલય",
+     "v_en": "Shri Jayant Chaudhary, MoS (Independent Charge) Skill Development",
+     "v_gu": "શ્રી જયંત ચૌધરી, કૌશલ્ય વિકાસ મંત્રાલયના સ્વતંત્ર ચાર્જ ધરાવતા રાજ્યમંત્રી"
+    },
+    {
+     "k_en": "ITIs",
+     "k_gu": "આઈટીઆઈ",
+     "v_en": "474 ITIs in 33 districts (272 govt, 202 private)",
+     "v_gu": "33 જિલ્લાઓમાં 474 આઈટીઆઈ (272 સરકારી, 202 ખાનગી)"
+    }
+   ],
+   "points_en": [
+    "2,84,386 candidates were engaged in the National Apprenticeship Promotion Scheme.",
+    "60,686 trainees completed Pradhan Mantri Kaushal Vikas Yojana.",
+    "43,360 trainees attended Jan Shikshan Sansthan programmes."
+   ],
+   "points_gu": [
+    "2,84,386 ઉમેદવારો નેશનલ એપ્રીન્ટિસશિપ પ્રમોશન સ્કીમમાં જોડાયા.",
+    "60,686 તાલીમાર્થીઓ પ્રધાનમંત્રી કૌશલ્ય વિકાસ યોજના પૂર્ણ કરી.",
+    "43,360 તાલીમાર્થીઓ જાન શિક્ષણ સંસ્થા કાર્યક્રમોમાં ભાગ લીધા."
+   ],
+   "context_en": "The Craftsmen Training Scheme (CTS) is a central government programme delivering skill training through Industrial Training Institutes.",
+   "context_gu": "ક્રાફ્ટસમેન ટ્રેનિંગ સ્કીમ (CTS) કેન્દ્ર સરકારનું કૌશલ્ય તાલીમ કાર્યક્રમ છે, જે આઈટીઆઈ દ્વારા ચલાવવામાં આવે છે.",
+   "remember_en": "2.68 lakh CTS enrolments in Gujarat FY24‑26.",
+   "remember_gu": "FY24‑26માં ગુજરાતમાં 2.68 લાખ CTS નોંધાણીઓ.",
+   "why_en": "Shows Gujarat’s scale of skill‑development efforts for exam questions.",
+   "why_gu": "પરીક્ષાના પ્રશ્નો માટે ગુજરાતની કૌશલ્ય વિકાસની વ્યાપકતા દર્શાવે છે.",
+   "details_en": "From FY2024 to FY2026 Gujarat recorded 2,68,055 enrolments in the Craftsmen Training Scheme, a key part of the Skill India Mission. The Directorate General of Training added 32 new‑age courses such as Semiconductor Technician and Industrial Robotics. The state has 474 Industrial Training Institutes across 33 districts, with 272 government and 202 private institutes. In the same period, 2,84,386 candidates joined the National Apprenticeship Promotion Scheme, 60,686 completed training under Pradhan Mantri Kaushal Vikas Yojana and 43,360 under Jan Shikshan Sansthan.",
+   "details_gu": "FY2024‑FY2026 દરમિયાન ગુજરાતમાં ક્રાફ્ટસમેન ટ્રેનિંગ સ્કીમમાં 2,68,055 ઉમેદવારો નોંધાયા, જે સ્કિલ ઇન્ડિયા મિશનનું મહત્વપૂર્ણ ભાગ છે. ડિરેક્ટોરેટ જનરલ ઓફ ટ્રેનિંગે સેમિકન્ડક્ટર ટેકનિશિયન અને ઇન્ડસ્ટ્રીયલ રોબોટિક્સ જેવા 32 નવા‑યુગના કોર્સ ઉમેર્યા. રાજ્યમાં 33 જિલ્લાઓમાં 474 આઈટીઆઈ છે, જેમાં 272 સરકારી અને 202 ખાનગી છે. એ જ સમયગાળામાં 2,84,386 ઉમેદવારો નેશનલ એપ્રીન્ટિસશિપ પ્રમોશન સ્કીમમાં જોડાયા, 60,686 પ્રધાનમંત્રી કૌશલ્ય વિકાસ યોજના પૂર્ણ કરી અને 43,360 જાન શિક્ષણ સંસ્થા કાર્યક્રમોમાં ભાગ લીધો.",
+   "mcq": {
+    "q_en": "How many candidates were enrolled in Gujarat’s Craftsmen Training Scheme during FY2024‑FY2026?",
+    "q_gu": "FY2024‑FY2026 દરમિયાન ગુજરાતની ક્રાફ્ટસમેન ટ્રેનિંગ સ્કીમમાં કેટલા ઉમેદવારો નોંધાયા?",
+    "o_en": [
+     "2,68,055",
+     "2,84,386",
+     "60,686",
+     "43,360"
+    ],
+    "o_gu": [
+     "2,68,055",
+     "2,84,386",
+     "60,686",
+     "43,360"
+    ],
+    "a": 0,
+    "e_en": "The source states 2,68,055 CTS enrolments.",
+    "e_gu": "સ્રોતમાં 2,68,055 CTS નોંધાણીઓ દર્શાવવામાં આવી છે."
+   },
+   "id": "ca-gujarat-enrolls-2-68-lakh-candidates-in-craftsmen-training-s",
+   "source": "https://deshgujarat.com/2026/12/23/2-68-lakh-enrolments-under-craftsmen-training-scheme-in-gujarat-govt-to-rs-mp-nathwani/",
+   "exam": {
+    "score": 7,
+    "why": "Craftsmen Training enrolments, skill development scheme"
+   },
+   "sources": [
+    {
+     "name": "Google News: schemes, appointments, MoUs",
+     "url": "https://deshgujarat.com/2026/12/23/2-68-lakh-enrolments-under-craftsmen-training-scheme-in-gujarat-govt-to-rs-mp-nathwani/"
+    }
+   ],
+   "by": "groq",
+   "date": "2026-12-24"
+  },
+  {
+   "category": "schemes",
+   "title_en": "Centre rejects full farm loan waiver for Gujarat farmers",
+   "title_gu": "કેન્દ્રે ગુજરાત ખેડૂતો માટે સંપૂર્ણ કૃષિ લોન માફી નકારી",
+   "summary_en": "The central government said it will not waive farm loans for Gujarat farmers despite their heavy debt.",
+   "summary_gu": "કેન્દ્ર સરકારએ ગુજરાતના ખેડૂતોની મોટી દેવામાં હોવા છતાં સંપૂર્ણ કૃષિ લોન માફી નકારી.",
+   "facts": [
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "Full farm loan waiver rejected",
+     "v_gu": "સંપૂર્ણ કૃષિ લોન માફી નકારી"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "Gujarat state",
+     "v_gu": "ગુજરાત"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "31 March 2026 (data cut‑off)",
+     "v_gu": "૩૧ માર્ચ ૨૦૨૬ (ડેટા કટ‑ઓફ)"
+    },
+    {
+     "k_en": "Amount",
+     "k_gu": "રકમ",
+     "v_en": "₹ 74,176.52 crore public‑sector farm debt",
+     "v_gu": "₹ ૭૪,૧૭૭૬.૫૨ કૃ. જાહેર ક્ષેત્રની કૃષિ દેવું"
+    },
+    {
+     "k_en": "Rank",
+     "k_gu": "ક્રમ",
+     "v_en": "10th among Indian states",
+     "v_gu": "ભારતમાં ૧૦મો ક્રમ"
+    }
+   ],
+   "points_en": [
+    "Total farm debt could exceed ₹ 1 lakh crore when cooperative and private loans are added.",
+    "Farmers face high input costs and low crop prices.",
+    "The decision may affect upcoming election promises."
+   ],
+   "points_gu": [
+    "સહકારી અને ખાનગી લોન ઉમેરવાથી કુલ દેવું ₹ ૧ લાખ કરોડથી વધુ થઈ શકે.",
+    "ખેતરોને ઇનપુટ ખર્ચ ઊંચો અને પાકની કિંમતો નીચી છે.",
+    "નિર્ણયથી આવનારી ચૂંટણીની વચનો પર અસર પડી શકે."
+   ],
+   "context_en": "The Ministry of Finance (central) publishes periodic reports on agricultural credit outstanding with public‑sector banks.",
+   "context_gu": "કેન્દ્રિય નાણાં મંત્રાલય જાહેર ક્ષેત્રની બેંકો સાથે બાકી કૃષિ ક્રેડિટની નિયમિત રિપોર્ટો પ્રકાશિત કરે છે.",
+   "remember_en": "Gujarat's public‑sector farm debt: ₹ 74,176.52 crore (31 Mar 2026).",
+   "remember_gu": "ગુજરાતનું જાહેર ક્ષેત્રનું કૃષિ દેવું: ₹ ૭૪,૧૭૭૬.૫૨ કૃ. (૩૧ માર્ચ ૨૦૨૬).",
+   "why_en": "Exam may ask about loan‑waiver policies and state‑wise debt rankings.",
+   "why_gu": "પરીક્ષામાં લોન માફી નીતિ અને રાજ્ય મુજબ દેવાના ક્રમ વિશે પ્રશ્નો હોઈ શકે.",
+   "details_en": "The central Ministry of Finance reported that as of 31 March 2026, public‑sector banks owed Gujarat farmers ₹ 74,176.52 crore in agricultural loans. Including cooperative societies, district cooperative banks and private lenders, the total debt could cross ₹ 1 lakh crore. Despite farmers' pleas, the centre stated that a full loan waiver is not under consideration. Gujarat ranks tenth among Indian states in public‑sector farm debt, reflecting the severe financial stress on its cultivators caused by high input prices, low crop rates and adverse weather.",
+   "details_gu": "કેન્દ્રિય નાણાં મંત્રાલયે ૩૧ માર્ચ ૨૦૨૬ સુધીમાં જાહેર ક્ષેત્રની બેંકો દ્વારા ગુજરાતના ખેડૂતોને આપેલી કૃષિ લોનનું બાકી રકમ ₹ ૭૪,૧૭૭૬.૫૨ કૃ. જાહેર ક્ષેત્રની આંકડાઓમાં રાજ્ય ૧૦મો ક્રમમાં છે. સહકારી મંડળીઓ, જિલ્લા સહકારી બેંકો અને ખાનગી બેંકોની બાકી રકમ ઉમેરવાથી કુલ દેવું ₹ ૧ લાખ કરોડથી વધુ થઈ શકે છે. ખેડૂતોની માંગો છતાં કેન્દ્રએ સંપૂર્ણ લોન માફીનું વિચારણામાં ન હોવાનો સ્પષ્ટ કર્યો છે. ઊંચા ઇનપુટ ખર્ચ, નીચા પાક ભાવ અને ખરાબ હવામાન ખેડૂતોની આર્થિક સ્થિતિને બગાડે છે.",
+   "mcq": {
+    "q_en": "What amount of public‑sector agricultural loan was outstanding for Gujarat farmers as of 31 March 2026?",
+    "q_gu": "૩૧ માર્ચ ૨૦૨૬ સુધીમાં ગુજરાતના ખેડૂતો માટે જાહેર ક્ષેત્રની કૃષિ લોનની બાકી રકમ કેટલી હતી?",
+    "o_en": [
+     "₹ 50,000 crore",
+     "₹ 74,176.52 crore",
+     "₹ 90,000 crore",
+     "₹ 1 lakh crore"
+    ],
+    "o_gu": [
+     "₹ ૫૦,૦૦૦ કૃ.",
+     "₹ ૭૪,૧૭૭૬.૫૨ કૃ.",
+     "₹ ૯૦,૦૦૦ કૃ.",
+     "₹ ૧ લાખ કૃ."
+    ],
+    "a": 1,
+    "e_en": "The Ministry of Finance data shows ₹ 74,176.52 crore.",
+    "e_gu": "નાણાં મંત્રાલયના ડેટા મુજબ ₹ ૭૪,૧૭૭૬.૫૨ કૃ. છે."
+   },
+   "id": "ca-centre-rejects-full-farm-loan-waiver-for-gujarat-farmers",
+   "source": "https://www.gujaratsamachar.com/news/gandhinagar/Gujarat-Farmers-Farm-Loan-Debt-Hits-Rs-74176-Crore-Centre-Rules-Out-Loan-Waiver-80433626918",
+   "exam": {
+    "score": 6,
+    "why": "Farm loan waiver denial, agriculture policy"
+   },
+   "sources": [
+    {
+     "name": "Google News (ગુજરાતી)",
+     "url": "https://www.gujaratsamachar.com/news/gandhinagar/Gujarat-Farmers-Farm-Loan-Debt-Hits-Rs-74176-Crore-Centre-Rules-Out-Loan-Waiver-80433626918"
+    }
+   ],
+   "by": "groq",
+   "date": "2026-12-24"
   }
  ]
 }
