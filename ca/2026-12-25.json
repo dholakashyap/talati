@@ -249,6 +249,168 @@
    "by": "groq"
   },
   {
+   "category": "schemes",
+   "title_en": "Gujarat launches Viksit Gujarat Semiconductor Policy 2.0",
+   "title_gu": "ગુજરાતે વિકસિત ગુજરાત સેમિકન્ડક્ટર નીતિ 2.0 શરૂ કરી",
+   "summary_en": "The Gujarat Government introduced the Viksit Gujarat Semiconductor Policy 2.0 to boost semiconductor manufacturing.",
+   "summary_gu": "ગુજરાત સરકારે સેમિકન્ડક્ટર ઉત્પાદન વધારવા માટે વિકસિત ગુજરાત સેમિકન્ડક્ટર નીતિ 2.0 શરૂ કરી.",
+   "facts": [
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "Gujarat Government",
+     "v_gu": "ગુજરાત સરકાર"
+    },
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "Viksit Gujarat Semiconductor Policy 2.0",
+     "v_gu": "વિકસિત ગુજરાત સેમિકન્ડક્ટર નીતિ 2.0"
+    },
+    {
+     "k_en": "Purpose",
+     "k_gu": "મુદ્દો",
+     "v_en": "Boost semiconductor manufacturing in Gujarat",
+     "v_gu": "ગુજરાતમાં સેમિકન્ડક્ટર ઉત્પાદન વધારવું"
+    }
+   ],
+   "points_en": [],
+   "points_gu": [],
+   "context_en": "Gujarat is a western Indian state with a strong industrial base.",
+   "context_gu": "ગુજરાત પશ્ચિમ ભારતમાં આવેલો રાજ્ય છે, જેનું ઔદ્યોગિક આધાર મજબૂત છે.",
+   "remember_en": "Viksit Gujarat Semiconductor Policy 2.0 aims at chip production.",
+   "remember_gu": "વિકસિત ગુજરાત સેમિકન્ડક્ટર નીતિ 2.0 ચિપ ઉત્પાદન માટે છે.",
+   "why_en": "Semiconductor policy shows Gujarat’s focus on high‑tech growth.",
+   "why_gu": "સેમિકન્ડક્ટર નીતિ ગુજરાતની ઉચ્ચ‑ટેક વૃદ્ધિ પર ધ્યાન દર્શાવે છે.",
+   "details_en": "",
+   "details_gu": "",
+   "mcq": {
+    "q_en": "What is the name of the policy Gujarat launched to promote semiconductor manufacturing?",
+    "q_gu": "ગુજરાતે સેમિકન્ડક્ટર ઉત્પાદન પ્રોત્સાહિત કરવા માટે કઈ નીતિ શરૂ કરી?",
+    "o_en": [
+     "Viksit Gujarat Semiconductor Policy 2.0",
+     "Gujarat Tech Initiative",
+     "Semiconductor Growth Scheme",
+     "Industrial Boost Plan"
+    ],
+    "o_gu": [
+     "વિકસિત ગુજરાત સેમિકન્ડક્ટર નીતિ 2.0",
+     "ગુજરાત ટેક પહેલ",
+     "સેમિકન્ડક્ટર વૃદ્ધિ યોજના",
+     "ઔદ્યોગિક બૂસ્ટ યોજના"
+    ],
+    "a": 0,
+    "e_en": "The policy launched is called Viksit Gujarat Semiconductor Policy 2.0.",
+    "e_gu": "શરૂ કરેલી નીતિનું નામ વિકસિત ગુજરાત સેમિકન્ડક્ટર નીતિ 2.0 છે."
+   },
+   "id": "ca-gujarat-launches-viksit-gujarat-semiconductor-policy-2-0",
+   "source": "https://newsonair.gov.in/gujarat-government-launches-viksit-gujarat-semiconductor-policy-2-0/",
+   "exam": {
+    "score": 7,
+    "why": "Launch of Semiconductor Policy 2.0"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://newsonair.gov.in/gujarat-government-launches-viksit-gujarat-semiconductor-policy-2-0/"
+    }
+   ],
+   "by": "groq"
+  },
+  {
+   "category": "schemes",
+   "title_en": "Gujarat launches tribal development projects and women‑empowerment initiatives",
+   "title_gu": "ગુજરાતે tribal વિકાસ પ્રોજેક્ટ અને સ્ત્રી સશક્તિકરણ પહેલ શરૂ કરી",
+   "summary_en": "The Gujarat government announced projects worth over Rs 2,300 crore for tribal districts and introduced Johar Cafes and Shabari Booths to help tribal women earn livelihoods.",
+   "summary_gu": "ગુજરાત સરકારએ tribal જિલ્લાઓ માટે રૂ. 2,300 કરોડથી વધુ પ્રોજેક્ટ્સની જાહેરાત કરી અને tribal સ્ત્રીઓ માટે જોહર કેફે અને શબરી બૂથ્સ શરૂ કર્યા.",
+   "facts": [
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "Chief Minister Bhupendra Patel",
+     "v_gu": "મુખ्यमंत्री ભુપેન્દ્ર પટેલ"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "16 November 2023",
+     "v_gu": "16 નવેમ્બર 2023"
+    },
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "Tribal Development Plan worth > Rs 2,300 crore",
+     "v_gu": "Rs 2,300 ક્રોરથી વધુ tribal વિકાસ યોજના"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "14 tribal districts, e.g., Chhota Udepur",
+     "v_gu": "14 tribal જિલ્લાઓ, જેમ કે છોટા ઉદેપુર"
+    },
+    {
+     "k_en": "How many",
+     "k_gu": "કેટલા",
+     "v_en": "18,828 forest‑rights beneficiaries",
+     "v_gu": "18,828 જંગલ અધિકારો લાભાર્થીઓ"
+    }
+   ],
+   "points_en": [
+    "Johar Cafes serve tea, coffee and snacks in tribal areas.",
+    "Shabari Booths provide market space for tribal women’s products.",
+    "Chhota Udepur identified as sports and food‑processing hub."
+   ],
+   "points_gu": [
+    "જોહર કેફેમાં ચા, કૉફી અને નાસ્તા મળે છે.",
+    "શબરી બૂથ્સમાં tribal સ્ત્રીઓના ઉત્પાદનોનું વેચાણ થાય છે.",
+    "છોટા ઉદેપુરને રમતગમત અને ખોરાક પ્રોસેસિંગ હબ તરીકે પસંદ કરવામાં આવ્યું."
+   ],
+   "context_en": "The Tribal Development Ministry of Gujarat implements schemes for tribal welfare; the Forest Rights Act (2006) recognises forest land rights of pre‑2005 cultivators.",
+   "context_gu": "ગુજરાતનું Tribal Development મંત્રાલય tribal કલ્યાણ માટે યોજનાઓ ચલાવે છે; 2006નું જંગલ અધિકારો અધિનિયમ 2005 પહેલાંની ખેતી કરનારાઓને અધિકારો આપે છે.",
+   "remember_en": "Tribal plan: >Rs 2,300 crore, Johar Cafes, 18,828 forest rights.",
+   "remember_gu": "Tribal યોજના: >Rs 2,300 ક્રોર, જોહર કેફે, 18,828 જંગલ અધિકારો.",
+   "why_en": "Exam may ask amounts, dates, and new women‑empowerment schemes.",
+   "why_gu": "પરીક્ષામાં રકમ, તારીખ અને સ્ત્રી સશક્તિકરણ યોજનાઓ પૂછાઈ શકે.",
+   "details_en": "On 16 November 2023, Chief Minister Bhupendra Patel announced a Tribal Development Plan covering 14 tribal districts with projects worth more than Rs 2,300 crore. The plan includes infrastructure like roads, irrigation, schools and health centres. To boost tribal women’s income, the government launched Johar Cafes, such as the one in Vansda run by Satya Sai Sakhi Mandal, and Shabari Booths that sell women‑made products. It also began issuing Forest Rights Act certificates to 18,828 tribal families who cultivated forest land before 2005. In Chhota Udepur, the package adds check dams, student hostels and new roads, aiming to create a sports and food‑processing hub.",
+   "details_gu": "16 નવેમ્બર 2023ને મુખ્યમંત્રી ભુપેન્દ્ર પટેલે 14 tribal જિલ્લાઓ માટે રૂ. 2,300 ક્રોરથી વધુ પ્રોજેક્ટ્સ સાથે Tribal Development યોજના જાહેર કરી. યોજનામાં રસ્તા, સિંચાઈ, શાળા અને આરોગ્ય કેન્દ્રો જેવા ઈન્ફ્રાસ્ટ્રક્ચર શામેલ છે. tribal સ્ત્રીઓની આવક વધારવા માટે જોહર કેફે (વંસદા માં Satya Sai Sakhi Mandal દ્વારા ચલાવેલું) અને શબરી બૂથ્સ શરૂ કરવામાં આવ્યા. additionally, 2005 પહેલાં જંગલ જમીન ઉપજાવતા 18,828 પરિવારોને Forest Rights Act પ્રમાણપત્રો આપવામાં આવ્યા. છોટા ઉદેપુરમાં ચેક ડેમ, વિદ્યાર્થી હોસ્ટેલ અને નવા રસ્તાઓ સાથે રમતગમત અને ખોરાક પ્રોસેસિંગ હબ બનાવવાનો હેતુ છે.",
+   "mcq": {
+    "q_en": "Which scheme was introduced to help tribal women earn livelihoods in Gujarat’s 2023 tribal plan?",
+    "q_gu": "2023ની Gujarat tribal યોજનામાં tribal સ્ત્રીઓને આવક મેળવવામાં મદદ કરવા કઈ યોજના રજૂ કરવામાં આવી?",
+    "o_en": [
+     "Johar Cafes",
+     "Smart Schools",
+     "Solar Power Projects",
+     "Urban Housing Scheme"
+    ],
+    "o_gu": [
+     "જોહર કેફે",
+     "સ્માર્ટ સ્કૂલ્સ",
+     "સોલર પાવર પ્રોજેક્ટ્સ",
+     "શહેરી રહેણાંક યોજના"
+    ],
+    "a": 0,
+    "e_en": "Johar Cafes were launched to provide tea, coffee and snacks operated by tribal women groups.",
+    "e_gu": "જોહર કેફે tribal સ્ત્રી જૂથો દ્વારા ચા, કૉફી અને નાસ્તા આપવા માટે શરૂ કરવામાં આવ્યા."
+   },
+   "id": "ca-gujarat-launches-tribal-development-projects-and-women-empow",
+   "source": "https://menafn.com/1112164954/Gujarats-Tribal-Development-Plan-Focuses-On-Forest-Rights-Womens-Economic-Independence",
+   "exam": {
+    "score": 7,
+    "why": "Tribal Development Plan focus areas"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://menafn.com/1112164954/Gujarats-Tribal-Development-Plan-Focuses-On-Forest-Rights-Womens-Economic-Independence"
+    },
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://www.socialnews.xyz/2026/12/25/gujarats-tribal-development-plan-focuses-on-forest-rights-womens-economic-independence/?utm_source=rss&utm_medium=rss&utm_campaign=gujarats-tribal-development-plan-focuses-on-forest-rights-womens-economic-independence"
+    }
+   ],
+   "by": "groq"
+  },
+  {
    "category": "gujarat",
    "title_en": "Gujarat records Rs 2,500 crore works in three days",
    "title_gu": "ગુજરાતે ત્રણ દિવસમાં ૨,૫૦૦ કરોડનું કામ નોંધ્યું",
@@ -653,6 +815,95 @@
     {
      "name": "Business Standard (Economy)",
      "url": "https://www.business-standard.com/economy/news/higher-nominal-gdp-growth-may-give-centre-states-fiscal-room-rbi-paper-126122500572_1.html"
+    }
+   ],
+   "by": "groq"
+  },
+  {
+   "category": "schemes",
+   "title_en": "New Indian Standard for Plastic Foodware for Children Released",
+   "title_gu": "બાળકો માટે પ્લાસ્ટિક ખોરાકવેરનો નવો ભારતીય ધોરણ રજૂ થયો",
+   "summary_en": "The Bureau of Indian Standards issued IS 20326:2026 for plastic food‑ware used by children, banning BPA and PVC and limiting heavy‑metal leaching.",
+   "summary_gu": "ભારતીય માનક બ્યુરોએ IS 20326:2026 નામનો નવો ધોરણ જાહેર કર્યો, જે બાળકો માટે પ્લાસ્ટિક ખોરાકવેરમાં BPA અને PVC પર પ્રતિબંધ અને ભારે ધાતુઓની લીકેજને મર્યાદિત કરે છે.",
+   "facts": [
+    {
+     "k_en": "Organisation",
+     "k_gu": "સંસ્થા",
+     "v_en": "Bureau of Indian Standards (BIS)",
+     "v_gu": "ભારતીય માનક બ્યુરો (BIS)"
+    },
+    {
+     "k_en": "Standard code",
+     "k_gu": "માપદંડ કોડ",
+     "v_en": "IS 20326:2026",
+     "v_gu": "IS 20326:2026"
+    },
+    {
+     "k_en": "Scope",
+     "k_gu": "વિસ્તાર",
+     "v_en": "Plastic bowls, cups, straws, cutlery for children",
+     "v_gu": "બાળકો માટે પ્લાસ્ટિક કટોરા, કપ, સ્ટ્રો, કટલરી"
+    },
+    {
+     "k_en": "Prohibited substances",
+     "k_gu": "પ્રતિબંધિત પદાર્થો",
+     "v_en": "Bisphenol A (BPA) and polyvinyl chloride (PVC)",
+     "v_gu": "બિસ્ફેનોલ એ (BPA) અને પોલિવિનાઇલ ક્લોરાઇડ (PVC)"
+    },
+    {
+     "k_en": "Heavy metals limited",
+     "k_gu": "મર્યાદિત ભારે ધાતુઓ",
+     "v_en": "Lead, cadmium, mercury, chromium, arsenic",
+     "v_gu": "સીસ, કેડમિયમ, પારો, ક્રોમિયમ, આર્સેનિક"
+    }
+   ],
+   "points_en": [
+    "Tests include leaching, drop resistance and durability.",
+    "Only virgin plastic material may be used.",
+    "Products must have smooth edges and no sharp parts."
+   ],
+   "points_gu": [
+    "પરીક્ષણમાં લીકેજ, પડતી વખતે પ્રતિરોધ અને ટકાઉપણું સામેલ છે.",
+    "માત્ર નવું (વર્જિન) પ્લાસ્ટિક સામગ્રી ઉપયોગમાં લેવાય.",
+    "ઉત્પાદનોમાં નરમ કિનારા અને કોઈ તીક્ષ્ણ ભાગ ન હોવો જોઈએ."
+   ],
+   "context_en": "BIS is India’s national standards body, headquartered in New Delhi, and issues standards for safety and quality of products.",
+   "context_gu": "BIS ભારતનું રાષ્ટ્રીય ધોરણ સંસ્થા છે, જેનું મુખ્યાલય ન્યૂ દિલ્હી માં છે અને ઉત્પાદનોની સુરક્ષા અને ગુણવત્તા માટે ધોરણો જારી કરે છે.",
+   "remember_en": "IS 20326:2026 bans BPA and PVC in children’s plastic foodware.",
+   "remember_gu": "IS 20326:2026 માં BPA અને PVC પર પ્રતિબંધ છે.",
+   "why_en": "Exam may ask about new safety standards for children’s plastic items.",
+   "why_gu": "પરીક્ષામાં બાળકો માટેના પ્લાસ્ટિક ઉત્પાદનોની નવી સુરક્ષા ધોરણો વિશે પ્રશ્નો હોઈ શકે.",
+   "details_en": "On 25 December 2026, the Bureau of Indian Standards released Indian Standard IS 20326:2026 for plastic food‑ware and cutlery intended for children. The standard aims to improve safety, quality and durability of items such as bowls, plates, cups, mugs, glasses, sipping bottles, straws, spouts, storage containers and cutlery. It mandates the use of virgin plastic, bans bisphenol A (BPA) and polyvinyl chloride (PVC), and sets strict limits on leaching of heavy metals like lead, cadmium, mercury, chromium and arsenic. Products must pass tests for chemical leaching, leakage, drop resistance and long‑term durability, and must have smooth, non‑sharp edges. Certification under the BIS conformity assessment scheme allows the BIS mark on compliant products.",
+   "details_gu": "25 ડિસેમ્બર 2026 ના રોજ, ભારતીય માનક બ્યુરોએ બાળકો માટેના પ્લાસ્ટિક ખોરાકવેર અને કટલરી માટે ભારતીય ધોરણ IS 20326:2026 જાહેર કર્યો. આ ધોરણ કટોરા, પ્લેટ, કપ, મગ, ગ્લાસ, સિપિંગ બોટલ, સ્ટ્રો, નળ, સ્ટોરેજ કન્ટેનર અને કટલરી જેવી વસ્તુઓની સુરક્ષા, ગુણવત્તા અને ટકાઉપણું સુધારવા માટે છે. તેમાં નવું (વર્જિન) પ્લાસ્ટિક ઉપયોગ, BPA અને PVC પર પ્રતિબંધ, અને સીસ, કેડમિયમ, પારો, ક્રોમિયમ, આર્સેનિક જેવા ભારે ધાતુઓની લીકેજ માટે કડક મર્યાદા નક્કી કરવામાં આવી છે. ઉત્પાદનોને રસાયણિક લીકેજ, લીકેજ, પડતી વખતે પ્રતિરોધ અને લાંબા સમયની ટકાઉપણાની પરીક્ષા પાસ કરવી પડે છે, અને કિનારા નરમ અને તીક્ષ્ણ ન હોવા જોઈએ. BIS અનુરૂપતા મૂલ્યાંકન યોજના હેઠળ પ્રમાણિત ઉત્પાદનો પર BIS ચિહ્ન લગાવી શકાય છે.",
+   "mcq": {
+    "q_en": "Which substances are prohibited in the new BIS standard IS 20326:2026 for children’s plastic foodware?",
+    "q_gu": "બાળકો માટેના પ્લાસ્ટિક ખોરાકવેર માટે નવા BIS ધોરણ IS 20326:2026 માં કયા પદાર્થો પ્રતિબંધિત છે?",
+    "o_en": [
+     "Phthalates and lead",
+     "Bisphenol A and polyvinyl chloride",
+     "Formaldehyde and cadmium",
+     "Styrene and mercury"
+    ],
+    "o_gu": [
+     "ફ્થાલેટ્સ અને સીસ",
+     "બિસ્ફેનોલ એ અને પોલિવિનાઇલ ક્લોરાઇડ",
+     "ફોર્માલ્ડેહાઇડ અને કેડમિયમ",
+     "સ્ટાયરીન અને પારો"
+    ],
+    "a": 1,
+    "e_en": "The standard bans BPA and PVC.",
+    "e_gu": "ધોરણ BPA અને PVC પર પ્રતિબંધ મૂકે છે."
+   },
+   "id": "ca-new-indian-standard-for-plastic-foodware-for-children-releas",
+   "source": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355394",
+   "exam": {
+    "score": 6,
+    "why": "New BIS standard for plastic tableware"
+   },
+   "sources": [
+    {
+     "name": "PIB, Government of India",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355394"
     }
    ],
    "by": "groq"
