@@ -180,6 +180,75 @@
    "by": "groq"
   },
   {
+   "category": "schemes",
+   "title_en": "Gujarat launches City Gas Distribution Policy 2026",
+   "title_gu": "ગુજરાતે ૨૦૨૬નું સિટી ગેસ વિતરણ નીતિ શરૂ કરી",
+   "summary_en": "The Gujarat chief minister introduced the Gujarat City Gas Distribution Policy, 2026 on Good Governance Day.",
+   "summary_gu": "ગુજરાતના મુખ્યમંત્રીએ ગૂડ ગવર્નન્સ ડે પર ગુજરાત સિટી ગેસ ડિસ્ટ્રિબ્યુશન પોલિસી, ૨૦૨૬ રજૂ કરી.",
+   "facts": [
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "Gujarat chief minister",
+     "v_gu": "ગુજરાત મુખ્યમંત્રી"
+    },
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "Gujarat City Gas Distribution Policy, 2026",
+     "v_gu": "ગુજરાત સિટી ગેસ ડિસ્ટ્રિબ્યુશન પોલિસી, ૨૦૨૬"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "Good Governance Day",
+     "v_gu": "ગૂડ ગવર્નન્સ ડે"
+    }
+   ],
+   "points_en": [],
+   "points_gu": [],
+   "context_en": "",
+   "context_gu": "",
+   "remember_en": "Policy launched on Good Governance Day by Gujarat CM.",
+   "remember_gu": "પોલિસી ગૂડ ગવર્નન્સ ડે પર ગુજરાત મુખ્યમંત્રી દ્વારા શરૂ.",
+   "why_en": "Shows state focus on urban gas infrastructure for 2026.",
+   "why_gu": "રાજ્યની ૨૦૨૬ માટે શહેરી ગેસ ઈન્ફ્રાસ્ટ્રક્ચર પર ધ્યાન દર્શાવે છે.",
+   "details_en": "",
+   "details_gu": "",
+   "mcq": {
+    "q_en": "On which day was the Gujarat City Gas Distribution Policy, 2026 launched?",
+    "q_gu": "ગુજરાત સિટી ગેસ ડિસ્ટ્રિબ્યુશન પોલિસી, ૨૦૨૬ કયા દિવસે શરૂ કરવામાં આવી?",
+    "o_en": [
+     "Independence Day",
+     "Republic Day",
+     "Good Governance Day",
+     "Gandhi Jayanti"
+    ],
+    "o_gu": [
+     "સ્વાતંત્ર્ય દિવસ",
+     "ગણતંત્ર દિવસ",
+     "ગૂડ ગવર્નન્સ ડે",
+     "ગાંધી જયંતી"
+    ],
+    "a": 2,
+    "e_en": "The policy was launched on Good Governance Day.",
+    "e_gu": "પોલિસી ગૂડ ગવર્નન્સ ડે પર શરૂ કરવામાં આવી."
+   },
+   "id": "ca-gujarat-launches-city-gas-distribution-policy-2026",
+   "source": "https://www.aninews.in/news/national/general-news/gujarat-cm-launches-gujarat-city-gas-distribution-policy-2026-on-good-governance-day20261225210721/",
+   "exam": {
+    "score": 7,
+    "why": "new gas policy impacts villages"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://www.aninews.in/news/national/general-news/gujarat-cm-launches-gujarat-city-gas-distribution-policy-2026-on-good-governance-day20261225210721/"
+    }
+   ],
+   "by": "groq"
+  },
+  {
    "category": "gujarat",
    "title_en": "Gujarat records Rs 2,500 crore works in three days",
    "title_gu": "ગુજરાતે ત્રણ દિવસમાં ૨,૫૦૦ કરોડનું કામ નોંધ્યું",
@@ -503,6 +572,87 @@
     {
      "name": "Google News: Gujarat government",
      "url": "https://ddnews.gov.in/en/gujarat-sets-record-with-over-1-lakh-msme-certifications-dy-cm-tells-assembly/"
+    }
+   ],
+   "by": "groq"
+  },
+  {
+   "category": "economy",
+   "title_en": "RBI paper says higher nominal GDP could boost tax collections",
+   "title_gu": "આરબીઆઈ પેપર કહે છે કે ઊંચો નામમાત્ર જીડીપી કર વસૂલાત વધારી શકે",
+   "summary_en": "A Reserve Bank of India staff paper says nominal GDP growth above the budget may raise tax revenue in the second half of FY 2027, though West Asia conflict and El Niño pose risks.",
+   "summary_gu": "રિઝર્વ બેંક ઓફ ઈન્ડિયા (આરબીઆઈ) ના સ્ટાફ પેપરમાં જણાવાયું છે કે બજેટ કરતાં ઊંચો નામમાત્ર જીડીપી વૃદ્ધિ FY 2027 ના બીજા અર્ધમાં કર વસૂલાત વધારી શકે, પરંતુ પશ્ચિમ એશિયા સંઘર્ષ અને એલ નિનો જોખમ છે.",
+   "facts": [
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "**Reserve Bank of India (RBI)**",
+     "v_gu": "**રિઝર્વ બેંક ઓફ ઈન્ડિયા (આરબીઆઈ)**"
+    },
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "**Staff paper** on nominal GDP",
+     "v_gu": "**સ્ટાફ પેપર** નામમાત્ર જીડીપી વિશે"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "Second half of FY 2027",
+     "v_gu": "FY 2027 નો બીજો અર્ધ"
+    },
+    {
+     "k_en": "Impact",
+     "k_gu": "પ્રભાવ",
+     "v_en": "Could boost tax collections",
+     "v_gu": "કર વસૂલાત વધારી શકે"
+    },
+    {
+     "k_en": "Risks",
+     "k_gu": "જોખમ",
+     "v_en": "West Asia conflict, El Niño",
+     "v_gu": "પશ્ચિમ એશિયા સંઘર્ષ, એલ નિનો"
+    }
+   ],
+   "points_en": [],
+   "points_gu": [],
+   "context_en": "The Reserve Bank of India is India's central bank, headquartered in Mumbai.",
+   "context_gu": "રિઝર્વ બેંક ઓફ ઈન્ડિયા ભારતનું કેન્દ્રિય બેંક છે, જેનું મુખ્યાલય મુંબઈમાં છે.",
+   "remember_en": "Higher nominal GDP may raise tax revenue in FY 2027 H2.",
+   "remember_gu": "ઉંચો નામમાત્ર જીડીપી FY 2027 H2 માં કર વસૂલાત વધારી શકે.",
+   "why_en": "Exam may ask about fiscal implications of GDP growth.",
+   "why_gu": "પરીક્ષામાં જીડીપી વૃદ્ધિના નાણાકીય અસર વિશે પ્રશ્નો હોઈ શકે.",
+   "details_en": "",
+   "details_gu": "",
+   "mcq": {
+    "q_en": "According to the RBI staff paper, what could higher-than-budgeted nominal GDP growth do in the second half of FY 2027?",
+    "q_gu": "આરબીઆઈ સ્ટાફ પેપરમાં જણાવાયું છે કે FY 2027 ના બીજા અર્ધમાં ઊંચો નામમાત્ર જીડીપી શું કરી શકે?",
+    "o_en": [
+     "Increase inflation",
+     "Boost tax collections",
+     "Reduce unemployment",
+     "Raise interest rates"
+    ],
+    "o_gu": [
+     "મોંઘવારી વધારશે",
+     "કર વસૂલાત વધારીશે",
+     "બેરોજગારી ઘટશે",
+     "વ્યાજ દર વધારશે"
+    ],
+    "a": 1,
+    "e_en": "The paper says higher nominal GDP could bolster tax collections.",
+    "e_gu": "પેપર કહે છે કે ઊંચો નામમાત્ર જીડીપી કર વસૂલાત વધારી શકે."
+   },
+   "id": "ca-rbi-paper-says-higher-nominal-gdp-could-boost-tax-collection",
+   "source": "https://www.business-standard.com/economy/news/higher-nominal-gdp-growth-may-give-centre-states-fiscal-room-rbi-paper-126122500572_1.html",
+   "exam": {
+    "score": 6,
+    "why": "RBI paper on nominal GDP growth"
+   },
+   "sources": [
+    {
+     "name": "Business Standard (Economy)",
+     "url": "https://www.business-standard.com/economy/news/higher-nominal-gdp-growth-may-give-centre-states-fiscal-room-rbi-paper-126122500572_1.html"
     }
    ],
    "by": "groq"
