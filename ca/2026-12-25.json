@@ -91,6 +91,95 @@
    "by": "groq"
   },
   {
+   "category": "national",
+   "title_en": "Gujarat gains Lok Sabha seats after delimitation amendment",
+   "title_gu": "સંવૈધાનિક સુધારા પછી ગુજરાતને લોકસભા સીટો મળી",
+   "summary_en": "A recent amendment will raise Lok Sabha seats by 50% for every state. Gujarat will get more seats, while Uttar Pradesh says it was left out.",
+   "summary_gu": "એક નવો સુધારો દરેક રાજ્ય માટે લોકસભાની સીટો ૫૦% વધારશે. ગુજરાતને વધુ સીટો મળશે, જ્યારે ઉત્તર પ્રદેશને બહાર રાખવામાં આવ્યું છે.",
+   "facts": [
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "Constitution (132nd Amendment) Bill",
+     "v_gu": "સંવિધાન (132મો સુધારો) બિલ"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "December 25, 2026",
+     "v_gu": "૨૫ ડિસેમ્બર ૨૦૨૬"
+    },
+    {
+     "k_en": "Post",
+     "k_gu": "પદ",
+     "v_en": "Lok Sabha seat increase by 50% per state",
+     "v_gu": "દરેક રાજ્ય માટે લોકસભાની સીટો ૫૦% વધારવી"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "Gujarat",
+     "v_gu": "ગુજરાત"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "Uttar Pradesh",
+     "v_gu": "ઉત્તર પ્રદેશ"
+    }
+   ],
+   "points_en": [
+    "Lok Sabha ceiling rises from 550 to 850 seats.",
+    "State assemblies can grow up to 650 members.",
+    "Seat shares are frozen until 2051."
+   ],
+   "points_gu": [
+    "લોકસભાની મહત્તમ સીટો ૫૫૦થી ૮૫૦ સુધી વધશે.",
+    "રાજ્ય વિધાનસભાઓ ૬૫૦ સભ્યો સુધી વધી શકે છે.",
+    "સીટોનું વહેંચાણ ૨૦૫૧ સુધી સ્થિર રહેશે."
+   ],
+   "context_en": "The Lok Sabha is India's lower house of Parliament; delimitation redraws constituency boundaries and seat numbers.",
+   "context_gu": "લોકસભા ભારતનું નીચલું સભા છે; સીમા પુનઃનિર્માણથી મતદારોની સીમાઓ અને સીટોની સંખ્યા બદલાય છે.",
+   "remember_en": "132nd Amendment adds 50% seats, ceiling 850, freeze till 2051.",
+   "remember_gu": "132મો સુધારો ૫૦% સીટો ઉમેરે છે, મહત્તમ ૮૫૦, ૨૦૫૧ સુધી સ્થિર.",
+   "why_en": "Exam may ask about recent constitutional changes affecting parliamentary size.",
+   "why_gu": "પરીક્ષામાં તાજેતરના બંધારણીય ફેરફારો વિશે પ્રશ્નો આવી શકે.",
+   "details_en": "On December 25, 2026, former Uttar Pradesh chief minister Akhilesh Yadav said Gujarat will receive more Lok Sabha seats after the Constitution (132nd Amendment) Bill was passed. The amendment, approved by both houses earlier this month, mandates a uniform 50% increase in Lok Sabha seats for every state and Union territory, raising the total ceiling from 550 to 850 seats. It also allows state assemblies to expand up to 650 members and freezes each state's share of Lok Sabha seats until 2051. Yadav claimed Uttar Pradesh was left out of the increase, calling it a betrayal.",
+   "details_gu": "૨૫ ડિસેમ્બર ૨૦૨૬એ પૂર્વ ઉત્તર પ્રદેશ મુખ્યમંત્રી અખિલેશ યાદવે કહ્યું કે સંવિધાન (132મો સુધારો) બિલ પાસ થયા પછી ગુજરાતને વધુ લોકસભા સીટો મળશે. આ સુધારો, આ મહિને બંને સભાઓ દ્વારા મંજૂર, દરેક રાજ્ય અને કેન્દ્ર શાસિત પ્રદેશ માટે લોકસભાની સીટો ૫૦% વધારશે, કુલ મહત્તમ ૫૫૦થી ૮૫૦ સુધી લેશે. તે રાજ્ય વિધાનસભાઓને ૬૫૦ સભ્યો સુધી વધારવાની મંજૂરી આપે છે અને ૨૦૫૧ સુધી દરેક state's સીટોનું વહેંચાણ સ્થિર કરે છે. યાદવે ઉત્તર પ્રદેશને આ વધારો ન મળ્યો હોવાને કારણે તેને ‘ધોખો’ કહી રહ્યા હતા.",
+   "mcq": {
+    "q_en": "What does the Constitution (132nd Amendment) Bill do for Lok Sabha seats?",
+    "q_gu": "સંવિધાન (132મો સુધારો) બિલ લોકસભાની સીટો માટે શું કરે છે?",
+    "o_en": [
+     "Keeps the number of seats unchanged",
+     "Increases seats by 25% for each state",
+     "Increases seats by 50% for each state",
+     "Reduces seats to 500 total"
+    ],
+    "o_gu": [
+     "સીટોની સંખ્યા અપરિવર્તિત રાખે છે",
+     "દરેક રાજ્ય માટે ૨૫% સીટો વધારશે",
+     "દરેક રાજ્ય માટે ૫૦% સીટો વધારશે",
+     "કુલ સીટો ૫૦૦ સુધી ઘટાડશે"
+    ],
+    "a": 2,
+    "e_en": "The amendment mandates a uniform 50% increase in Lok Sabha seats for every state.",
+    "e_gu": "સુધારો દરેક રાજ્ય માટે લોકસભાની સીટો ૫૦% વધારવાનું નિર્ધારિત કરે છે."
+   },
+   "id": "ca-gujarat-gains-lok-sabha-seats-after-delimitation-amendment",
+   "source": "https://www.thehindu.com/news/national/uttar-pradesh/gujarat-gained-more-lok-sabha-seats-up-got-raw-deal-in-delimitation-akhilesh-yadav/article71855997.ece",
+   "exam": {
+    "score": 7,
+    "why": "Delimitation adds Lok Sabha seats nationwide"
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/uttar-pradesh/gujarat-gained-more-lok-sabha-seats-up-got-raw-deal-in-delimitation-akhilesh-yadav/article71855997.ece"
+    }
+   ],
+   "by": "groq"
+  },
+  {
    "category": "gujarat",
    "title_en": "Gujarat records Rs 2,500 crore works in three days",
    "title_gu": "ગુજરાતે ત્રણ દિવસમાં ૨,૫૦૦ કરોડનું કામ નોંધ્યું",
@@ -161,6 +250,259 @@
     {
      "name": "Google News: Gujarat government",
      "url": "https://ddnews.gov.in/en/gujarat-records-rs-2500-cr-worth-development-works-in-3-days-mehsana-gets-rs-938-crore-projects/"
+    }
+   ],
+   "by": "groq"
+  },
+  {
+   "category": "defence",
+   "title_en": "insideFPV signs ₹50 crore MoU for defence drone plant in Gujarat",
+   "title_gu": "insideFPV એ ગુજરાતમાં રક્ષા ડ્રોન પ્લાન્ટ માટે ₹50 કરોડનું MoU કર્યું",
+   "summary_en": "insideFPV will set up a 1 lakh sq ft drone factory in Gujarat under a ₹50 crore agreement, aiming to produce 25,000 tactical drones in three years.",
+   "summary_gu": "insideFPV ગુજરાતમાં 1 લાખ ચોરસ ફૂટ ડ્રોન ફેક્ટરી બનાવવા માટે ₹50 કરોડનું કરાર કરે છે, ત્રણ વર્ષમાં 25,000 ટૅક્ટિકલ ડ્રોન ઉત્પન્ન કરશે.",
+   "facts": [
+    {
+     "k_en": "Company",
+     "k_gu": "કંપની",
+     "v_en": "insideFPV",
+     "v_gu": "insideFPV"
+    },
+    {
+     "k_en": "MoU amount",
+     "k_gu": "MoU રકમ",
+     "v_en": "**₹50 crore**",
+     "v_gu": "**₹50 કરોડ**"
+    },
+    {
+     "k_en": "Plant size",
+     "k_gu": "પ્લાન્ટનું કદ",
+     "v_en": "**1 lakh sq ft**",
+     "v_gu": "**1 લાખ ચોરસ ફૂટ**"
+    },
+    {
+     "k_en": "Timeframe",
+     "k_gu": "સમયગાળો",
+     "v_en": "**3 years**",
+     "v_gu": "**૩ વર્ષો**"
+    },
+    {
+     "k_en": "Annual capacity",
+     "k_gu": "વાર્ષિક ક્ષમતા",
+     "v_en": "**25,000 tactical drones**",
+     "v_gu": "**25,000 ટૅક્ટિકલ ડ્રોન**"
+    }
+   ],
+   "points_en": [
+    "70%+ components will be indigenous.",
+    "Plant will create 300 direct and 800 indirect jobs.",
+    "Women will hold about 30% of positions."
+   ],
+   "points_gu": [
+    "70% થી વધુ ઘટકો દેશી રહેશે.",
+    "પ્લાન્ટ 300 સીધી અને 800 પરોક્ષ નોકરીઓ સર્જશે.",
+    "મહિલાઓને લગભગ 30% પદો મળશે."
+   ],
+   "context_en": "The Gujarat government promotes defence manufacturing under the Aatmanirbhar Bharat (Self‑Reliant India) initiative.",
+   "context_gu": "ગુજરાત સરકાર આત્મનિર્ભર ભારત પહેલ હેઠળ રક્ષા ઉત્પાદનને પ્રોત્સાહિત કરે છે.",
+   "remember_en": "insideFPV, ₹50 crore MoU, 1 lakh sq ft plant, 25,000 drones.",
+   "remember_gu": "insideFPV, ₹50 કરોડ MoU, 1 લાખ ચોરસ ફૂટ પ્લાન્ટ, 25,000 ડ્રોન.",
+   "why_en": "Shows Gujarat’s push for indigenous defence production and job creation.",
+   "why_gu": "ગુજરાતની દેશી રક્ષા ઉત્પાદન અને રોજગારી સર્જનની કોશિશ દર્શાવે છે.",
+   "details_en": "insideFPV, a Surat‑based drone maker, signed a **₹50 crore** MoU with the Gujarat government to build a **1 lakh sq ft** defence drone plant within **three years**. The facility will produce **25,000 tactical drones** annually, using at least **70% indigenous** components. It is expected to create over **300 direct** and **800 indirect** jobs, with women making up about **30%** of the workforce. More than **50 local MSME** suppliers will also be involved. The company previously delivered a **₹10 crore** emergency order for the Indian Army in two months.",
+   "details_gu": "સુરત આધારિત ડ્રોન નિર્માતા insideFPV એ ગુજરાત સરકાર સાથે **₹50 કરોડ** MoU પર હસ્તાક્ષર કર્યા છે, જેથી **1 લાખ ચોરસ ફૂટ** રક્ષા ડ્રોન પ્લાન્ટ ત્રણ વર્ષમાં બનાવશે. આ પ્લાન્ટ પ્રતિ વર્ષ **25,000 ટૅક્ટિકલ ડ્રોન** ઉત્પન્ન કરશે, જેમાં ઓછામાં ઓછા **70% દેશી** ઘટકોનો ઉપયોગ થશે. આથી **300 સીધી** અને **800 પરોક્ષ** નોકરીઓ સર્જાશે, અને મહિલાઓને લગભગ **30%** પદો મળશે. **50 કરતાં વધુ સ્થાનિક MSME** સપ્લાયર્સને કામ મળશે. કંપનીએ અગાઉ ભારતીય સેનાને **₹10 કરોડ**નું તાત્કાલિક ઓર્ડર બે મહિનામાં પૂરો કર્યો હતો.",
+   "mcq": {
+    "q_en": "What is the annual production capacity of the drone plant that insideFPV will set up in Gujarat?",
+    "q_gu": "insideFPV દ્વારા ગુજરાતમાં બનાવવામાં આવનારી ડ્રોન પ્લાન્ટની વાર્ષિક ઉત્પાદન ક્ષમતા કેટલી છે?",
+    "o_en": [
+     "10,000 drones",
+     "15,000 drones",
+     "25,000 drones",
+     "30,000 drones"
+    ],
+    "o_gu": [
+     "10,000 ડ્રોન",
+     "15,000 ડ્રોન",
+     "25,000 ડ્રોન",
+     "30,000 ડ્રોન"
+    ],
+    "a": 2,
+    "e_en": "The plant is planned to produce 25,000 tactical drones per year.",
+    "e_gu": "પ્લાન્ટ પ્રતિ વર્ષ 25,000 ટૅક્ટિકલ ડ્રોન ઉત્પન્ન કરશે."
+   },
+   "id": "ca-insidefpv-signs-50-crore-mou-for-defence-drone-plant-in-guja",
+   "source": "https://www.bhaskarenglish.in/local/gujarat/surat/news/surat-insidefpv-defence-drone-manufacturing-plant-gujarat-mou-140094753.html",
+   "exam": {
+    "score": 6,
+    "why": "Surat firm to make next‑gen defence drones"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://www.bhaskarenglish.in/local/gujarat/surat/news/surat-insidefpv-defence-drone-manufacturing-plant-gujarat-mou-140094753.html"
+    }
+   ],
+   "by": "groq"
+  },
+  {
+   "category": "gujarat",
+   "title_en": "Bondada Engineering wins ₹5,600 crore BharatNet Phase III contract",
+   "title_gu": "બોન્ડાડા એન્જિનિયરિંગને ૫,૬૦૦ કરોડનું ભારતનેટ ત્રીજો તબક્કો કરાર",
+   "summary_en": "Bondada Engineering secured a ₹5,600.99 crore project for BharatNet Phase III in Gujarat, awarded by Gujarat Fibre Grid Network Limited.",
+   "summary_gu": "બોન્ડાડા એન્જિનિયરિંગને ગુજરાતમાં ભારતનેટ ત્રીજા તબક્કા માટે ૫,૬૦૦.૯૯ કરોડનું પ્રોજેક્ટ મળ્યું, જે ગુજરાત ફાઇબર ગ્રિડ નેટવર્ક લિમિટેડ દ્વારા આપવામાં આવ્યું.",
+   "facts": [
+    {
+     "k_en": "Company",
+     "k_gu": "કંપની",
+     "v_en": "Bondada Engineering",
+     "v_gu": "બોન્ડાડા એન્જિનિયરિંગ"
+    },
+    {
+     "k_en": "Project value",
+     "k_gu": "પ્રોજેક્ટ મૂલ્ય",
+     "v_en": "₹5,600.99 crore",
+     "v_gu": "₹5,600.99 કરોડ"
+    },
+    {
+     "k_en": "Awarding body",
+     "k_gu": "પ્રદાન કરનાર સંસ્થા",
+     "v_en": "Gujarat Fibre Grid Network Limited (GFGNL)",
+     "v_gu": "ગુજરાત ફાઇબર ગ્રિડ નેટવર્ક લિમિટેડ (GFGNL)"
+    },
+    {
+     "k_en": "Scheme",
+     "k_gu": "યોજનાઃ",
+     "v_en": "BharatNet Phase III",
+     "v_gu": "ભારતનેટ ત્રીજો તબક્કો"
+    },
+    {
+     "k_en": "Date of share price report",
+     "k_gu": "તારીખ",
+     "v_en": "24 December 2026",
+     "v_gu": "૨૪ ડિસેમ્બર ૨૦૨૬"
+    }
+   ],
+   "points_en": [
+    "The contract includes survey, design, supply, installation, testing and O&M of fibre network.",
+    "GFGNL acts on behalf of Digital Bharat Nidhi under the Department of Telecommunications.",
+    "Bondada’s share price rose about 17% after the order was announced."
+   ],
+   "points_gu": [
+    "કોન્ટ્રાક્ટમાં સર્વે, ડિઝાઇન, સપ્લાય, ઇન્સ્ટોલેશન, ટેસ્ટિંગ અને ઓપરેશન‑મેઇન્ટેનન્સ શામેલ છે.",
+    "GFGNL ડિજિટલ ભારત નిధિ માટે ટેલિકોમ મંત્રાલય હેઠળ કામ કરે છે.",
+    "આદેશની જાહેરાત પછી બોન્ડાડા શેરની કિંમત લગભગ ૧૭% વધેલી."
+   ],
+   "context_en": "BharatNet is a Government of India programme to provide broadband to all villages, implemented by state agencies.",
+   "context_gu": "ભારતનેટ ભારત સરકારનું ગ્રામિણ બ્રોડબૅન્ડ પ્રોજેક્ટ છે, જે રાજ્ય એજન્સીઓ દ્વારા અમલમાં મૂકાય છે.",
+   "remember_en": "Bondada Engineering – ₹5,600.99 crore BharatNet Phase III contract, Gujarat.",
+   "remember_gu": "બોન્ડાડા એન્જિનિયરિંગ – ૫,૬૦૦.૯૯ કરોડનું ભારતનેટ ત્રીજો તબક્કો કરાર, ગુજરાત.",
+   "why_en": "Shows large‑scale telecom infrastructure projects and state‑level procurement.",
+   "why_gu": "મોટા ટેલિકોમ ઈન્ફ્રાસ્ટ્રક્ચર પ્રોજેક્ટ અને રાજ્ય સ્તરની ખરીદી દર્શાવે છે.",
+   "details_en": "Bondada Engineering received an advance work order for BharatNet Phase III in Gujarat. The contract, worth ₹5,600.99 crore including taxes, was awarded by Gujarat Fibre Grid Network Limited, a state undertaking acting for Digital Bharat Nidhi under the Department of Telecommunications. The scope covers survey, design, supply, installation, testing, commissioning and later operations and maintenance of the fibre network across the state. After the announcement, Bondada shares rose about 17% on the National Stock Exchange, trading at ₹257.25 on 24 December 2026.",
+   "details_gu": "બોન્ડાડા એન્જિનિયરિંગને ગુજરાતમાં ભારતનેટ ત્રીજા તબક્કા માટે અગ્રિમ કાર્ય ઓર્ડર મળ્યો. કરારનું મૂલ્ય કર સહિત ₹5,600.99 કરોડ છે અને તેને ગુજરાત ફાઇબર ગ્રિડ નેટવર્ક લિમિટેડ દ્વારા આપવામાં આવ્યું, જે ડિજિટલ ભારત નిధિ માટે ટેલિકોમ મંત્રાલય હેઠળ કામ કરે છે. કામમાં રાજ્યમાં ફાઇબર નેટવર્કનું સર્વે, ડિઝાઇન, સપ્લાય, ઇન્સ્ટોલેશન, ટેસ્ટિંગ, કમિશનિંગ અને પછીનું ઓપરેશન‑મેઇન્ટેનન્સ શામેલ છે. જાહેરાત પછી બોન્ડાડા શેરની કિંમત નેશનલ સ્ટોક એક્સચેન્જ પર લગભગ ૧૭% વધીને ૨૪ ડિસેમ્બર ૨૦૨૬એ ₹257.25 સુધી પહોંચી.",
+   "mcq": {
+    "q_en": "Which Gujarat government undertaking awarded the BharatNet Phase III contract to Bondada Engineering?",
+    "q_gu": "કયા ગુજરાત સરકારની ઉપકરણે બોન્ડાડા એન્જિનિયરિંગને ભારતનેટ ત્રીજા તબક્કાનો કરાર આપ્યો?",
+    "o_en": [
+     "Gujarat Fibre Grid Network Limited",
+     "Gujarat State Electricity Corporation",
+     "Gujarat Water Supply Board",
+     "Gujarat Tourism Development Corporation"
+    ],
+    "o_gu": [
+     "ગુજરાત ફાઇબર ગ્રિડ નેટવર્ક લિમિટેડ",
+     "ગુજરાત રાજ્ય વીજ કંપની",
+     "ગુજરાત પાણી પુરવઠા બોર્ડ",
+     "ગુજરાત પ્રવાસન વિકાસ કોર્પોરેશન"
+    ],
+    "a": 0,
+    "e_en": "The contract was awarded by Gujarat Fibre Grid Network Limited.",
+    "e_gu": "કરાર ગુજરાત ફાઇબર ગ્રિડ નેટવર્ક લિમિટેડ દ્વારા આપવામાં આવ્યો હતો."
+   },
+   "id": "ca-bondada-engineering-wins-5-600-crore-bharatnet-phase-iii-con",
+   "source": "https://www.kotakneo.com/news/stocks/bondada-engineering-share-price-jumps-after-bagging-its-biggest-ever-5600-crore-project-from-gujarat-government/",
+   "exam": {
+    "score": 6,
+    "why": "₹5,600 cr project, major state contract"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://www.kotakneo.com/news/stocks/bondada-engineering-share-price-jumps-after-bagging-its-biggest-ever-5600-crore-project-from-gujarat-government/"
+    }
+   ],
+   "by": "groq"
+  },
+  {
+   "category": "economy",
+   "title_en": "Gujarat records over 100,000 MSME certifications",
+   "title_gu": "ગુજરાતે 1 લાખથી વધુ એમએસએમઈ પ્રમાણપત્રો મેળવ્યા",
+   "summary_en": "The Gujarat government certified more than 100,000 micro, small and medium enterprises, Deputy Chief Minister said in the Assembly.",
+   "summary_gu": "ગુજરાત સરકારે 1 લાખથી વધુ માઇક્રો, સ્મોલ અને મિડિયમ એન્ટરપ્રાઇઝ (MSME) ને પ્રમાણપત્ર આપ્યા, ઉપમુખ्यमंत्रीએ સભામાં જણાવ્યું.",
+   "facts": [
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "MSME certifications",
+     "v_gu": "MSME પ્રમાણપત્રો"
+    },
+    {
+     "k_en": "Amount",
+     "k_gu": "રકમ",
+     "v_en": "over 1 lakh",
+     "v_gu": "1 લાખથી વધુ"
+    },
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "Deputy Chief Minister",
+     "v_gu": "ઉપમુખ्यमंत्री"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "Gujarat",
+     "v_gu": "ગુજરાત"
+    }
+   ],
+   "points_en": [],
+   "points_gu": [],
+   "context_en": "",
+   "context_gu": "",
+   "remember_en": "Gujarat crossed 100,000 MSME certifications.",
+   "remember_gu": "ગુજરાતે 1 લાખ MSME પ્રમાણપત્રો પાર કર્યા.",
+   "why_en": "Shows Gujarat's push for MSME growth and formalisation.",
+   "why_gu": "ગુજરાતની MSME વૃદ્ધિ અને ઔપચારિકતા માટેનું પ્રોત્સાહન દર્શાવે છે.",
+   "details_en": "",
+   "details_gu": "",
+   "mcq": {
+    "q_en": "How many MSME certifications did Gujarat achieve according to the Deputy Chief Minister?",
+    "q_gu": "ઉપમુખમંત્રી અનુસાર ગુજરાતે કેટલા MSME પ્રમાણપત્રો મેળવ્યા?",
+    "o_en": [
+     "50,000",
+     "75,000",
+     "over 100,000",
+     "150,000"
+    ],
+    "o_gu": [
+     "50,000",
+     "75,000",
+     "1 લાખથી વધુ",
+     "150,000"
+    ],
+    "a": 2,
+    "e_en": "The report states over 1 lakh certifications.",
+    "e_gu": "રિપોર્ટમાં 1 લાખથી વધુ પ્રમાણપત્રો જણાવવામાં આવ્યા છે."
+   },
+   "id": "ca-gujarat-records-over-100-000-msme-certifications",
+   "source": "https://ddnews.gov.in/en/gujarat-sets-record-with-over-1-lakh-msme-certifications-dy-cm-tells-assembly/",
+   "exam": {
+    "score": 6,
+    "why": "Record MSME certifications, economic impact"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://ddnews.gov.in/en/gujarat-sets-record-with-over-1-lakh-msme-certifications-dy-cm-tells-assembly/"
     }
    ],
    "by": "groq"
