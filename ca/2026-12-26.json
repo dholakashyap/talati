@@ -91,6 +91,95 @@
    "by": "groq"
   },
   {
+   "category": "sports",
+   "title_en": "PV Sindhu and Lakshya Sen rank in BWF top ten in 2026",
+   "title_gu": "પીવી સિંધુ અને લક્ષ્ય સેન ૨૦૨૬માં BWF ટોપ દસમાં",
+   "summary_en": "PV Sindhu is world No. 5 and Lakshya Sen is world No. 9 in the BWF singles rankings for 2026.",
+   "summary_gu": "પીવી સિંધુ વિશ્વ ક્રમાંક ૫ અને લક્ષ્ય સેન વિશ્વ ક્રમાંક ૯માં છે BWF સિંગલ્સ રેન્કિંગમાં ૨૦૨૬ માટે.",
+   "facts": [
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "PV Sindhu",
+     "v_gu": "પીવી સિંધુ"
+    },
+    {
+     "k_en": "Rank",
+     "k_gu": "ક્રમ",
+     "v_en": "World No. 5 (women's singles)",
+     "v_gu": "વિશ્વ ક્રમાંક ૫ (મહિલા સિંગલ્સ)"
+    },
+    {
+     "k_en": "Points",
+     "k_gu": "રકમ",
+     "v_en": "77,921 points",
+     "v_gu": "૭૭,૯૨૧ પોઇન્ટ"
+    },
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "Lakshya Sen",
+     "v_gu": "લક્ષ્ય સેન"
+    },
+    {
+     "k_en": "Rank",
+     "k_gu": "ક્રમ",
+     "v_en": "World No. 9 (men's singles)",
+     "v_gu": "વિશ્વ ક્રમાંક ૯ (પુરુષ સિંગલ્સ)"
+    }
+   ],
+   "points_en": [
+    "Sindhu won Japan Open and Hylo Open in 2026.",
+    "Lakshya Sen won Hylo Open and Japan Masters in 2026.",
+    "Both returned to top‑five/ten after strong 2026 season."
+   ],
+   "points_gu": [
+    "સિંધુએ ૨૦૨૬માં જાપાન ઓપન અને હાયલો ઓપન જીતી.",
+    "લક્ષ્ય સેનએ ૨૦૨૬માં હાયલો ઓપન અને જાપાન માસ્ટર્સ જીતી.",
+    "બંનેએ મજબૂત ૨૦૨૬ સીઝન પછી ટોપ‑ફાઇવ/ટેનમાં પાછા આવ્યા."
+   ],
+   "context_en": "The Badminton World Federation (BWF) publishes weekly world rankings for singles players.",
+   "context_gu": "બેડમિન્ટન વર્લ્ડ ફેડરેશન (BWF) સિંગલ ખેલાડીઓ માટે સાપ્તાહિક વિશ્વ રેન્કિંગ પ્રકાશિત કરે છે.",
+   "remember_en": "Sindhu No. 5, Lakshya Sen No. 9 in 2026 BWF rankings.",
+   "remember_gu": "સિંધુ ક્રમાંક ૫, લક્ષ્ય સેન ક્રમાંક ૯ BWF ૨૦૨૬માં.",
+   "why_en": "Ranking shows India's strength in global badminton for exam questions.",
+   "why_gu": "રૅન્કિંગ પરીક્ષા પ્રશ્નો માટે ભારતની બેડમિન્ટન શક્તિ દર્શાવે છે.",
+   "details_en": "At the end of 2026, PV Sindhu climbed to world No. 5 in women's singles with 77,921 points after starting the year at No. 18, winning the Japan Open and Hylo Open, and finishing runner‑up at the French Open. Lakshya Sen led Indian men at world No. 9 after winning back‑to‑back Super 500 titles at the Hylo Open and Japan Masters, also reaching the All England Open final and the World Tour Finals semifinals. Their high rankings reflect a successful season for Indian shuttlers.",
+   "details_gu": "૨૦૨૬ના અંતે, પીવી સિંધુએ વર્ષની શરૂઆત ક્રમાંક ૧૮થી શરૂ કરીને જાપાન ઓપન અને હાયલો ઓપન જીતી, ફ્રેન્ચ ઓપનમાં રનર‑અપ થયા અને 77,921 પોઇન્ટ સાથે સ્ત્રી સિંગલ્સમાં વિશ્વ ક્રમાંક ૫ સુધી પહોંચી. લક્ષ્ય સેનએ હાયલો ઓપન અને જાપાન માસ્ટર્સમાં બેક‑ટુ‑બેક સુપર ૫૦૦ ટાઇટલ જીતી, ઓલ ઇંગ્લેન્ડ ઓપન ફાઇનલ અને વર્લ્ડ ટૂર ફાઇનલ્સ સેમીફાઇનલ સુધી પહોંચીને પુરૂષ સિંગલ્સમાં વિશ્વ ક્રમાંક ૯ પર છે. તેમની ઊંચી રેન્કિંગ ભારતીય બેડમિન્ટન ખેલાડીઓની સફળ સીઝન દર્શાવે છે.",
+   "mcq": {
+    "q_en": "What world ranking did PV Sindhu achieve in women's singles at the end of 2026?",
+    "q_gu": "૨૦૨૬ના અંતે પીવી સિંધુએ સ્ત્રી સિંગલ્સમાં કયો વિશ્વ ક્રમાંક મેળવ્યો?",
+    "o_en": [
+     "World No. 3",
+     "World No. 5",
+     "World No. 7",
+     "World No. 9"
+    ],
+    "o_gu": [
+     "વિશ્વ ક્રમાંક ૩",
+     "વિશ્વ ક્રમાંક ૫",
+     "વિશ્વ ક્રમાંક ૭",
+     "વિશ્વ ક્રમાંક ૯"
+    ],
+    "a": 1,
+    "e_en": "She was ranked world No. 5.",
+    "e_gu": "તે વિશ્વ ક્રમાંક ૫ પર હતી."
+   },
+   "id": "ca-pv-sindhu-and-lakshya-sen-rank-in-bwf-top-ten-in-2026",
+   "source": "https://sportstar.thehindu.com/badminton/bwf-world-rankings-december-2026-pv-sindhu-lakshya-sen-top-5-indian-singles/article71859017.ece",
+   "exam": {
+    "score": 8,
+    "why": "Sindhu & BWF rankings, major sports news"
+   },
+   "sources": [
+    {
+     "name": "Sportstar",
+     "url": "https://sportstar.thehindu.com/badminton/bwf-world-rankings-december-2026-pv-sindhu-lakshya-sen-top-5-indian-singles/article71859017.ece"
+    }
+   ],
+   "by": "groq"
+  },
+  {
    "category": "defence",
    "title_en": "DRDO completes deep‑dive trials of autonomous underwater vehicle",
    "title_gu": "ડી.આર.ડી.ઓએ સ્વાયત્ત અંડરવોટર વાહનનું ડીપ‑ડાઇવ પરીક્ષણ પૂર્ણ કર્યું",
@@ -274,6 +363,178 @@
   },
   {
    "category": "gujarat",
+   "title_en": "Union Home Minister Amit Shah launches 30 projects in Ahmedabad",
+   "title_gu": "કેન્દ્રિય ગૃહમંત્રીએ અમદાવાદમાં ૩૦ પ્રોજેક્ટોનું લોન્ચ કર્યું",
+   "summary_en": "Amit Shah arrived in Ahmedabad on Dec 25 and inaugurated about 30 welfare projects worth over ₹1,400 crore, then laid foundation stones for more schemes.",
+   "summary_gu": "અમિત શાહ ૨૫ ડિસેમ્બરે અમદાવાદમાં આવ્યા, ૧૪૦૦ કરોડ રૂપિયાથી વધુ મૂલ્યનાં ૩૦ કલ્યાણ પ્રોજેક્ટોનું ઉદ્ઘાટન કર્યું અને નવા પ્રોજેક્ટો માટે પાયો મૂક્યો.",
+   "facts": [
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "Amit Shah, Union Home and Cooperation Minister",
+     "v_gu": "અમિત શાહ, કેન્દ્રિય ગૃહ અને સહકાર મંત્રી"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "December 25, 2023 (arrival) – Dec 26‑27 visit",
+     "v_gu": "૨૫ ડિસેમ્બર ૨૦૨૩ (આગમન) – ૨૬‑૨૭ ડિસેમ્બર મુલાકાત"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "Ahmedabad, Gujarat",
+     "v_gu": "અમદાવાદ, ગુજરાત"
+    },
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "Inaugurated ~30 projects worth >₹1,400 crore",
+     "v_gu": "૧૪૦૦ કરોડથી વધુ મૂલ્યનાં ~૩૦ પ્રોજેક્ટોનું ઉદ્ઘાટન"
+    },
+    {
+     "k_en": "Amount",
+     "k_gu": "રકમ",
+     "v_en": "₹1,400 crore total; ₹464 crore ISKCON‑Sanand corridor",
+     "v_gu": "₹૧,૪૦૦ કરોડ કુલ; ₹૪૬૪ કરોડ ISKCON‑સનંદ માર્ગ"
+    }
+   ],
+   "points_en": [
+    "A computerised draw allocated over 9,000 houses and 16 shops in Vadaj slum.",
+    "Six‑lane ISKCON‑Sanand Elevated Corridor opened to ease SG Highway traffic.",
+    "New 200 MLD water‑treatment plant at Jaspur inaugurated."
+   ],
+   "points_gu": [
+    "વડાજ કસ્બામાં ૯,૦૦૦ ઘર અને ૧૬ દુકાનોની કમ્પ્યુટરાઇઝ્ડ ડ્રો યોજાઈ.",
+    "SG હાઇવેની ટ્રાફિક ઘટાડવા માટે ૬‑લેન ISKCON‑સનંદ એલિવેટેડ કોર્લર ખોલાઈ.",
+    "જાસપુરમાં ૨૦૦ MLD ક્ષમતા ધરાવતું પાણી શુદ્ધિકરણ પ્લાન્ટ ઉદ્ઘાટિત."
+   ],
+   "context_en": "The Union Home Ministry handles internal security; the Ahmedabad Municipal Corporation manages city infrastructure.",
+   "context_gu": "કેન્દ્રિય ગૃહ મંત્રાલય આંતરિક સુરક્ષા સંભાળે છે; અમદાવાદ મ્યુનિસિપલ કોર્પોરેશન શહેરની ઢાંચાકીય બાબતો સંભાળે છે.",
+   "remember_en": "Amit Shah launched 30+ projects in Ahmedabad on Dec 25‑27, 2023.",
+   "remember_gu": "અમિત શાહે ૨૫‑૨૭ ડિસેમ્બર ૨૦૨૩માં અમદાવાદમાં ૩૦+ પ્રોજેક્ટો લોન્ચ કર્યા.",
+   "why_en": "Shows central‑state cooperation and scale of infrastructure spending in Gujarat.",
+   "why_gu": "ગુજરાતમાં કેન્દ્ર‑રાજ્ય સહકાર અને ઢાંચાકીય ખર્ચનું પ્રમાણ દર્શાવે છે.",
+   "details_en": "Amit Shah arrived in Ahmedabad on Dec 25 ahead of his two‑day visit. He inaugurated about 30 public‑welfare projects worth over ₹1,400 crore, including a six‑lane ISKCON‑Sanand Elevated Corridor (₹464 crore) and a 200 MLD water‑treatment plant at Jaspur. He conducted a computerised draw allocating more than 9,000 houses and 16 shops to residents of the Ramapir No Tekra slum in Vadaj, handing over keys to beneficiaries. Foundation stones were laid for a tropical forest at Sabarmati Riverfront, senior‑citizen parks, yoga corners and other civic works.",
+   "details_gu": "અમિત શાહ ૨૫ ડિસેમ્બરએ અમદાવાદમાં આવ્યા અને ૧૪૦૦ કરોડથી વધુ મૂલ્યનાં લગભગ ૩૦ કલ્યાણ પ્રોજેક્ટોનું ઉદ્ઘાટન કર્યું. તેમાં ૪૬૪ કરોડ ખર્ચનું છ‑લેન ISKCON‑સનંદ એલિવેટેડ કોર્લર અને જાસપુરમાં ૨૦૦ MLD ક્ષમતા ધરાવતું પાણી શુદ્ધિકરણ પ્લાન્ટ સામેલ છે. તેમણે ૯,૦૦૦થી વધુ ઘર અને ૧૬ દુકાનોની કમ્પ્યુટરાઇઝ્ડ ડ્રો કરી, વડાજ કસ્બાના રહેવાસીઓને કી આપીને. સાબરમતી નદી કિનારે ટ્રોપિકલ ફોરેસ્ટ, વૃદ્ધો માટે પાર્ક, યોગા કોર્નર અને અન્ય નગરિય સુવિધાઓ માટે પાયો મૂક્યો.",
+   "mcq": {
+    "q_en": "Which minister inaugurated the ISKCON‑Sanand Elevated Corridor in Ahmedabad?",
+    "q_gu": "કયા મંત્રીએ અમદાવાદમાં ISKCON‑સનંદ એલિવેટેડ કોર્લરનું ઉદ્ઘાટન કર્યું?",
+    "o_en": [
+     "Amit Shah",
+     "Nitin Gadkari",
+     "Rajnath Singh",
+     "Piyush Goyal"
+    ],
+    "o_gu": [
+     "અમિત શાહ",
+     "નિતિન ગડકરી",
+     "રાજનાથ સિંહ",
+     "પિયુષ ગોયલ"
+    ],
+    "a": 0,
+    "e_en": "Amit Shah, Union Home and Cooperation Minister, inaugurated the corridor.",
+    "e_gu": "અમિત શાહ, કેન્દ્રિય ગૃહ અને સહકાર મંત્રી, એ કોર્લરનું ઉદ્ઘાટન કર્યું."
+   },
+   "id": "ca-union-home-minister-amit-shah-launches-30-projects-in-ahmeda",
+   "source": "https://www.indiasnews.net/news/279524944/union-minister-amit-shah-arrives-in-ahmedabad-for-two-day-gujarat-visit-set-to-launch-development-projects",
+   "exam": {
+    "score": 7,
+    "why": "Amit Shah visit may feature new schemes"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://www.indiasnews.net/news/279524944/union-minister-amit-shah-arrives-in-ahmedabad-for-two-day-gujarat-visit-set-to-launch-development-projects"
+    }
+   ],
+   "by": "groq"
+  },
+  {
+   "category": "schemes",
+   "title_en": "India expands LPG connections under PMUY to 10.57 crore",
+   "title_gu": "ભારતમાં PMUY હેઠળ એલપીજી કનેક્શન 10.57 કરોડ સુધી વિસ્તર્યું",
+   "summary_en": "By November 2026, the Pradhan Mantri Ujjwala Yojana provided LPG connections to 10.57 crore households, boosting clean‑fuel use.",
+   "summary_gu": "નવેમ્બર 2026 સુધી, પ્રધાનમંત્રી ઉજ્જવલા યોજના હેઠળ 10.57 કરોડ ઘરોએ એલપીજી કનેક્શન મેળવ્યા, સ્વચ્છ ઇંધણનો ઉપયોગ વધ્યો.",
+   "facts": [
+    {
+     "k_en": "Scheme",
+     "k_gu": "યોજનાઃ",
+     "v_en": "Pradhan Mantri Ujjwala Yojana (PMUY)",
+     "v_gu": "પ્રધાનમંત્રી ઉજ્જવલા યોજના (PMUY)"
+    },
+    {
+     "k_en": "Connections",
+     "k_gu": "કનેક્શન",
+     "v_en": "10.57 crore households",
+     "v_gu": "10.57 કરોડ ઘર"
+    },
+    {
+     "k_en": "Date",
+     "k_gu": "તારીખ",
+     "v_en": "1 November 2026",
+     "v_gu": "1 નવેમ્બર 2026"
+    },
+    {
+     "k_en": "Total LPG consumers",
+     "k_gu": "કુલ એલપીજી ઉપભોક્તાઓ",
+     "v_en": "32.64 crore",
+     "v_gu": "32.64 કરોડ"
+    }
+   ],
+   "points_en": [
+    "PMUY started in May 2016 to give LPG to poor women.",
+    "Goal of 8 crore connections was met by Sep 2019.",
+    "Ujjwala 2.0 added 1 crore more connections by Jan 2022."
+   ],
+   "points_gu": [
+    "PMUY મે 2016 માં શરૂ થઈ, ગરીબ સ્ત્રીઓને એલપીજી આપવાનું.",
+    "8 કરોડ કનેક્શનનું લક્ષ્ય સપ્ટેમ્બર 2019 માં પૂર્ણ થયું.",
+    "ઉજ્જવલા 2.0 દ્વારા જાન્યુઆરી 2022 સુધી 1 કરોડ વધુ કનેક્શન ઉમેરાયા."
+   ],
+   "context_en": "PMUY is a central government scheme launched in 2016 to provide LPG connections to poor households, especially women.",
+   "context_gu": "PMUY 2016 માં શરૂ થયેલી કેન્દ્રિય યોજના છે, જે ગરીબ ઘરોએ, ખાસ કરીને સ્ત્રીઓને, એલપીજી કનેક્શન આપે છે.",
+   "remember_en": "PMUY reached 10.57 crore connections by Nov 2026.",
+   "remember_gu": "PMUY નવેમ્બર 2026 સુધી 10.57 કરોડ કનેક્શન સુધી પહોંચ્યો.",
+   "why_en": "Shows government's progress in clean‑fuel access for exam questions.",
+   "why_gu": "પરીક્ષાના પ્રશ્નો માટે સ્વચ્છ ઇંધણની પહોંચમાં સરકારની પ્રગતિ દર્શાવે છે.",
+   "details_en": "The Ministry of Petroleum and Natural Gas reported that by 1 November 2026, the Pradhan Mantri Ujjwala Yojana had provided LPG connections to 10.57 crore households, out of a total of 32.64 crore domestic LPG consumers in India. The scheme, launched in May 2016, aims to replace traditional fuels with clean LPG, improving health and reducing indoor air pollution. Earlier targets of 8 crore connections were achieved by September 2019, and the later Ujjwala 2.0 phase added another crore by January 2022, further expanding clean‑fuel coverage.",
+   "details_gu": "પેટ્રોલિયમ અને નેચરલ ગેસ મંત્રાલયની રિપોર્ટ મુજબ 1 નવેમ્બર 2026 સુધી પ્રધાનમંત્રી ઉજ્જવલા યોજના દ્વારા 10.57 કરોડ ઘરોએ એલપીજી કનેક્શન મેળવ્યા, જ્યારે દેશમાં કુલ 32.64 કરોડ ઘરેલુ એલપીજી ઉપભોક્તાઓ છે. આ યોજના મે 2016 માં શરૂ થઈ, જે પરંપરાગત ઇંધણને સ્વચ્છ એલપીજીથી બદલવા, આરોગ્ય સુધારવા અને ઘર અંદરના વાયુ પ્રદૂષણને ઘટાડવા માટે છે. 8 કરોડ કનેક્શનનું લક્ષ્ય સપ્ટેમ્બર 2019 માં પૂર્ણ થયું, અને ઉજ્જવલા 2.0 દ્વારા જાન્યુઆરી 2022 સુધી વધુ 1 કરોડ કનેક્શન ઉમેરાયા, જેથી સ્વચ્છ ઇંધણની પહોંચ વધારી.",
+   "mcq": {
+    "q_en": "As of 1 November 2026, how many households had received LPG connections under the Pradhan Mantri Ujjwala Yojana?",
+    "q_gu": "1 નવેમ્બર 2026 સુધી પ્રધાનમંત્રી ઉજ્જવલા યોજના હેઠળ કેટલા ઘરોએ એલપીજી કનેક્શન મેળવ્યા?",
+    "o_en": [
+     "8.00 crore",
+     "10.57 crore",
+     "12.00 crore",
+     "15.00 crore"
+    ],
+    "o_gu": [
+     "8.00 કરોડ",
+     "10.57 કરોડ",
+     "12.00 કરોડ",
+     "15.00 કરોડ"
+    ],
+    "a": 1,
+    "e_en": "The report states 10.57 crore households had connections by that date.",
+    "e_gu": "રિપોર્ટમાં જણાવાયું છે કે 1 નવેમ્બર 2026 સુધી 10.57 કરોડ ઘરોએ કનેક્શન મેળવ્યા."
+   },
+   "id": "ca-india-expands-lpg-connections-under-pmuy-to-10-57-crore",
+   "source": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355505",
+   "exam": {
+    "score": 7,
+    "why": "India’s energy security review"
+   },
+   "sources": [
+    {
+     "name": "PIB, Government of India",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355505"
+    }
+   ],
+   "by": "groq"
+  },
+  {
+   "category": "gujarat",
    "title_en": "Gujarat plans maritime heritage complex and cruise tourism boost",
    "title_gu": "ગુજરાતે સમુદ્રી વારસો કોમ્પ્લેક્સ અને ક્રૂઝ ટૂરિઝમ માટે યોજના બનાવી",
    "summary_en": "The state held a high‑level meeting on 24 December 2026 to push maritime heritage, port links and cruise tourism.",
@@ -357,6 +618,95 @@
     {
      "name": "Google News: Gujarat government",
      "url": "https://indiashippingnews.com/maritime/gujarat-focuses-on-maritime-heritage-port-connectivity-and-cruise-tourism-in-high-level-meeting-with-mopsw/"
+    }
+   ],
+   "by": "groq"
+  },
+  {
+   "category": "schemes",
+   "title_en": "India launches DESH Scheme to develop 15 heritage sites",
+   "title_gu": "ભારતમાં ડી.ઈ.એસ.એચ. યોજના દ્વારા ૧૫ વારસો સ્થળોનું વિકાસ",
+   "summary_en": "The Ministry of Culture started the Development of Excavation Sites and Heritage Complexes (DESH) Scheme in 2026 to turn 15 archaeological sites into experiential cultural destinations.",
+   "summary_gu": "સંસ્કૃતિ મંત્રાલયએ ૨૦૨૬માં ડેવલપમેન્ટ ઓફ એક્સકવેશન સાઇટ્સ એન્ડ હેરિટેજ કોમ્પ્લેક્સિસ (DESH) યોજના શરૂ કરી, ૧૫ પુરાતત્વ સ્થળોને અનુભવાત્મક સાંસ્કૃતિક ગંતવ્યમાં ફેરવવા માટે.",
+   "facts": [
+    {
+     "k_en": "Scheme",
+     "k_gu": "યોજનાનું નામ",
+     "v_en": "Development of Excavation Sites and Heritage Complexes (DESH) Scheme",
+     "v_gu": "ડેવલપમેન્ટ ઓફ એક્સકવેશન સાઇટ્સ એન્ડ હેરિટેજ કોમ્પ્લેક્સિસ (DESH) યોજના"
+    },
+    {
+     "k_en": "Year announced",
+     "k_gu": "જારી કરવાના વર્ષ",
+     "v_en": "2026",
+     "v_gu": "૨૦૨૬"
+    },
+    {
+     "k_en": "Ministry",
+     "k_gu": "મંત્રાલય",
+     "v_en": "Ministry of Culture",
+     "v_gu": "સંસ્કૃતિ મંત્રાલય"
+    },
+    {
+     "k_en": "Number of sites",
+     "k_gu": "સાઇટોની સંખ્યા",
+     "v_en": "15 archaeological sites",
+     "v_gu": "૧૫ પુરાતત્વ સ્થળો"
+    },
+    {
+     "k_en": "Selected sites",
+     "k_gu": "પસંદ કરેલ સ્થળો",
+     "v_en": "Lothal, Dholavira, Rakhigarhi, Adichanallur, Sarnath",
+     "v_gu": "લોથલ, ધોળાવીરા, રાખિગઢી, અદિચનલ્લુર, સર્નાથ"
+    }
+   ],
+   "points_en": [
+    "A central Project Management Unit oversees implementation.",
+    "EPC contractor selection for Lothal museum is in progress.",
+    "Interpretation centres and guided tours will enhance visitor experience."
+   ],
+   "points_gu": [
+    "કેન્દ્રિય પ્રોજેક્ટ મેનેજમેન્ટ યુનિટ અમલની દેખરેખ કરે છે.",
+    "લોથલ મ્યુઝિયમ માટે EPC કોન્ટ્રાક્ટર પસંદગી ચાલી રહી છે.",
+    "ઇન્ટરપ્રિટેશન સેન્ટર અને માર્ગદર્શિત પ્રવાસો મુલાકાતી અનુભવ સુધારે છે."
+   ],
+   "context_en": "The Archaeological Survey of India (ASI) protects over 3,600 monuments across India and supports heritage schemes.",
+   "context_gu": "ભારતીય પુરાતત્વ સર્વે (ASI) ૩,૬૦૦થી વધુ સ્મારકોનું સંરક્ષણ કરે છે અને વારસો યોજનાઓને સહાય કરે છે.",
+   "remember_en": "DESH Scheme aims to develop 15 sites into experiential cultural destinations.",
+   "remember_gu": "DESH યોજના ૧૫ સ્થળોને અનુભવાત્મક સાંસ્કૃતિક ગંતવ્યમાં ફેરવવા માંગે છે.",
+   "why_en": "Exam may ask about new heritage schemes, ministries, and selected sites.",
+   "why_gu": "પરીક્ષામાં નવા વારસો યોજનાઓ, મંત્રાલય અને પસંદ કરેલ સ્થળો વિશે પ્રશ્નો હોઈ શકે.",
+   "details_en": "The Government of India announced the Development of Excavation Sites and Heritage Complexes (DESH) Scheme in the Union Budget 2026–27. It is a centrally sponsored sub‑scheme under the Ministry of Culture. The scheme will develop 15 archaeological sites, including Lothal, Dholavira, Rakhigarhi, Adichanallur and Sarnath, into experiential cultural destinations with curated walkways, interpretation centres, conservation labs and trained guides. A central Project Management Unit has been set up, and an Engineering, Procurement and Construction contractor for Lothal's museum and protective shed is being selected. Detailed Project Reports are being prepared for other sites.",
+   "details_gu": "ભારત સરકારએ યુનિયન બજેટ ૨૦૨૬–૨૭માં ડેવલપમેન્ટ ઓફ એક્સકવેશન સાઇટ્સ એન્ડ હેરિટેજ કોમ્પ્લેક્સિસ (DESH) યોજના જાહેર કરી. આ સંસ્કૃતિ મંત્રાલય હેઠળનું કેન્દ્રિય સહાયિત ઉપયોજન છે. આ યોજના ૧૫ પુરાતત્વ સ્થળો, જેમ કે લોથલ, ધોળાવીરા, રાખિગઢી, અદિચનલ્લુર અને સર્નાથ,ને અનુભવાત્મક સાંસ્કૃતિક ગંતવ્યમાં ફેરવશે, જેમાં ક્યુરેટેડ વોકવેઝ, ઇન્ટરપ્રિટેશન સેન્ટર, કનઝર્વેશન લેબ અને તાલીમપ્રાપ્ત માર્ગદર્શકો હશે. કેન્દ્રિય પ્રોજેક્ટ મેનેજમેન્ટ યુનિટ સ્થાપિત કરવામાં આવી છે, અને લોથલ મ્યુઝિયમ અને પ્રોટેક્ટિવ શેડ માટે EPC કોન્ટ્રાક્ટર પસંદગી ચાલી રહી છે. અન્ય સ્થળો માટે વિગતવાર પ્રોજેક્ટ રિપોર્ટ તૈયાર થઈ રહ્યા છે.",
+   "mcq": {
+    "q_en": "Which ministry launched the DESH Scheme in 2026?",
+    "q_gu": "કયા મંત્રાલયએ ૨૦૨૬માં DESH યોજના શરૂ કરી?",
+    "o_en": [
+     "Ministry of Tourism",
+     "Ministry of Culture",
+     "Ministry of Education",
+     "Ministry of Finance"
+    ],
+    "o_gu": [
+     "સંસ્કૃતિ મંત્રાલય",
+     "પર્યટન મંત્રાલય",
+     "શિક્ષણ મંત્રાલય",
+     "વિત્ત મંત્રાલય"
+    ],
+    "a": 1,
+    "e_en": "The scheme is a centrally sponsored sub‑scheme of the Ministry of Culture.",
+    "e_gu": "આ યોજના સંસ્કૃતિ મંત્રાલયની કેન્દ્રિય સહાયિત ઉપયોજન છે."
+   },
+   "id": "ca-india-launches-desh-scheme-to-develop-15-heritage-sites",
+   "source": "https://www.impriindia.com/insights/policy-update/desh-heritage-scheme-2026/",
+   "exam": {
+    "score": 6,
+    "why": "DESH heritage scheme, exam‑relevant"
+   },
+   "sources": [
+    {
+     "name": "Google News: schemes, appointments, MoUs",
+     "url": "https://www.impriindia.com/insights/policy-update/desh-heritage-scheme-2026/"
     }
    ],
    "by": "groq"
