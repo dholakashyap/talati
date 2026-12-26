@@ -22846,6 +22846,88 @@
    "date": "2026-12-26"
   },
   {
+   "category": "defence",
+   "title_en": "Surat firm signs MoU to build next‑gen defence drones",
+   "title_gu": "સુરતની કંપનીએ ડિફેન્સ ડ્રોન માટે MoU પર હસ્તાક્ષર",
+   "summary_en": "A Surat‑based company and the Gujarat government signed a Rs 50 crore MoU to produce next‑generation defence drones, creating 1,100 jobs.",
+   "summary_gu": "સુરતની કંપની અને ગુજરાત સરકારએ રૂ.50 કરોડનું MoU કરીને નવું ડિફેન્સ ડ્રોન બનાવશે, 1,100 નોકરીઓ સર્જાશે.",
+   "facts": [
+    {
+     "k_en": "Company",
+     "k_gu": "કંપની",
+     "v_en": "Surat-based firm",
+     "v_gu": "સુરતની કંપની"
+    },
+    {
+     "k_en": "MoU amount",
+     "k_gu": "MoU રકમ",
+     "v_en": "Rs 50 crore",
+     "v_gu": "રૂ.50 કરોડ"
+    },
+    {
+     "k_en": "Purpose",
+     "k_gu": "ઉદ્દેશ",
+     "v_en": "Next‑generation defence drones",
+     "v_gu": "નેક્સ્ટ જનરેશન ડિફેન્સ ડ્રોન"
+    },
+    {
+     "k_en": "Jobs",
+     "k_gu": "રોજગારી",
+     "v_en": "1,100 positions",
+     "v_gu": "1,100 લોકોની રોજગારી"
+    },
+    {
+     "k_en": "Location",
+     "k_gu": "સ્થાન",
+     "v_en": "Surat, Gujarat",
+     "v_gu": "સુરત, ગુજરાત"
+    }
+   ],
+   "points_en": [],
+   "points_gu": [],
+   "context_en": "The Gujarat government promotes defence manufacturing under its industrial policy.",
+   "context_gu": "ગુજરાત સરકાર ઉદ્યોગ નીતિ હેઠળ ડિફેન્સ ઉત્પાદનને પ્રોત્સાહન આપે છે.",
+   "remember_en": "Rs 50 crore MoU for defence drones, 1,100 jobs.",
+   "remember_gu": "ડિફેન્સ ડ્રોન માટે રૂ.50 કરોડ MoU, 1,100 નોકરીઓ.",
+   "why_en": "Shows Gujarat's push for high‑tech defence production and employment.",
+   "why_gu": "ગુજરાતની હાઈ‑ટેક ડિફેન્સ ઉત્પાદન અને રોજગારીમાં વધારો દર્શાવે છે.",
+   "details_en": "",
+   "details_gu": "",
+   "mcq": {
+    "q_en": "How many jobs will the MoU for defence drones create?",
+    "q_gu": "ડિફેન્સ ડ્રોન માટેના MoU દ્વારા કેટલા નોકરીઓ સર્જાશે?",
+    "o_en": [
+     "500",
+     "1,100",
+     "2,000",
+     "5,000"
+    ],
+    "o_gu": [
+     "૫૦૦",
+     "૧,૧૦૦",
+     "૨૦૦૦",
+     "૫૦૦૦"
+    ],
+    "a": 1,
+    "e_en": "The MoU mentions 1,100 jobs.",
+    "e_gu": "MoUમાં 1,100 નોકરીઓનો ઉલ્લેખ છે."
+   },
+   "id": "ca-surat-firm-signs-mou-to-build-next-gen-defence-drones",
+   "source": "https://gujarati.news18.com/news/surat/surat-company-insidefpv-rs-50-crore-mou-with-government-for-next-gen-defence-drones-manufacturing-plant-vsd-ws-l-2690431.html",
+   "exam": {
+    "score": 7,
+    "why": "50 cr MoU for defence drones, major industrial news"
+   },
+   "sources": [
+    {
+     "name": "Google News (ગુજરાતી)",
+     "url": "https://gujarati.news18.com/news/surat/surat-company-insidefpv-rs-50-crore-mou-with-government-for-next-gen-defence-drones-manufacturing-plant-vsd-ws-l-2690431.html"
+    }
+   ],
+   "by": "groq",
+   "date": "2026-12-26"
+  },
+  {
    "category": "gujarat",
    "title_en": "Gujarat plans maritime heritage complex and cruise tourism boost",
    "title_gu": "ગુજરાતે સમુદ્રી વારસો કોમ્પ્લેક્સ અને ક્રૂઝ ટૂરિઝમ માટે યોજના બનાવી",
@@ -23110,6 +23192,260 @@
     {
      "name": "Google News: Gujarat government",
      "url": "https://www.lokmattimes.com/national/gujarat-ranks-first-in-compostable-plastic-production-with-62-certified-units-a001-w02/"
+    }
+   ],
+   "by": "groq",
+   "date": "2026-12-26"
+  },
+  {
+   "category": "gujarat",
+   "title_en": "Gujarat launches e-Asset Portal and G3 Prime on Good Governance Day",
+   "title_gu": "ગુજરાતે ગૂડ ગવર્નન્સ ડે પર e-Asset પોર્ટલ અને G3 પ્રાઇમ લોન્ચ કર્યું",
+   "summary_en": "The Gujarat government introduced two digital platforms to monitor infrastructure projects on December 25, 2023.",
+   "summary_gu": "ગુજરાત સરકારએ ૨૫ ડિસેમ્બર ૨૦૨૩ને ગૂડ ગવર્નન્સ ડે પર બે ડિજિટલ પ્લેટફોર્મ લોન્ચ કર્યા.",
+   "facts": [
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "Chief Minister Bhupendra Patel",
+     "v_gu": "મુખ्यमंत्री ભુપેન્દ્ર પટેલ"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "December 25, 2023",
+     "v_gu": "૨૫ ડિસેમ્બર ૨૦૨૩"
+    },
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "e-Asset Portal and G3 Prime launched",
+     "v_gu": "e-Asset પોર્ટલ અને G3 પ્રાઇમ લોન્ચ થયા"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "Gandhinagar, Gujarat",
+     "v_gu": "ગાંધીનગર, ગુજરાત"
+    },
+    {
+     "k_en": "Developed by",
+     "k_gu": "કેમ વિકસાવ્યું",
+     "v_en": "Gujarat State Institute for Development Studies (GSIDS)",
+     "v_gu": "ગુજરાત સ્ટેટ ઇન્સ્ટિટ્યુટ ફોર ડેવલપમેન્ટ સ્ટડીઝ (GSIDS)"
+    }
+   ],
+   "points_en": [
+    "Portal tracks roads, buildings and other projects from start to finish.",
+    "Uses GIS, Internet of Things and Artificial Intelligence for monitoring.",
+    "Piloted at Piplaj, Uvarsad and Navsari before statewide rollout."
+   ],
+   "points_gu": [
+    "પોર્ટલ રસ્તા, ઇમારતો અને અન્ય પ્રોજેક્ટ્સની પ્રગતિ ટ્રેક કરે છે.",
+    "મોનિટરિંગ માટે GIS, ઇન્ટરનેટ ઓફ થિંગ્સ અને AI નો ઉપયોગ કરે છે.",
+    "રાજ્યવ્યાપી લોન્ચ પહેલાં પિપલાજ, ઉવરસાડ અને નવસારીમાં પાઇલોટ કરવામાં આવ્યું."
+   ],
+   "context_en": "Good Governance Day is observed on December 25 in Gujarat to promote transparent administration.",
+   "context_gu": "ગૂડ ગવર્નન્સ ડે ૨૫ ડિસેમ્બર ને ગુજરાતમાં પારદર્શક પ્રશાસન માટે ઉજવાય છે.",
+   "remember_en": "Bhupendra Patel launched e-Asset Portal and G3 Prime on Dec 25, 2023.",
+   "remember_gu": "ભુપેન્દ્ર પટેલે ૨૫ ડિસેમ્બર ૨૦૨૩ને e-Asset પોર્ટલ અને G3 પ્રાઇમ લોન્ચ કર્યા.",
+   "why_en": "Shows Gujarat's push for digital monitoring of infrastructure projects.",
+   "why_gu": "ગુજરાતની ઇન્ફ્રાસ્ટ્રક્ચર પ્રોજેક્ટોનું ડિજિટલ મોનિટરિંગ દર્શાવે છે.",
+   "details_en": "On Good Governance Day, Chief Minister Bhupendra Patel inaugurated the e-Asset Portal and G3 Prime in Gandhinagar. The e-Asset Portal, created by the Gujarat State Institute for Development Studies under the Planning Division of the General Administration Department, will monitor roads, buildings and other development works using GIS, IoT and AI. It was designed after consulting 102 offices from 25 departments and tested in Piplaj, Uvarsad and Navsari. G3 Prime, built by the Roads and Buildings Department, integrates all 12 stages of project management into a single digital record, aiming to improve speed, quality and pride in infrastructure delivery.",
+   "details_gu": "ગૂડ ગવર્નન્સ ડે પર, મુખ્યમંત્રી ભુપેન્દ્ર પટેલે ગાંધીનગરમાં e-Asset પોર્ટલ અને G3 પ્રાઇમનું ઉદ્ઘાટન કર્યું. e-Asset પોર્ટલ, જે જનરલ એડમિનિસ્ટ્રેશન વિભાગની પ્લાનિંગ ડિવિઝન હેઠળ ગુજરાત સ્ટેટ ઇન્સ્ટિટ્યુટ ફોર ડેવલપમેન્ટ સ્ટડીઝ દ્વારા વિકસિત છે, GIS, IoT અને AI નો ઉપયોગ કરીને રસ્તા, ઇમારતો અને અન્ય વિકાસ કાર્યોનું મોનિટરિંગ કરશે. 25 વિભાગોના 102 ઓફિસો સાથેની સલાહ બાદ તેને પિપલાજ, ઉવરસાડ અને નવસારીમાં પાઇલોટ કરવામાં આવ્યું. G3 પ્રાઇમ, રોડ્સ એન્ડ બિલ્ડિંગ્સ વિભાગ દ્વારા બનાવાયેલ, પ્રોજેક્ટ મેનેજમેન્ટના 12 તબક્કાઓને એક ડિજિટલ રેકોર્ડમાં જોડે છે, જેથી ઇન્ફ્રાસ્ટ્રક્ચર ડિલિવરીમાં ગતિ, ગુણવત્તા અને ગૌરવમાં સુધારો થાય.",
+   "mcq": {
+    "q_en": "Which portal was launched by Gujarat on Good Governance Day to monitor infrastructure projects?",
+    "q_gu": "ગૂડ ગવર્નન્સ ડે પર ગુજરાતે કયું પોર્ટલ ઇન્ફ્રાસ્ટ્રક્ચર પ્રોજેક્ટોનું મોનિટરિંગ કરવા માટે લોન્ચ કર્યું?",
+    "o_en": [
+     "e-Asset Portal",
+     "e-Sarkar",
+     "Digital India",
+     "e-Governance Hub"
+    ],
+    "o_gu": [
+     "e-Asset પોર્ટલ",
+     "e-સરકાર",
+     "ડિજિટલ ઈન્ડિયા",
+     "e-ગવર્નન્સ હબ"
+    ],
+    "a": 0,
+    "e_en": "The e-Asset Portal was launched to track infrastructure projects.",
+    "e_gu": "ઇન્ફ્રાસ્ટ્રક્ચર પ્રોજેક્ટોનું ટ્રેક કરવા માટે e-Asset પોર્ટલ લોન્ચ થયું."
+   },
+   "id": "ca-gujarat-launches-e-asset-portal-and-g3-prime-on-good-governa",
+   "source": "https://menafn.com/1112164891/Gujarat-Launches-E-Asset-Portal-G3-Prime-To-Strengthen-Infrastructure-Monitoring",
+   "exam": {
+    "score": 6,
+    "why": "E‑Asset portal, infrastructure monitoring initiative"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://menafn.com/1112164891/Gujarat-Launches-E-Asset-Portal-G3-Prime-To-Strengthen-Infrastructure-Monitoring"
+    },
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://www.socialnews.xyz/2026/12/25/gujarat-launches-e-asset-portal-g3-prime-to-strengthen-infrastructure-monitoring/amp/"
+    }
+   ],
+   "by": "groq",
+   "date": "2026-12-26"
+  },
+  {
+   "category": "gujarat",
+   "title_en": "Gujarat launches Rs 2,283 crore tribal development plan",
+   "title_gu": "ગુજરાતે ૨,૨૮૩ કરોડનું જનજાતિ વિકાસ યોજના શરૂ કરી",
+   "summary_en": "The state announced projects worth over Rs 2,283 crore for 14 tribal districts, adding livelihood schemes for women and forest‑rights certificates.",
+   "summary_gu": "રાજ્યએ ૧૪ જનજાતિ જિલ્લાઓ માટે ૨,૨૮૩ કરોડથી વધુની યોજનાઓ જાહેર કરી, સ્ત્રીઓ માટે રોજગારી યોજનાઓ અને જંગલ અધિકાર પ્રમાણપત્રો ઉમેર્યા.",
+   "facts": [
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "development works worth over Rs 2,283 crore",
+     "v_gu": "૨,૨૮૩ કરોડથી વધુનું વિકાસ કામ"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "announced on 16 November",
+     "v_gu": "૧૬ નવેમ્બરએ જાહેર થયું"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "14 tribal districts of Gujarat",
+     "v_gu": "ગુજરાતના ૧૪ જનજાતિ જિલ્લાઓ"
+    },
+    {
+     "k_en": "Initiatives",
+     "k_gu": "પહેલાં પગલાં",
+     "v_en": "Johar Cafe in Vansda, Navsari district",
+     "v_gu": "વંસદા, નવસારીમાં જોહર કેફે"
+    },
+    {
+     "k_en": "Beneficiaries",
+     "k_gu": "લાભાર્થીઓ",
+     "v_en": "18,828 tribal families for forest rights",
+     "v_gu": "જંગલ અધિકારો માટે ૧૮,૮૨૮ જનજાતિ પરિવારો"
+    }
+   ],
+   "points_en": [
+    "Projects include schools, health centres, roads and irrigation.",
+    "Johar Cafe serves tea, coffee and snacks to locals.",
+    "Forest Rights Act recognises land cultivated before 2005."
+   ],
+   "points_gu": [
+    "યોજનાઓમાં શાળા, આરોગ્ય કેન્દ્ર, રસ્તા અને સિંચાઈ સામેલ છે.",
+    "જોહર કેફે સ્થાનિક લોકોને ચા, કૉફી અને નાસ્તો આપે છે.",
+    "જંગલ અધિકાર અધિનિયમ 2005 પહેલાંની ખેતીને માન્યતા આપે છે."
+   ],
+   "context_en": "The Gujarat government runs tribal development programmes to improve infrastructure and livelihoods in scheduled tribe areas.",
+   "context_gu": "ગુજરાત સરકાર જનજાતિ વિસ્તારોમાં માળખાકીય અને રોજગારી સુધારવા માટે વિકાસ કાર્યક્રમો ચલાવે છે.",
+   "remember_en": "Rs 2,283 crore plan launched on 16 Nov for 14 tribal districts.",
+   "remember_gu": "૨,૨૮૩ કરોડની યોજના ૧૬ નવેમ્બરે ૧૪ જનજાતિ જિલ્લાઓ માટે શરૂ.",
+   "why_en": "Exam may ask amounts, dates, and new schemes for tribal welfare.",
+   "why_gu": "પરીક્ષામાં રકમ, તારીખ અને નવી જનજાતિ કલ્યાણ યોજનાઓ પૂછાઈ શકે.",
+   "details_en": "On 16 November, Chief Minister Bhupendra Patel announced a tribal development package worth more than Rs 2,283 crore for Gujarat's 14 tribal districts. The plan focuses on education, health, roads, irrigation and drinking water. New livelihood schemes for tribal women include Johar Cafe in Vansda, run by Satya Sai Sakhi Mandal, and Shabari Booths. The government also started issuing Forest Rights Act certificates to 18,828 tribal families who cultivated forest land before 2005, giving them legal ownership. Projects such as check dams, student hostels and model residential schools are being built, improving basic amenities in districts like Chhota Udepur.",
+   "details_gu": "૧૬ નવેમ્બરે, મુખ્યમંત્રી ભુપેન્દ્ર પટેલે ગુજરાતના ૧૪ જનજાતિ જિલ્લાઓ માટે ૨,૨૮૩ કરોડથી વધુનું જનજાતિ વિકાસ પેકેજ જાહેર કર્યું. યોજના શિક્ષણ, આરોગ્ય, રસ્તા, સિંચાઈ અને પીવાના પાણી પર ધ્યાન આપે છે. સ્ત્રીઓ માટે નવી રોજગારી યોજનાઓમાં નવસારીના વંસદામાં જોહર કેફે, સત્ય સાયી સખી મંડળ દ્વારા ચલાવવામાં આવે છે, અને શબરી બૂથ્સ સામેલ છે. સરકાર ૨૦૦૫ પહેલાં જંગલ જમીન ઉપજાવનાર ૧૮,૮૨૮ જનજાતિ પરિવારોને જંગલ અધિકાર પ્રમાણપત્રો આપવાનું શરૂ કરે છે, જેથી તેમને કાનૂની માલિકી મળે. ચોટા ઉદેપુર જેવા જિલ્લાઓમાં ચેક ડેમ, વિદ્યાર્થી હોસ્ટેલ અને મોડલ રહેણાંક શાળાઓ જેવા પ્રોજેક્ટો શરૂ કરવામાં આવ્યા છે, જે મૂળભૂત સુવિધાઓમાં સુધારો કરે છે.",
+   "mcq": {
+    "q_en": "How many tribal families were set to receive forest‑rights certificates under Gujarat's new plan?",
+    "q_gu": "ગુજરાતની નવી યોજનામાં કેટલા જનજાતિ પરિવારોને જંગલ અધિકાર પ્રમાણપત્રો મળશે?",
+    "o_en": [
+     "12,500",
+     "15,000",
+     "18,828",
+     "20,000"
+    ],
+    "o_gu": [
+     "૧૨,૫૦૦",
+     "૧૫,૦૦૦",
+     "૧૮,૮૨૮",
+     "૨૦,૦૦૦"
+    ],
+    "a": 2,
+    "e_en": "The plan mentions certificates for 18,828 tribal families.",
+    "e_gu": "યોજનામાં ૧૮,૮૨૮ જનજાતિ પરિવારોને પ્રમાણપત્રો મળશે."
+   },
+   "id": "ca-gujarat-launches-rs-2-283-crore-tribal-development-plan",
+   "source": "https://www.socialnews.xyz/2026/12/25/gujarats-tribal-development-plan-focuses-on-forest-rights-womens-economic-independence/",
+   "exam": {
+    "score": 6,
+    "why": "Tribal development plan, significant state policy"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://www.socialnews.xyz/2026/12/25/gujarats-tribal-development-plan-focuses-on-forest-rights-womens-economic-independence/"
+    }
+   ],
+   "by": "groq",
+   "date": "2026-12-26"
+  },
+  {
+   "category": "schemes",
+   "title_en": "Government aims to award offshore seismic survey contracts worth ₹3,619 crore in January",
+   "title_gu": "સરકાર જાન્યુઆરીમાં ૩,૬૧૯ કરોડ રૂપિયાની ઓફશોર સીસ્મિક સર્વે કોન્ટ્રાક્ટ્સ આપશે",
+   "summary_en": "The government plans to award offshore seismic survey contracts totaling ₹3,619 crore in January.",
+   "summary_gu": "સરકાર જાન્યુઆરીમાં કુલ ૩,૬૧૯ કરોડ રૂપિયાની ઓફશોર સીસ્મિક સર્વે કોન્ટ્રાક્ટ્સ આપવાની યોજના બનાવી છે.",
+   "facts": [
+    {
+     "k_en": "Amount",
+     "k_gu": "રકમ",
+     "v_en": "₹3,619 crore",
+     "v_gu": "૩,૬૧૯ કરોડ રૂપિયા"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "January",
+     "v_gu": "જાન્યુઆરી"
+    },
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "Offshore seismic survey contracts",
+     "v_gu": "ઓફશોર સીસ્મિક સર્વે કોન્ટ્રાક્ટ્સ"
+    }
+   ],
+   "points_en": [],
+   "points_gu": [],
+   "context_en": "",
+   "context_gu": "",
+   "remember_en": "₹3,619 crore offshore seismic contracts in January",
+   "remember_gu": "જાન્યુઆરીમાં ૩,૬૧૯ કરોડ ઓફશોર સીસ્મિક કોન્ટ્રાક્ટ્સ",
+   "why_en": "Shows government's focus on energy exploration and revenue generation.",
+   "why_gu": "સરકારની ઊર્જા શોધ અને આવક વધારાની દિશા દર્શાવે છે.",
+   "details_en": "",
+   "details_gu": "",
+   "mcq": {
+    "q_en": "How much is the government planning to award for offshore seismic survey contracts in January?",
+    "q_gu": "જાન્યુઆરીમાં ઓફશોર સીસ્મિક સર્વે કોન્ટ્રાક્ટ્સ માટે સરકાર કેટલા રૂપિયા આપવાની યોજના બનાવી રહી છે?",
+    "o_en": [
+     "₹2,500 crore",
+     "₹3,000 crore",
+     "₹3,619 crore",
+     "₹4,000 crore"
+    ],
+    "o_gu": [
+     "૨,૫૦૦ કરોડ રૂપિયા",
+     "૩,૦૦૦ કરોડ રૂપિયા",
+     "૩,૬૧૯ કરોડ રૂપિયા",
+     "૪,૦૦૦ કરોડ રૂપિયા"
+    ],
+    "a": 2,
+    "e_en": "The sources state the target is ₹3,619 crore.",
+    "e_gu": "સ્રોતોમાં જણાવાયું છે કે લક્ષ્ય ૩,૬૧૯ કરોડ રૂપિયા છે."
+   },
+   "id": "ca-government-aims-to-award-offshore-seismic-survey-contracts-w",
+   "source": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/govt-targets-award-of-3619-crore-offshore-seismic-survey-contracts-in-january/137056956",
+   "exam": {
+    "score": 6,
+    "why": "Offshore seismic contracts, energy sector investment"
+   },
+   "sources": [
+    {
+     "name": "Google News: schemes, appointments, MoUs",
+     "url": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/govt-targets-award-of-3619-crore-offshore-seismic-survey-contracts-in-january/137056956"
     }
    ],
    "by": "groq",
