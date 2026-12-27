@@ -498,6 +498,184 @@
     }
    ],
    "by": "groq"
+  },
+  {
+   "category": "gujarat",
+   "title_en": "Gandhinagar taluka achieves 100% village PNG connectivity",
+   "title_gu": "ગાંધીનગર તાલુકામાં ૧૦૦% ગામો પાઇપ્ડ નેચરલ ગેસ સાથે જોડાયા",
+   "summary_en": "All 58 villages of Gandhinagar taluka now have piped natural gas after Ranasan was connected, and Gujarat College reconstruction began.",
+   "summary_gu": "ગાંધીનગર તાલુકાના બધા ૫૮ ગામો હવે પાઇપ્ડ નેચરલ ગેસથી જોડાયા અને ગુજરાત કોલેજનું પુનર્નિર્માણ શરૂ થયું.",
+   "facts": [
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "Union Home Minister Amit Shah",
+     "v_gu": "યુનિયન હોમ મંત્રી અમિત શાહ"
+    },
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "100% PNG coverage of Gandhinagar taluka",
+     "v_gu": "ગાંધીનગર તાલુકાની ૧૦૦% પાઇપ્ડ નેચરલ ગેસ કવરેજ"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "Gandhinagar taluka, Gujarat",
+     "v_gu": "ગાંધીનગર તાલુકો, ગુજરાત"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "27 December 2026",
+     "v_gu": "૨૭ ડિસેમ્બર ૨૦૨૬"
+    },
+    {
+     "k_en": "Amount",
+     "k_gu": "રકમ",
+     "v_en": "Rs 200.12 crore",
+     "v_gu": "₹ ૨૦૦.૧૨ કૃડો"
+    }
+   ],
+   "points_en": [
+    "Ranasan was the 58th and final village to get PNG.",
+    "Chief Minister Bhupendra Patel attended the inauguration.",
+    "Reconstruction of Gujarat College’s Science, Commerce and Arts blocks started."
+   ],
+   "points_gu": [
+    "રાણસન ૫૮મું અને અંતિમ ગામ પીએનજી મેળવ્યું.",
+    "મુખ્યમંત્રી ભુપેન્દ્ર પટેલ ઉપસ્થિત રહ્યા.",
+    "ગુજરાત કોલેજના સાયન્સ, કોમર્સ અને આર્ટ્સ બ્લોકનું પુનર્નિર્માણ શરૂ થયું."
+   ],
+   "context_en": "Piped Natural Gas (PNG) is a clean‑fuel scheme promoted by the central government to replace LPG cylinders.",
+   "context_gu": "પાઇપ્ડ નેચરલ ગેસ (PNG) કેન્દ્ર સરકારની સ્વચ્છ ઈંધણ યોજના છે, જે એલપીજી સિલિન્ડરોને બદલે છે.",
+   "remember_en": "Gandhinagar taluka: 58 villages, 100% PNG, Rs 200.12 crore college work.",
+   "remember_gu": "ગાંધીનગર તાલુકો: ૫૮ ગામો, ૧૦૦% PNG, ₹ ૨૦૦.૧૨ કૃડો કોલેજ કામ.",
+   "why_en": "Shows Gujarat’s progress in clean energy and infrastructure development.",
+   "why_gu": "ગુજરાતની સ્વચ્છ ઊર્જા અને ઢાંચાકીય વિકાસની પ્રગતિ દર્શાવે છે.",
+   "details_en": "On 27 December 2026 Union Home Minister Amit Shah inaugurated the piped natural gas connection in Ranasan, the 58th village of Gandhinagar taluka, completing 100% coverage for all villages. He praised the effort as historic and highlighted its clean‑energy benefits. The ceremony also marked the foundation stone laying for the reconstruction of Gujarat College’s Science, Commerce and Arts buildings in Ahmedabad, a project costing Rs 200.12 crore, attended by Chief Minister Bhupendra Patel and other officials.",
+   "details_gu": "૨૭ ડિસેમ્બર ૨૦૨૬ ના રોજ યુનિયન હોમ મંત્રી અમિત શાહએ રાણસનમાં પાઇપ્ડ નેચરલ ગેસ કનેક્શનનું ઉદ્ઘાટન કર્યું, જે ગાંધીનગર તાલુકાના ૫૮મા ગામ હતું અને તમામ ગામો માટે ૧૦૦% કવરેજ પૂર્ણ થયું. તેમણે આ સિદ્ધિને ઐતિહાસિક ગણાવી અને સ્વચ્છ ઊર્જાના ફાયદાઓ પર ભાર મૂક્યો. સમારંભમાં અમદાવાદમાં ગુજરાત કોલેજના સાયન્સ, કોમર્સ અને આર્ટ્સ બ્લોકોના પુનર્નિર્માણ માટે પાયો મૂક્યો, જેનું ખર્ચ રૂ. ૨૦૦.૧૨ કરોડ છે, અને મુખ્યમંત્રી ભુપેન્દ્ર પટેલ સહિત અન્ય અધિકારીઓ હાજર રહ્યા.",
+   "mcq": {
+    "q_en": "Which village completed the 100% PNG network in Gandhinagar taluka?",
+    "q_gu": "ગાંધીનગર તાલુકામાં ૧૦૦% PNG નેટવર્ક પૂર્ણ કરનાર ગામ કયું હતું?",
+    "o_en": [
+     "Mansa",
+     "Ranasan",
+     "Borsad",
+     "Kadi"
+    ],
+    "o_gu": [
+     "મંસા",
+     "રાણસન",
+     "બોરસાદ",
+     "કાડી"
+    ],
+    "a": 1,
+    "e_en": "Ranasan was the 58th and final village connected.",
+    "e_gu": "રાણસન ૫૮મું અને અંતિમ ગામ જોડાયું હતું."
+   },
+   "id": "ca-gandhinagar-taluka-achieves-100-village-png-connectivity",
+   "source": "https://indianexpress.com/article/cities/ahmedabad/amit-shah-gandhinagar-100-percent-png-coverage-ranasan-gujarat-college-11022561/",
+   "exam": {
+    "score": 6,
+    "why": "PNG coverage milestone, rural connectivity"
+   },
+   "sources": [
+    {
+     "name": "Indian Express (Ahmedabad)",
+     "url": "https://indianexpress.com/article/cities/ahmedabad/amit-shah-gandhinagar-100-percent-png-coverage-ranasan-gujarat-college-11022561/"
+    }
+   ],
+   "by": "groq"
+  },
+  {
+   "category": "gujarat",
+   "title_en": "Gujarat launches Science and Innovation Policy with Rs 1,000 crore fund",
+   "title_gu": "ગુજરાતે વૈજ્ઞાનિક અને નવીનતા નીતિ સાથે ૧૦૦૦ કરોડ રૂપિયાનો ફંડ શરૂ કર્યો",
+   "summary_en": "The Gujarat government started the Science, Technology and Innovation Policy 2026‑31 in March, creating a Rs 1,000 crore Innovation Fund and aiming to train 1 lakh research professionals by 2031.",
+   "summary_gu": "ગુજરાત સરકારએ માર્ચમાં વૈજ્ઞાનિક‑ટેકનોલોજી‑નવોચારો નીતિ ૨૦૨૬‑૩૧ શરૂ કરી, ૧૦૦૦ કરોડ રૂપિયાનો ઇનોવેશન ફંડ રચ્યો અને ૨૦૩૧ સુધી ૧ લાખ સંશોધન વ્યાવસાયિકોનું તાલીમ લક્ષ્ય રાખ્યું.",
+   "facts": [
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "Gujarat Science, Technology and Innovation Policy 2026‑31",
+     "v_gu": "ગુજરાત વૈજ્ઞાનિક, ટેકનોલોજી અને નવીનતા નીતિ ૨૦૨૬‑૩૧"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "March 2026 launch",
+     "v_gu": "માર્ચ ૨૦૨૬માં લોન્ચ"
+    },
+    {
+     "k_en": "Fund",
+     "k_gu": "ફંડ",
+     "v_en": "Rs 1,000 crore Innovation Fund",
+     "v_gu": "૧૦૦૦ કરોડ રૂપિયાનો ઇનોવેશન ફંડ"
+    },
+    {
+     "k_en": "Target Professionals",
+     "k_gu": "લક્ષ્ય વ્યાવસાયિકો",
+     "v_en": "1 lakh research professionals by 2031",
+     "v_gu": "૨૦૩૧ સુધી ૧ લાખ સંશોધન વ્યાવસાયિકો"
+    },
+    {
+     "k_en": "Investment Ambition",
+     "k_gu": "રોકાણ લક્ષ્ય",
+     "v_en": "Rs 10 lakh crore over five years",
+     "v_gu": "પાંચ વર્ષમાં ૧૦ લાખ કરોડ રૂપિયાનો રોકાણ લક્ષ્ય"
+    }
+   ],
+   "points_en": [
+    "The policy focuses on AI, semiconductors, quantum tech and green energy.",
+    "It plans more than 250 fellowships for junior to post‑doctoral researchers.",
+    "Annual goal includes over 1,000 IP filings and 500 patents."
+   ],
+   "points_gu": [
+    "નિતિ AI, સેમિકન્ડક્ટર, ક્વાન્ટમ ટેક અને ગ્રીન એનર્જી પર ધ્યાન આપે છે.",
+    "250 કરતાં વધુ ફેલોશિપ્સ માટે જુનિયરથી પોસ્ટ‑ડોક્ટરલ સુધીની યોજનાઓ છે.",
+    "વર્ષિક લક્ષ્ય 1,000 કરતાં વધુ IP ફાઇલિંગ અને 500 પેટન્ટ્સ છે."
+   ],
+   "context_en": "Gujarat is a western Indian state aiming to become a $3.5 trillion economy by 2047.",
+   "context_gu": "ગુજરાત પશ્ચિમ ભારતનું રાજ્ય છે, ૨૦৪૭ સુધી $3.5 ટ્રિલિયન અર્થવ્યવસ્થા બનવાનું લક્ષ્ય ધરાવે છે.",
+   "remember_en": "Innovation Fund of Rs 1,000 crore supports research start‑ups.",
+   "remember_gu": "ઇનોવેશન ફંડ ૧૦૦૦ કરોડ રૂપિયાનો સંશોધન સ્ટાર્ટ‑અપને સહાય કરે છે.",
+   "why_en": "Exam may ask about new policy names, dates and financial commitments.",
+   "why_gu": "પરીક્ષામાં નીતિનું નામ, તારીખ અને નાણાકીય પ્રતિબદ્ધતા પૂછાઈ શકે છે.",
+   "details_en": "In March 2026 Gujarat launched the Science, Technology and Innovation Policy for 2026‑31. The policy creates a dedicated Innovation Fund of Rs 1,000 crore to back research, start‑ups and advanced technology projects. It targets training 1 lakh highly skilled research professionals by 2031 through more than 250 fellowships. The state also set an overall investment ambition of Rs 10 lakh crore for the next five years, linking research and industry to boost the economy.",
+   "details_gu": "માર્ચ ૨૦૨૬માં ગુજરાતે વૈજ્ઞાનિક, ટેકનોલોજી અને નવીનતા નીતિ ૨૦૨૬‑૩૧ શરૂ કરી. નીતિ ૧૦૦૦ કરોડ રૂપિયાનો ઇનોવેશન ફંડ રચે છે, જે સંશોધન, સ્ટાર્ટ‑અપ અને અદ્યતન ટેક પ્રોજેક્ટ્સને સહાય કરે છે. ૨૦૩૧ સુધી ૧ લાખ કુશળ સંશોધન વ્યાવસાયિકોનું તાલીમ લક્ષ્ય છે, ૨૫૦ કરતાં વધુ ફેલોશિપ્સ દ્વારા. રાજ્યએ આગામી પાંચ વર્ષમાં કુલ ૧૦ લાખ કરોડ રૂપિયાનો રોકાણ લક્ષ્ય પણ નક્કી કર્યું છે, જે સંશોધન અને ઉદ્યોગને જોડીને અર્થવ્યવસ્થાને મજબૂત બનાવશે.",
+   "mcq": {
+    "q_en": "What is the amount of the Innovation Fund announced in Gujarat's Science, Technology and Innovation Policy 2026‑31?",
+    "q_gu": "ગુજરાતની વૈજ્ઞાનિક, ટેકનોલોજી અને નવીનતા નીતિ ૨૦૨૬‑૩૧માં જાહેર કરાયેલ ઇનોવેશન ફંડની રકમ કેટલી છે?",
+    "o_en": [
+     "Rs 500 crore",
+     "Rs 1,000 crore",
+     "Rs 2,000 crore",
+     "Rs 5,000 crore"
+    ],
+    "o_gu": [
+     "૫૦૦ કરોડ રૂપિયા",
+     "૧૦૦૦ કરોડ રૂપિયા",
+     "૨૦૦૦ કરોડ રૂપિયા",
+     "૫૦૦૦ કરોડ રૂપિયા"
+    ],
+    "a": 1,
+    "e_en": "The policy created a Rs 1,000 crore Innovation Fund.",
+    "e_gu": "નિતિએ ૧૦૦૦ કરોડ રૂપિયાનો ઇનોવેશન ફંડ રચ્યો."
+   },
+   "id": "ca-gujarat-launches-science-and-innovation-policy-with-rs-1-000",
+   "source": "https://www.socialnews.xyz/2026/12/26/ians-year-ender-gujarat-govts-seven-major-policies-direct-next-wave-of-investment/amp/",
+   "exam": {
+    "score": 6,
+    "why": "Seven major policies, investment wave"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://www.socialnews.xyz/2026/12/26/ians-year-ender-gujarat-govts-seven-major-policies-direct-next-wave-of-investment/amp/"
+    }
+   ],
+   "by": "groq"
   }
  ]
 }
