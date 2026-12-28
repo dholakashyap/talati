@@ -1,0 +1,345 @@
+{
+ "date": "2026-12-28",
+ "items": [
+  {
+   "category": "schemes",
+   "title_en": "PLI Auto scheme may get 43% budget boost for FY28",
+   "title_gu": "PLI ઓટો યોજના FY28 માં 43% બજેટ વધારો મેળવી શકે",
+   "summary_en": "The central government may raise the Production Linked Incentives (PLI) auto scheme budget by 43% for FY28, aiming to boost electric vehicle manufacturing.",
+   "summary_gu": "કેન્દ્ર સરકાર FY28 માટે પ્રોડક્શન લિંક્ડ ઇન્સેન્ટિવ્સ (PLI) ઓટો યોજનાનો બજેટ 43% વધારી શકે છે, જેથી ઇલેક્ટ્રિક વાહન ઉત્પાદન વધે.",
+   "facts": [
+    {
+     "k_en": "Scheme",
+     "k_gu": "યોજનાઃ",
+     "v_en": "Production Linked Incentives for automobiles",
+     "v_gu": "પ્રોડક્શન લિંક્ડ ઇન્સેન્ટિવ્સ ઓટો માટે"
+    },
+    {
+     "k_en": "Ministry",
+     "k_gu": "મંત્રાલય",
+     "v_en": "Heavy Industries Ministry",
+     "v_gu": "મોટા ઉદ્યોગો મંત્રાલય"
+    },
+    {
+     "k_en": "FY27 allocation",
+     "k_gu": "FY27નું ફાળવણી",
+     "v_en": "₹5,939 crore",
+     "v_gu": "₹5,939 કરોડ"
+    },
+    {
+     "k_en": "Proposed FY28 allocation",
+     "k_gu": "પ્રસ્તાવિત FY28નું ફાળવણી",
+     "v_en": "around ₹8,500 crore",
+     "v_gu": "લગભગ ₹8,500 કરોડ"
+    },
+    {
+     "k_en": "Increase",
+     "k_gu": "વધારો",
+     "v_en": "43%",
+     "v_gu": "43%"
+    }
+   ],
+   "points_en": [
+    "The hike shows confidence in rising electric‑vehicle sales.",
+    "More funds will support local EV manufacturing and supply chains."
+   ],
+   "points_gu": [
+    "વધારો ઇલેક્ટ્રિક વાહન વેચાણમાં વૃદ્ધિ માટે વિશ્વાસ દર્શાવે છે.",
+    "વધુ નાણાં સ્થાનિક EV ઉત્પાદન અને સપ્લાય ચેઇનને સહાય કરશે."
+   ],
+   "context_en": "PLI schemes are central‑government programmes that give financial incentives to boost domestic manufacturing.",
+   "context_gu": "PLI યોજનાઓ કેન્દ્ર સરકારની પ્રોગ્રામ્સ છે, જે ઘરેલું ઉત્પાદન વધારવા માટે નાણાકીય પ્રોત્સાહન આપે છે.",
+   "remember_en": "PLI Auto FY28 budget may rise to about ₹8,500 crore.",
+   "remember_gu": "PLI ઓટો FY28 નો બજેટ લગભગ ₹8,500 કરોડ સુધી વધે.",
+   "why_en": "Exam may ask about budget changes and EV push under the PLI scheme.",
+   "why_gu": "પરીક્ષામાં PLI યોજનાના બજેટ ફેરફારો અને EV પ્રોત્સાહન વિશે પ્રશ્નો આવી શકે.",
+   "details_en": "Officials said the Heavy Industries Ministry wants to raise the Production Linked Incentives (PLI) auto scheme allocation by 43% in the Union budget for FY28. The scheme, which supports local manufacturing of zero‑emission vehicles, had ₹5,939 crore in FY27. The proposed increase would bring the allocation to around ₹8,500 crore, reflecting the government's confidence in faster electric‑vehicle adoption and the need to strengthen the domestic EV supply chain.",
+   "details_gu": "અધિકારીઓએ જણાવ્યું કે મોટાં ઉદ્યોગો મંત્રાલય FY28 માટે યુનિયન બજેટમાં પ્રોડક્શન લિંક્ડ ઇન્સેન્ટિવ્સ (PLI) ઓટો યોજનાનો ફાળવણી 43% વધારવા માંગે છે. શૂન્ય ઉત્સર્જન વાહનોની સ્થાનિક ઉત્પાદનને સહાય આપતી આ યોજનાનું FY27 માં ₹5,939 કરોડનું ફાળવણી હતું. પ્રસ્તાવિત વધારો ફાળવણીને લગભગ ₹8,500 કરોડ સુધી લેશે, જે ઇલેક્ટ્રિક વાહન અપનાવામાં ઝડપી વૃદ્ધિ માટે સરકારનો વિશ્વાસ અને ઘરેલું EV સપ્લાય ચેઇનને મજબૂત બનાવવા માટેની જરૂરિયાત દર્શાવે છે.",
+   "mcq": {
+    "q_en": "What increase is being considered for the PLI auto scheme budget in FY28?",
+    "q_gu": "FY28 માં PLI ઓટો યોજનાના બજેટમાં કયો વધારો વિચારવામાં આવી રહ્યો છે?",
+    "o_en": [
+     "20%",
+     "30%",
+     "43%",
+     "50%"
+    ],
+    "o_gu": [
+     "20%",
+     "30%",
+     "43%",
+     "50%"
+    ],
+    "a": 2,
+    "e_en": "The proposed increase is 43%.",
+    "e_gu": "પ્રસ્તાવિત વધારો 43% છે."
+   },
+   "id": "ca-pli-auto-scheme-may-get-43-budget-boost-for-fy28",
+   "source": "https://www.livemint.com/auto-news/pli-auto-scheme-budget-hike-heavy-industries-ev-push-india-11798358003833.html",
+   "exam": {
+    "score": 8,
+    "why": "PLI‑Auto budget rise, national importance"
+   },
+   "sources": [
+    {
+     "name": "Google News: schemes, appointments, MoUs",
+     "url": "https://www.livemint.com/auto-news/pli-auto-scheme-budget-hike-heavy-industries-ev-push-india-11798358003833.html"
+    }
+   ],
+   "by": "groq"
+  },
+  {
+   "category": "schemes",
+   "title_en": "Gujarat Biotechnology University launches Marine Biotechnology specialization",
+   "title_gu": "ગુજરાત બાયોટેક્નોલોજી યુનિવર્સિટીએ મરીન બાયોટેક્નોલોજી સ્પેશિયલાઇઝેશન શરૂ કર્યું",
+   "summary_en": "GBU started a Marine Biotechnology wing with about ten projects worth over ₹10 crore, backed by state and central agencies.",
+   "summary_gu": "GBUએ 10 કરોડથી વધુ મૂલ્યનાં લગભગ 10 પ્રોજેક્ટ્સ સાથે મરીન બાયોટેક્નોલોજી વિભાગ શરૂ કર્યો, રાજ્ય‑કેન્દ્રિય એજન્સીઓએ સહાય આપી.",
+   "facts": [
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "Marine Biotechnology specialization",
+     "v_gu": "મરીન બાયોટેક્નોલોજી સ્પેશિયલાઇઝેશન"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "Gujarat Biotechnology University, Gandhinagar",
+     "v_gu": "ગુજરાત બાયોટેક્નોલોજી યુનિવર્સિટી, ગાંધીનગર"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "2024 budget year",
+     "v_gu": "2024 ના બજેટ વર્ષમાં"
+    },
+    {
+     "k_en": "Amount",
+     "k_gu": "રકમ",
+     "v_en": "₹10 crore+ for projects",
+     "v_gu": "પ્રોજેક્ટ્સ માટે 10 કરોડથી વધુ"
+    },
+    {
+     "k_en": "Key faculty",
+     "k_gu": "મુખ્ય ફેકલ્ટી",
+     "v_en": "Dr. Ravindra Pal Singh, Dr. Nitin Trivedi, Dr. Neelam Kungwani",
+     "v_gu": "ડૉ. રવિન્દ્ર પાલ સિંહ, ડૉ. નિતિન ત્રિવેદી, ડૉ. નીલમ કુંગવાણી"
+    }
+   ],
+   "points_en": [
+    "Ten research projects focus on enzymes, algae, biofuels and marine pollution.",
+    "Funding comes from DBT, BRNS‑DAE, GSBTM and DST agencies.",
+    "DST allocated ₹1.85 crore for an outdoor algal cultivation facility."
+   ],
+   "points_gu": [
+    "દસ પ્રોજેક્ટ્સ એન્ઝાઇમ, અલ્ગી, બાયોફ્યુઅલ અને સમુદ્રી પ્રદૂષણ પર કેન્દ્રિત છે.",
+    "વિતરણ DBT, BRNS‑DAE, GSBTM અને DST એજન્સીઓ દ્વારા થાય છે.",
+    "DSTએ આઉટડોર અલ્ગલ કલ્ટિવેશન સુવિધા માટે ₹1.85 કરોડ ફાળવ્યા."
+   ],
+   "context_en": "Gujarat Biotechnology University (GBU) is a state‑run university in Gandhinagar focusing on biotech research.",
+   "context_gu": "ગુજરાત બાયોટેક્નોલોજી યુનિવર્સિટી (GBU) ગાંધીનગરમાં સ્થિત રાજ્ય ચલિત યુનિવર્સિટી છે, જે બાયોટેક્નોલોજી સંશોધન કરે છે.",
+   "remember_en": "Marine Biotechnology at GBU has 10+ projects worth >₹10 crore.",
+   "remember_gu": "GBUમાં મરીન બાયોટેક્નોલોજી માટે 10 થી વધુ પ્રોજેક્ટ્સ, મૂલ્ય >₹10 કરોડ.",
+   "why_en": "Shows Gujarat’s push for blue economy and research funding.",
+   "why_gu": "ગુજરાતની બ્લૂ ઇકોનોમી અને સંશોધન નાણાંકીય સહાય દર્શાવે છે.",
+   "details_en": "The Board of Governors at Gujarat Biotechnology University, guided by three internationally experienced scientists, launched a Marine Biotechnology specialization. About ten projects, valued at more than ₹10 crore, are now active. Funding and support come from the Department of Biotechnology, Board of Research in Nuclear Sciences, Gujarat State Biotechnology Mission and the Department of Science and Technology. Additionally, the state DST approved ₹1.85 crore for an outdoor algal cultivation and bioprocess facility, enabling large‑scale research on marine and freshwater algae.",
+   "details_gu": "ગુજરાત બાયોટેક્નોલોજી યુનિવર્સિટીના બોર્ડ ઓફ ગવર્નર્સે, ત્રણ આંતરરાષ્ટ્રીય અનુભવ ધરાવતા વૈજ્ઞાનિકોની માર્ગદર્શનમાં, મરીન બાયોટેક્નોલોજી સ્પેશિયલાઇઝેશન શરૂ કર્યું. 10 કરોડથી વધુ મૂલ્યનાં લગભગ દસ પ્રોજેક્ટ્સ હાલ સક્રિય છે. ડિપાર્ટમેન્ટ ઓફ બાયોટેક્નોલોજી, બોર્ડ ઓફ રિસર્ચ ઇન ન્યુક્લિયર સાયન્સિસ, ગુજરાત સ્ટેટ બાયોટેક્નોલોજી મિશન અને વિજ્ઞાન અને પ્રૌદ્યોગિકી વિભાગથી નાણાંકીય સહાય મળે છે. additionally, રાજ્ય DSTએ આઉટડોર અલ્ગલ કલ્ટિવેશન અને બાયોપ્રોસેસ સુવિધા માટે ₹1.85 ક્રોર ફાળવ્યા, જે સમુદ્રી અને મીઠા પાણીની શેવાળ પર મોટા પાયે સંશોધન સક્ષમ કરશે.",
+   "mcq": {
+    "q_en": "Which three scientists lead the new Marine Biotechnology specialization at GBU?",
+    "q_gu": "GBUમાં નવી મરીન બાયોટેક્નોલોજી સ્પેશિયલાઇઝેશનનું નેતૃત્વ કરનારા ત્રણ વૈજ્ઞાનિકો કોણ છે?",
+    "o_en": [
+     "Dr. Ravindra Pal Singh, Dr. Nitin Trivedi, Dr. Neelam Kungwani",
+     "Dr. Amit Patel, Dr. Nitin Trivedi, Dr. Neelam Kungwani",
+     "Dr. Ravindra Pal Singh, Dr. Meera Shah, Dr. Neelam Kungwani",
+     "Dr. Ravindra Pal Singh, Dr. Nitin Trivedi, Dr. Meera Shah"
+    ],
+    "o_gu": [
+     "ડૉ. રવિન્દ્ર પાલ સિંહ, ડૉ. નિતિન ત્રિવેદી, ડૉ. નીલમ કુંગવાણી",
+     "ડૉ. અમિત પટેલ, ડૉ. નિતિન ત્રિવેદી, ડૉ. નીલમ કુંગવાણી",
+     "ડૉ. રવિન્દ્ર પાલ સિંહ, ડૉ. મીરા શાહ, ડૉ. નીલમ કુંગવાણી",
+     "ડૉ. રવિન્દ્ર પાલ સિંહ, ડૉ. નિતિન ત્રિવેદી, ડૉ. મીરા શાહ"
+    ],
+    "a": 0,
+    "e_en": "The article lists Dr. Ravindra Pal Singh, Dr. Nitin Trivedi and Dr. Neelam Kungwani as the three faculty members.",
+    "e_gu": "લેખમાં ડૉ. રવિન્દ્ર પાલ સિંહ, ડૉ. નિતિન ત્રિવેદી અને ડૉ. નીલમ કુંગવાણીને ત્રણ ફેકલ્ટી તરીકે દર્શાવ્યા છે."
+   },
+   "id": "ca-gujarat-biotechnology-university-launches-marine-biotechnolo",
+   "source": "https://www.gujaratfirst.com/gandhinagar/blue-economy-a-historic-step-by-gbu-a-new-chapter-begins-with-10-projects-worth-over-%E2%82%B910-crore/363634/",
+   "exam": {
+    "score": 7,
+    "why": "blue economy projects, state initiative"
+   },
+   "sources": [
+    {
+     "name": "Google News (ગુજરાતી)",
+     "url": "https://www.gujaratfirst.com/gandhinagar/blue-economy-a-historic-step-by-gbu-a-new-chapter-begins-with-10-projects-worth-over-%E2%82%B910-crore/363634/"
+    }
+   ],
+   "by": "groq"
+  },
+  {
+   "category": "schemes",
+   "title_en": "PM Awas Yojana to release ₹40,000 installment by Dec 31",
+   "title_gu": "પ્રધાનમંત્રી આવાસ યોજના ૩૧ ડિસેમ્બર સુધી ₹૪૦,૦૦૦ આપશે",
+   "summary_en": "The Pradhan Mantri Awas Yojana will pay a first instalment of ₹40,000 to verified beneficiaries in selected districts by 31 December 2026.",
+   "summary_gu": "પ્રધાનમંત્રી આવાસ યોજનામાં પસંદ કરાયેલા જિલ્લાઓમાં ૩૧ ડિસેમ્બર ૨૦૨૬ સુધી પ્રથમ કিস্তિ તરીકે ₹૪૦,૦૦૦ આપવામાં આવશે.",
+   "facts": [
+    {
+     "k_en": "Scheme",
+     "k_gu": "યોજનાઃ",
+     "v_en": "Pradhan Mantri Awas Yojana (PMAY)",
+     "v_gu": "પ્રધાનમંત્રી આવાસ યોજના (PMAY)"
+    },
+    {
+     "k_en": "Installment amount",
+     "k_gu": "કિસ્તિ રકમ:",
+     "v_en": "₹40,000",
+     "v_gu": "₹૪૦,૦૦૦"
+    },
+    {
+     "k_en": "Deadline",
+     "k_gu": "મુદત:",
+     "v_en": "31 December 2026",
+     "v_gu": "૩૧ ડિસેમ્બર ૨૦૨૬"
+    },
+    {
+     "k_en": "Districts (Uttar Pradesh)",
+     "k_gu": "જિલ્લાઓ (ઉ.પ્ર.)",
+     "v_en": "Fatehpur",
+     "v_gu": "ફતેહપુર"
+    },
+    {
+     "k_en": "Districts (Bihar)",
+     "k_gu": "જિલ્લાઓ (બિહાર)",
+     "v_en": "Muzaffarpur",
+     "v_gu": "મુઝફ્ફર"
+    },
+    {
+     "k_en": "Total rural assistance",
+     "k_gu": "કુલ સહાય:",
+     "v_en": "₹1.20 lakh per family",
+     "v_gu": "પ્રતિ કુટુંબ ₹૧.૨૦ લાખ"
+    }
+   ],
+   "points_en": [
+    "Payment will be made through Direct Benefit Transfer.",
+    "Beneficiaries can track status on the Awaassoft portal.",
+    "Sanction, approval and bank credit are separate steps."
+   ],
+   "points_gu": [
+    "પેમેન્ટ ડાયરેક્ટ બેનેફિટ ટ્રાન્સફર દ્વારા થશે.",
+    "લાભાર્થીઓ Awaassoft પોર્ટલ પર સ્થિતિ તપાસી શકે છે.",
+    "સંશોધન, મંજૂરી અને બેંક ક્રેડિટ અલગ પગલાં છે."
+   ],
+   "context_en": "PMAY is a central government housing scheme launched in 2015 to provide affordable homes to poor families.",
+   "context_gu": "PMAY ૨૦૧૫માં શરૂ થયેલી કેન્દ્ર સરકારની ગૃહ યોજના છે, જે ગરીબ કુટુંબોને સસ્તા ઘર આપે છે.",
+   "remember_en": "PMAY first instalment ₹40,000 due by 31 Dec 2026 in Fatehpur and Muzaffarpur.",
+   "remember_gu": "PMAYની પ્રથમ કિસ્તિ ₹૪૦,૦૦૦, ૩૧ ડિસેમ્બર ૨૦૨૬ સુધી ફતેહપુર અને મુઝફ્ફરમાં.",
+   "why_en": "Exam may ask about scheme amount, deadline and districts for payment.",
+   "why_gu": "પરીક્ષામાં યોજના રકમ, મુદત અને જિલ્લાઓ વિશે પ્રશ્નો આવી શકે.",
+   "details_en": "The Pradhan Mantri Awas Yojana (PMAY) will release a first instalment of ₹40,000 to verified rural beneficiaries in Fatehpur district of Uttar Pradesh and Muzaffarpur district of Bihar. The payment must be approved and transferred by 31 December 2026. The amount will be sent through Direct Benefit Transfer, and beneficiaries can check their status on the Awaassoft website using their registration details. PMAY provides a total housing assistance of ₹1.20 lakh per eligible family in plain rural areas. The scheme distinguishes between sanction, approval and actual bank credit, so the transfer may take time after approval.",
+   "details_gu": "પ્રધાનમંત્રી આવાસ યોજના (PMAY) ફતેહપુર (ઉત્તર પ્રદેશ) અને મુઝફ્ફર (બિહાર) જિલ્લામાં પ્રમાણિત ગ્રામિણ લાભાર્થીઓને પ્રથમ કિસ્તિ તરીકે ₹૪૦,૦૦૦ આપશે. આ ચુકવણી ૩૧ ડિસેમ્બર ૨૦૨૬ સુધી મંજૂર અને ટ્રાન્સફર થવી જોઈએ. રકમ ડાયરેક્ટ બેનેફિટ ટ્રાન્સફર દ્વારા મોકલવામાં આવશે, અને લાભાર્થીઓ તેમની નોંધણી વિગતોથી Awaassoft વેબસાઇટ પર સ્થિતિ તપાસી શકે છે. PMAY યોગ્ય ગ્રામિણ કુટુંબોને કુલ ₹૧.૨૦ લાખ ઘર સહાય આપે છે. યોજના સંશોધન, મંજૂરી અને બેંક ક્રેડિટને અલગ પગલાં તરીકે ગણે છે, તેથી મંજૂરી પછી ટ્રાન્સફર માટે સમય લાગી શકે છે.",
+   "mcq": {
+    "q_en": "Which two districts will receive the ₹40,000 PMAY instalment by 31 December 2026?",
+    "q_gu": "કયા બે જિલ્લાઓને ૩૧ ડિસેમ્બર ૨૦૨૬ સુધી PMAYની ₹૪૦,૦૦૦ કિસ્તિ મળશે?",
+    "o_en": [
+     "Fatehpur and Muzaffarpur",
+     "Arwal and Aurangabad",
+     "Bihar and Uttar Pradesh",
+     "Saran and Siwan"
+    ],
+    "o_gu": [
+     "ફતેહપુર અને મુઝફ્ફર",
+     "અર્વલ અને ઓરંગાબાદ",
+     "બિહાર અને ઉત્તર પ્રદેશ",
+     "સરણ અને સિવન"
+    ],
+    "a": 0,
+    "e_en": "The sources list Fatehpur (Uttar Pradesh) and Muzaffarpur (Bihar) as the districts.",
+    "e_gu": "સ્રોતોમાં ફતેહપુર (ઉ.પ્ર.) અને મુઝફ્ફર (બિહાર) દર્શાવ્યા છે."
+   },
+   "id": "ca-pm-awas-yojana-to-release-40-000-installment-by-dec-31",
+   "source": "https://www.jagranjosh.com/general-knowledge/pm-awas-yojana-which-districts-are-set-for-the-40000-first-installment-by-december-31-check-fatehpur-muzaffarpur-azamgarh-and-other-districtwise-updates-1820015316-1",
+   "exam": {
+    "score": 7,
+    "why": "PM Awas Yojana installments, national scheme"
+   },
+   "sources": [
+    {
+     "name": "Google News: schemes, appointments, MoUs",
+     "url": "https://www.jagranjosh.com/general-knowledge/pm-awas-yojana-which-districts-are-set-for-the-40000-first-installment-by-december-31-check-fatehpur-muzaffarpur-azamgarh-and-other-districtwise-updates-1820015316-1"
+    }
+   ],
+   "by": "groq"
+  },
+  {
+   "category": "gujarat",
+   "title_en": "Banaskantha projects worth Rs 433.92 crore approved",
+   "title_gu": "બનાસકાંઠા પ્રોજેક્ટ્સ માટે ૪૩૩.૯૨ કરોડની મંજૂરી",
+   "summary_en": "The Gujarat government approved development projects in Banaskantha costing Rs 433.92 crore and issued 20,034 SVAMITVA property cards.",
+   "summary_gu": "ગુજરાત સરકારએ બનાસકાંઠામાં ૪૩૩.૯૨ કરોડ ખર્ચાવાળા વિકાસ પ્રોજેક્ટ્સને મંજૂરી આપી અને ૨૦,૦૩૪ SVAMITVA સંપત્તિ કાર્ડો જારી કર્યા.",
+   "facts": [
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "Banaskantha district, Gujarat",
+     "v_gu": "બનાસકાંઠા જિલ્લો, ગુજરાત"
+    },
+    {
+     "k_en": "Amount",
+     "k_gu": "રકમ",
+     "v_en": "Rs 433.92 crore",
+     "v_gu": "Rs 433.92 કરોડ"
+    },
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "20,034 SVAMITVA property cards",
+     "v_gu": "૨૦,૦૩૪ SVAMITVA સંપત્તિ કાર્ડો"
+    }
+   ],
+   "points_en": [],
+   "points_gu": [],
+   "context_en": "",
+   "context_gu": "",
+   "remember_en": "Banaskantha projects: Rs 433.92 crore, 20,034 SVAMITVA cards.",
+   "remember_gu": "બનાસકાંઠા પ્રોજેક્ટ્સ: Rs 433.92 કરોડ, 20,034 SVAMITVA કાર્ડો.",
+   "why_en": "Shows government investment and land‑record reforms in Gujarat.",
+   "why_gu": "ગુજરાતમાં સરકારની રોકાણ અને જમીન‑રેકોર્ડ સુધારા દર્શાવે છે.",
+   "details_en": "",
+   "details_gu": "",
+   "mcq": {
+    "q_en": "How many SVAMITVA property cards were issued for the Banaskantha projects?",
+    "q_gu": "બનાસકાંઠા પ્રોજેક્ટ્સ માટે કેટલા SVAMITVA સંપત્તિ કાર્ડો જારી થયા?",
+    "o_en": [
+     "15,000",
+     "20,034",
+     "25,500",
+     "30,000"
+    ],
+    "o_gu": [
+     "૧૫,૦૦૦",
+     "૨૦,૦૩૪",
+     "૨૫,૫૦૦",
+     "૩૦,૦૦૦"
+    ],
+    "a": 1,
+    "e_en": "The source states 20,034 cards.",
+    "e_gu": "સ્રોતમાં ૨૦,૦૩૪ કાર્ડો જણાવવામાં આવ્યા છે."
+   },
+   "id": "ca-banaskantha-projects-worth-rs-433-92-crore-approved",
+   "source": "https://cmogujarat.gov.in/en/latest-news/banaskantha-development-projects-svamitva-property-cards-gujarat",
+   "exam": {
+    "score": 6,
+    "why": "large Banaskantha development projects"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://cmogujarat.gov.in/en/latest-news/banaskantha-development-projects-svamitva-property-cards-gujarat"
+    }
+   ],
+   "by": "groq"
+  }
+ ]
+}
