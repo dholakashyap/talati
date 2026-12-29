@@ -227,6 +227,87 @@
    "by": "groq"
   },
   {
+   "category": "awards",
+   "title_en": "Gujarat wins National Water Award 2026, third rank",
+   "title_gu": "ગુજરાતને નેશનલ વોટર એવોર્ડ 2026, ત્રીજો ક્રમ મળ્યો",
+   "summary_en": "Gujarat secured the third position in Water Resource Management at the National Water Awards 2026.",
+   "summary_gu": "ગુજરાતે નેશનલ વોટર એવોર્ડ 2026માં જળ સંસાધન વ્યવસ્થાપનમાં ત્રીજો ક્રમ મેળવ્યો.",
+   "facts": [
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "National Water Awards 2026",
+     "v_gu": "નેશનલ વોટર એવોર્ડ 2026"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "Delhi, India",
+     "v_gu": "દિલ્હી, ભારત"
+    },
+    {
+     "k_en": "Rank",
+     "k_gu": "ક્રમ",
+     "v_en": "Third in Water Resource Management",
+     "v_gu": "જળ સંસાધન વ્યવસ્થાપનમાં ત્રીજો ક્રમ"
+    },
+    {
+     "k_en": "Who (presenter)",
+     "k_gu": "કોણ (પ્રસ્તુત કરનાર)",
+     "v_en": "President of India and Central Water Power Minister C.R. Patil",
+     "v_gu": "ભારતના રાષ્ટ્રપતિ અને કેન્દ્રિય જળશક્તિ મંત્રી C.R. Patil"
+    },
+    {
+     "k_en": "Who (recipient)",
+     "k_gu": "કોણ (પ્રાપ્ત કરનાર)",
+     "v_en": "P.C. Vyas, Secretary, Water Supply Department, Gujarat Government",
+     "v_gu": "પી.સી. વાયસ, સચિવ, પાણી પુરવઠા વિભાગ, ગુજરાત સરકાર"
+    }
+   ],
+   "points_en": [],
+   "points_gu": [],
+   "context_en": "The National Water Awards recognize excellence in water resource management across India.",
+   "context_gu": "નેશનલ વોટર એવોર્ડ્સ ભારતભરમાં જળ સંસાધન વ્યવસ્થાપનની શ્રેષ્ઠતા માટે આપવામાં આવે છે.",
+   "remember_en": "Gujarat ranked third in water management at the 2026 National Water Awards.",
+   "remember_gu": "ગુજરાતે 2026 નેશનલ વોટર એવોર્ડમાં જળ વ્યવસ્થાપનમાં ત્રીજો ક્રમ મેળવ્યો.",
+   "why_en": "Shows Gujarat’s consistent performance in water management for exams.",
+   "why_gu": "પરીક્ષાઓ માટે ગુજરાતની જળ વ્યવસ્થાપનમાં સતત પ્રદર્શન દર્શાવે છે.",
+   "details_en": "",
+   "details_gu": "",
+   "mcq": {
+    "q_en": "Which rank did Gujarat achieve in Water Resource Management at the National Water Awards 2026?",
+    "q_gu": "નેશનલ વોટર એવોર્ડ 2026માં જળ સંસાધન વ્યવસ્થાપનમાં ગુજરાતે કયો ક્રમ મેળવ્યો?",
+    "o_en": [
+     "First",
+     "Second",
+     "Third",
+     "Fourth"
+    ],
+    "o_gu": [
+     "પ્રથમ",
+     "બીજું",
+     "ત્રીજું",
+     "ચોથું"
+    ],
+    "a": 2,
+    "e_en": "Gujarat was placed third.",
+    "e_gu": "ગુજરાતને ત્રીજો ક્રમ મળ્યો."
+   },
+   "id": "ca-gujarat-wins-national-water-award-2026-third-rank",
+   "source": "https://www.gujaratfirst.com/videos/national-water-awards-2026-gujarat-ranks-third-in-the-country-in-water-resource-management/363799/",
+   "exam": {
+    "score": 7,
+    "why": "National Water Awards rank"
+   },
+   "sources": [
+    {
+     "name": "Google News (ગુજરાતી)",
+     "url": "https://www.gujaratfirst.com/videos/national-water-awards-2026-gujarat-ranks-third-in-the-country-in-water-resource-management/363799/"
+    }
+   ],
+   "by": "groq"
+  },
+  {
    "category": "schemes",
    "title_en": "Gujarat to upgrade 60 ITIs with Rs 3,000 crore",
    "title_gu": "ગુજરાતમાં 60 ITI ને 3,000 કરોડમાં અપગ્રેડ કરશે",
@@ -311,6 +392,271 @@
     {
      "name": "Google News (ગુજરાતી)",
      "url": "https://www.gujaratfirst.com/gandhinagar/gujarat-60-iti-upgrade-3000-crore-25-lakh-youth-skill-employment-mission/363812/"
+    }
+   ],
+   "by": "groq"
+  },
+  {
+   "category": "economy",
+   "title_en": "Record coal delivery to thermal power plants on 27 Dec 2026",
+   "title_gu": "૨૭ ડિસેમ્બર ૨૦૨૬એ થર્મલ પ્લાન્ટમાં કોયલની રેકોર્ડ ડિલિવરી",
+   "summary_en": "On 27 December 2026, thermal power plants received a record 2.778 million tonnes of coal, raising stock by 0.425 million tonnes.",
+   "summary_gu": "૨૭ ડિસેમ્બર ૨૦૨૬એ થર્મલ પ્લાન્ટને ૨.૭૭૮ મિલિયન ટન કોયલ મળી, સ્ટોકમાં ૦.૪૨૫ મિલિયન ટન વધારો થયો.",
+   "facts": [
+    {
+     "k_en": "Date",
+     "k_gu": "તારીખ",
+     "v_en": "27 December 2026",
+     "v_gu": "૨૭ ડિસેમ્બર ૨૦૨૬"
+    },
+    {
+     "k_en": "Coal received",
+     "k_gu": "કોયલ પ્રાપ્ત",
+     "v_en": "2.778 million tonnes",
+     "v_gu": "૨.૭૭૮ મિલિયન ટન"
+    },
+    {
+     "k_en": "Stock increase",
+     "k_gu": "સ્ટોક વધારો",
+     "v_en": "0.425 million tonnes",
+     "v_gu": "૦.૪૨૫ મિલિયન ટન"
+    },
+    {
+     "k_en": "Total stock after delivery",
+     "k_gu": "કુલ સ્ટોક",
+     "v_en": "27.214 million tonnes",
+     "v_gu": "૨૭.૨૧૪ મિલિયન ટન"
+    },
+    {
+     "k_en": "Average daily freight trains",
+     "k_gu": "દૈનિક માલગાડીઓ",
+     "v_en": "482 trains per day",
+     "v_gu": "૪૮૨ ટ્રેન પ્રતિ દિવસ"
+    }
+   ],
+   "points_en": [
+    "Record delivery shows strong coal logistics.",
+    "Higher stock improves fuel security for power plants.",
+    "Railways supplied nearly 500 freight trains daily."
+   ],
+   "points_gu": [
+    "રેકોર્ડ ડિલિવરીથી કોયલ લોજિસ્ટિક્સની શક્તિ દેખાય છે.",
+    "વધુ સ્ટોકથી પ્લાન્ટની ઇંધણ સુરક્ષા મજબૂત થાય છે.",
+    "રેલવે દરરોજ લગભગ ૫૦૦ માલગાડીઓ મોકલે છે."
+   ],
+   "context_en": "Coal Ministry oversees coal production and supply; Indian Railways transports coal to power plants.",
+   "context_gu": "કોયલ મંત્રાલય કોયલનું ઉત્પાદન અને પુરવઠો સંભાળે છે; ભારતીય રેલવે કોયલને પ્લાન્ટ સુધી પહોંચાડે છે.",
+   "remember_en": "27 Dec 2026 – 2.778 Mt coal, 0.425 Mt stock rise.",
+   "remember_gu": "૨૭ ડિસેમ્બર ૨૦૨૬ – ૨.૭૭૮ મટ કોયલ, ૦.૪૨૫ મટ સ્ટોક વધારો.",
+   "why_en": "Exam may ask about record coal supply and its impact on energy security.",
+   "why_gu": "પરીક્ષામાં રેકોર્ડ કોયલ સપ્લાય અને ઊર્જા સુરક્ષા વિશે પ્રશ્નો હોઈ શકે.",
+   "details_en": "On 27 December 2026 the Ministry of Coal reported that thermal power plants received a historic 2.778 million tonnes of coal in a single day, the highest ever. This delivery lifted the day's coal stock by 0.425 million tonnes, bringing total stock to 27.214 million tonnes. The achievement reflects strong coordination among coal companies, Indian Railways and power utilities. During December, an average of 482 freight trains per day moved coal, with many days seeing 500 or more trains, ensuring continuous fuel supply and strengthening energy security.",
+   "details_gu": "૨૭ ડિસેમ્બર ૨૦૨૬એ કોયલ મંત્રાલયે જાણ કરી કે થર્મલ પ્લાન્ટને એક દિવસે ઇતિહાસિક ૨.૭૭૮ મિલિયન ટન કોયલ મળી, જે સૌથી વધુ છે. આ ડિલિવરીથી સ્ટોકમાં ૦.૪૨૫ મિલિયન ટન વધારો થયો, કુલ સ્ટોક ૨૭.૨૧૪ મિલિયન ટન થયો. આ સફળતા કોયલ કંપનીઓ, ભારતીય રેલવે અને વીજ યુટિલિટીઓ વચ્ચેની મજબૂત સહકારને દર્શાવે છે. ડિસેમ્બરમાં દરરોજ સરેરાશ ૪૮૨ માલગાડીઓ કોયલ પરિવહન કરે છે, અને ઘણા દિવસો ૫૦૦થી વધુ ટ્રેન મોકલવામાં આવી, જે સતત ઇંધણ પુરવઠો અને ઊર્જા સુરક્ષા મજબૂત કરે છે.",
+   "mcq": {
+    "q_en": "What was the amount of coal received by thermal power plants on 27 December 2026?",
+    "q_gu": "૨૭ ડિસેમ્બર ૨૦૨૬એ થર્મલ પ્લાન્ટને કેટલા કોયલ મળ્યા?",
+    "o_en": [
+     "1.5 million tonnes",
+     "2.0 million tonnes",
+     "2.778 million tonnes",
+     "3.0 million tonnes"
+    ],
+    "o_gu": [
+     "૧.૫ મિલિયન ટન",
+     "૨.૦ મિલિયન ટન",
+     "૨.૭૭૮ મિલિયન ટન",
+     "૩.૦ મિલિયન ટન"
+    ],
+    "a": 2,
+    "e_en": "The record delivery was 2.778 million tonnes.",
+    "e_gu": "રેકોર્ડ ડિલિવરી ૨.૭૭૮ મિલિયન ટન હતી."
+   },
+   "id": "ca-record-coal-delivery-to-thermal-power-plants-on-27-dec-2026",
+   "source": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356310",
+   "exam": {
+    "score": 6,
+    "why": "coal‑record in thermal plants"
+   },
+   "sources": [
+    {
+     "name": "PIB, Government of India",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356310"
+    }
+   ],
+   "by": "groq"
+  },
+  {
+   "category": "schemes",
+   "title_en": "India introduces Geographical Indication Amendment Bill 2026",
+   "title_gu": "ભારતમાં ભૌગોલિક સૂચક સુધારો બિલ 2026 રજૂ થયો",
+   "summary_en": "The Union Ministry of Commerce and Industry moved a bill to amend the Geographical Indication Act, aiming to simplify registration and strengthen protection of Indian products.",
+   "summary_gu": "વાણિજ્ય અને ઉદ્યોગ મંત્રાલયે ભૌગોલિક સૂચક અધિનિયમમાં સુધારો લાવવા માટે બિલ રજૂ કર્યું, જેથી નોંધણી સરળ બને અને ભારતીય ઉત્પાદનોની સુરક્ષા મજબૂત થાય.",
+   "facts": [
+    {
+     "k_en": "Bill",
+     "k_gu": "બિલ",
+     "v_en": "Geographical Indication (Registration and Protection) (Amendment) Bill, 2026",
+     "v_gu": "ભૌગોલિક સૂચક (નોંધણી અને સુરક્ષા) (સુધારો) બિલ, 2026"
+    },
+    {
+     "k_en": "Ministry",
+     "k_gu": "મંત્રાલય",
+     "v_en": "Ministry of Commerce and Industry",
+     "v_gu": "વાણિજ્ય અને ઉદ્યોગ મંત્રાલય"
+    },
+    {
+     "k_en": "Date introduced",
+     "k_gu": "તારીખ",
+     "v_en": "28 December 2026",
+     "v_gu": "28 ડિસેમ્બર 2026"
+    },
+    {
+     "k_en": "Key aim",
+     "k_gu": "લક્ષ્ય",
+     "v_en": "Simplify procedures and provide stronger protection",
+     "v_gu": "પ્રક્રિયાઓ સરળ બનાવવી અને સુરક્ષા મજબૂત કરવી"
+    },
+    {
+     "k_en": "International goal",
+     "k_gu": "આંતરરાષ્ટ્રીય લક્ષ્ય",
+     "v_en": "Align law with global standards and protect GI abroad",
+     "v_gu": "કાયદો આંતરરાષ્ટ્રીય ધોરણો સાથે સુસંગત કરવો અને વિદેશમાં GI સુરક્ષિત કરવો"
+    }
+   ],
+   "points_en": [
+    "Registration renewal every ten years will be removed.",
+    "Producers can act against misuse without mandatory registration.",
+    "State agencies can enforce GI rights with digital records."
+   ],
+   "points_gu": [
+    "દર દસ વર્ષમાં નવુંકરણની જરૂરિયાત દૂર થશે.",
+    "ઉત્પાદકોને બિન-નોધણી વગર દુરુપયોગ સામે કાર્યવાહી કરવાનો અધિકાર મળશે.",
+    "રાજ્ય એજન્સીઓ ડિજિટલ રેકોર્ડ સાથે GI અધિકારો અમલમાં મૂકી શકશે."
+   ],
+   "context_en": "Geographical Indication (GI) marks identify products linked to a specific region, protected under the GI Act, 1999.",
+   "context_gu": "ભૌગોલિક સૂચક (GI) ચિહ્નો ખાસ પ્રદેશ સાથે જોડાયેલા ઉત્પાદનોને ઓળખે છે, જે GI અધિનિયમ, 1999 હેઠળ સુરક્ષિત છે.",
+   "remember_en": "GI Amendment Bill 2026 aims to ease registration and boost protection.",
+   "remember_gu": "GI સુધારો બિલ 2026 નોંધણી સરળ અને સુરક્ષા મજબૂત કરે છે.",
+   "why_en": "Exam may ask about new GI rules, ministry, and key changes.",
+   "why_gu": "પરીક્ષામાં નવા GI નિયમો, મંત્રાલય અને મુખ્ય ફેરફારો પૂછાઈ શકે છે.",
+   "details_en": "On 28 December 2026, the Union Ministry of Commerce and Industry introduced the Geographical Indication (Registration and Protection) (Amendment) Bill, 2026 in the Rajya Sabha. The bill proposes changes to the Geographical Indication Act, 1999 to simplify procedures, reduce compliance burden, and strengthen protection against misuse. It removes the ten‑year renewal requirement, extends validity indefinitely unless cancelled, and shortens the opposition period to two months (extendable by one month). Producers meeting GI specifications gain the right to use the GI and act against infringement without mandatory registration. State and central agencies can enforce GI rights using digital records, and voluntary certification of GI standards is introduced. The aim is to align Indian GI law with international standards and secure protection of Indian GIs abroad.",
+   "details_gu": "28 ડિસેમ્બર 2026 ના રોજ, યુનિયન વાણિજ્ય અને ઉદ્યોગ મંત્રાલયે રાજયસભામાં ભૌગોલિક સૂચક (નોંધણી અને સુરક્ષા) (સુધારો) બિલ, 2026 રજૂ કર્યું. આ બિલ ભૌગોલિક સૂચક અધિનિયમ, 1999 માં ફેરફારો કરે છે, જેથી પ્રક્રિયાઓ સરળ બને, પાલનનું ભાર ઓછું થાય અને દુરુપયોગ સામે સુરક્ષા મજબૂત થાય. દસ વર્ષમાં નવુંકરણની આવશ્યકતા દૂર થાય, રદ ન થાય ત્યાં સુધી માન્યતા અનિશ્ચિત સમય સુધી વધે, અને વિરોધની અવધિ બે મહિના (એક મહિના સુધી વધારી શકાય) સુધી ઘટે. GI સ્પષ્ટીકરણો પૂર્ણ કરનારા ઉત્પાદકોને બિન-નોધણી વગર GI ઉપયોગ અને દુરુપયોગ સામે કાર્યવાહી કરવાનો અધિકાર મળે. કેન્દ્ર અને રાજ્ય એજન્સીઓ ડિજિટલ રેકોર્ડ સાથે GI અધિકારો અમલમાં મૂકી શકે છે, અને સ્વૈચ્છિક GI પ્રમાણપત્ર પણ રજૂ થાય છે. આ પગલાં ભારતીય GI કાયદાને આંતરરાષ્ટ્રીય ધોરણો સાથે સુસંગત કરે છે અને વિદેશમાં ભારતીય GI ની સુરક્ષા સુનિશ્ચિત કરે છે.",
+   "mcq": {
+    "q_en": "Which ministry introduced the Geographical Indication Amendment Bill, 2026?",
+    "q_gu": "કયા મંત્રાલયે ભૌગોલિક સૂચક સુધારો બિલ, 2026 રજૂ કર્યું?",
+    "o_en": [
+     "Ministry of Agriculture",
+     "Ministry of Commerce and Industry",
+     "Ministry of Finance",
+     "Ministry of Home Affairs"
+    ],
+    "o_gu": [
+     "કૃષિ મંત્રાલય",
+     "વાણિજ્ય અને ઉદ્યોગ મંત્રાલય",
+     "વિત્ત મંત્રાલય",
+     "ગૃહ મંત્રાલય"
+    ],
+    "a": 1,
+    "e_en": "The Ministry of Commerce and Industry moved the bill.",
+    "e_gu": "વાણિજ્ય અને ઉદ્યોગ મંત્રાલયે બિલ રજૂ કર્યું."
+   },
+   "id": "ca-india-introduces-geographical-indication-amendment-bill-2026",
+   "source": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356325",
+   "exam": {
+    "score": 6,
+    "why": "GI Bill amendment for products"
+   },
+   "sources": [
+    {
+     "name": "PIB, Government of India",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356325"
+    },
+    {
+     "name": "PIB, Government of India",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356134"
+    }
+   ],
+   "by": "groq"
+  },
+  {
+   "category": "gujarat",
+   "title_en": "Gujarat Talukas Mostly Safe in Groundwater Extraction",
+   "title_gu": "ગુજરાતનાં તળુકાઓમાં મોટાભાગનું પાણી સુરક્ષિત",
+   "summary_en": "About 72% of Gujarat’s talukas are classified as safe for groundwater extraction, while the rest need attention.",
+   "summary_gu": "લગભગ ૭૨% ગુજરાતનાં તળુકાઓને પાણીની ખેંચાણ માટે સુરક્ષિત ગણવામાં આવ્યા છે, બાકીનું ધ્યાન જરૂરી છે.",
+   "facts": [
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "181 talukas safe",
+     "v_gu": "૧૮૧ તળુકાઓ સુરક્ષિત"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "28 Dec 2026",
+     "v_gu": "૨૮ ડિસેમ્બર ૨૦૨૬"
+    },
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "Minister V. Somanna",
+     "v_gu": "મંત્રિ વી. સોમન્ના"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "Gujarat, India",
+     "v_gu": "ગુજરાત, ભારત"
+    }
+   ],
+   "points_en": [
+    "Safe talukas are 71.83% of total",
+    "Semi‑critical, critical, over‑exploited and saline units also listed",
+    "Groundwater extraction stage is 55.95% overall"
+   ],
+   "points_gu": [
+    "સુરક્ષિત તળુકાઓ ૭૧.૮૩% છે",
+    "અર્ધ‑સાવચેત, ગંભીર, અતિ‑ઉપયોગ અને ખારો તળુકાઓ પણ છે",
+    "પાણીની કુલ ખેંચાણ સ્તર ૫૫.૯૫% છે"
+   ],
+   "context_en": "Jal Shakti Ministry (Ministry of Water Resources) monitors groundwater across India; Central Ground Water Board conducts assessments.",
+   "context_gu": "જલ શક્તિ મંત્રાલય (પાણી સંસાધન મંત્રાલય) ભારતભરમાં જમીનનું પાણી નિરીક્ષણ કરે છે; સેન્ટ્રલ ગ્રાઉન્ડ વોટર બોર્ડ મૂલ્યાંકન કરે છે.",
+   "remember_en": "71.83% of Gujarat talukas are safe for groundwater use.",
+   "remember_gu": "૭૧.૮૩% ગુજરાત તળુકાઓ પાણી માટે સુરક્ષિત છે.",
+   "why_en": "Exam may ask about groundwater status and responsible ministry.",
+   "why_gu": "પરીક્ષામાં જમીનનું પાણીની સ્થિતિ અને જવાબદાર મંત્રાલય વિશે પ્રશ્નો હોઈ શકે છે.",
+   "details_en": "On 28 December 2026, Minister of State for Jal Shakti V. Somanna told the Rajya Sabha that 181 out of 252 talukas in Gujarat are safe, meaning extraction is up to 70%. The remaining units include 31 semi‑critical, 3 critical, 25 over‑exploited and 12 saline talukas. Overall groundwater extraction in the state is at 55.95%, with 14.33 BCM withdrawn annually, mainly for irrigation. The data comes from the Central Ground Water Board working with the state government. The ministry also highlighted ongoing water projects under AMRUT 2.0 and the Jal Jeevan Mission to improve water security.",
+   "details_gu": "૨૮ ડિસેમ્બર ૨૦૨૬એ જલ શક્તિ મંત્રાલયના રાજ્યમંત્રી વી. સોમન્નાએ રાજયસભામાં જણાવ્યું કે ૨૫૨ તળુકાઓમાં ૧૮૧ સુરક્ષિત છે, એટલે કે પાણીનું ઉપભોગ ૭૦% સુધી છે. બાકી ૩૧ અર્ધ‑સાવચેત, ૩ ગંભીર, ૨૫ અતિ‑ઉપયોગ અને ૧૨ ખારો તળુકાઓ છે. રાજ્યનું કુલ પાણી ઉપભોગ ૫૫.૯૫% છે, જેમાં ૧૪.૩૩ બિલિયન ક્યુબિક મીટર વર્ષમાં કાઢવામાં આવે છે, મુખ્યત્વે સિંચાઈ માટે. આ માહિતી સેન્ટ્રલ ગ્રાઉન્ડ વોટર બોર્ડ અને રાજ્ય સરકારની સહકારથી મળી છે. મંત્રાલયએ AMRUT 2.0 અને જલ જીવન મિશન હેઠળ પાણી સુરક્ષા સુધારવા માટે પ્રોજેક્ટ્સની જાણ કરી છે.",
+   "mcq": {
+    "q_en": "How many Gujarat talukas were classified as safe in groundwater extraction?",
+    "q_gu": "જમીનનું પાણી ખેંચાણ માટે કેટલા ગુજરાત તળુકાઓને સુરક્ષિત ગણવામાં આવ્યા?",
+    "o_en": [
+     "181",
+     "252",
+     "31",
+     "25"
+    ],
+    "o_gu": [
+     "૧૮૧",
+     "૨૫૨",
+     "૩૧",
+     "૨૫"
+    ],
+    "a": 0,
+    "e_en": "The minister said 181 of 252 talukas are safe.",
+    "e_gu": "મંત્રીએ કહ્યું કે ૨૫૨માં ૧૮૧ તળુકાઓ સુરક્ષિત છે."
+   },
+   "id": "ca-gujarat-talukas-mostly-safe-in-groundwater-extraction",
+   "source": "https://deshgujarat.com/2026/12/28/72-of-gujarats-talukas-safe-in-groundwater-extraction-centre-replies-to-nathwani/",
+   "exam": {
+    "score": 6,
+    "why": "groundwater safety data"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://deshgujarat.com/2026/12/28/72-of-gujarats-talukas-safe-in-groundwater-extraction-centre-replies-to-nathwani/"
     }
    ],
    "by": "groq"
