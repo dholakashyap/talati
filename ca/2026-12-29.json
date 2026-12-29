@@ -309,6 +309,170 @@
   },
   {
    "category": "schemes",
+   "title_en": "Gujarat to develop five mega food parks",
+   "title_gu": "ગુજરાતમાં પાંચ મેગા ફૂડ પાર્ક્સનું નિર્માણ",
+   "summary_en": "The Gujarat government will set up five mega food parks to create agro corridors for exporting food to the United States and Europe.",
+   "summary_gu": "ગુજરાત સરકાર પાંચ મેગા ફૂડ પાર્ક્સ બનાવીને યુ.એસ. અને યુરોપને નિકાસ માટે કૃષિ માર્ગો તૈયાર કરશે.",
+   "facts": [
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "mega food parks",
+     "v_gu": "મેગા ફૂડ પાર્ક્સ"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "Gujarat",
+     "v_gu": "ગુજરાત"
+    },
+    {
+     "k_en": "Number",
+     "k_gu": "સંખ્યા",
+     "v_en": "5 locations",
+     "v_gu": "૫ સ્થળો"
+    },
+    {
+     "k_en": "Purpose",
+     "k_gu": "હેતુ",
+     "v_en": "agro corridors for US and Europe exports",
+     "v_gu": "યુ.એસ. અને યુરોપ નિકાસ માટે કૃષિ માર્ગો"
+    }
+   ],
+   "points_en": [],
+   "points_gu": [],
+   "context_en": "",
+   "context_gu": "",
+   "remember_en": "Five mega food parks will be built in Gujarat.",
+   "remember_gu": "ગુજરાતમાં પાંચ મેગા ફૂડ પાર્ક્સ બનશે.",
+   "why_en": "Shows government's focus on food processing and export growth.",
+   "why_gu": "ખાદ્ય પ્રોસેસિંગ અને નિકાસમાં સરકારની દૃષ્ટિ દર્શાવે છે.",
+   "details_en": "",
+   "details_gu": "",
+   "mcq": {
+    "q_en": "How many mega food parks will Gujarat develop?",
+    "q_gu": "ગુજરાત કેટલા મેગા ફૂડ પાર્ક્સ બનાવશે?",
+    "o_en": [
+     "3",
+     "4",
+     "5",
+     "6"
+    ],
+    "o_gu": [
+     "૩",
+     "૪",
+     "૫",
+     "૬"
+    ],
+    "a": 2,
+    "e_en": "The plan mentions five locations.",
+    "e_gu": "યોજનામાં પાંચ સ્થળોનો ઉલ્લેખ છે."
+   },
+   "id": "ca-gujarat-to-develop-five-mega-food-parks",
+   "source": "https://www.bhaskarenglish.in/local/gujarat/news/gujarat-plans-agro-corridors-mega-food-parks-exports-140135925.html",
+   "exam": {
+    "score": 7,
+    "why": "Mega food parks, major Gujarat export plan"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://www.bhaskarenglish.in/local/gujarat/news/gujarat-plans-agro-corridors-mega-food-parks-exports-140135925.html"
+    }
+   ],
+   "by": "groq"
+  },
+  {
+   "category": "gujarat",
+   "title_en": "President Droupadi Murmu opens Rashtrapati Garden in Dehradun",
+   "title_gu": "રાષ્ટ્રપતિ દ્રૌપદી મુર્મુએ દેહેરાદૂનમાં રાષ્ટ્રપતિ ઉદ્યાનનું ઉદ્ઘાટન કર્યું",
+   "summary_en": "President Droupadi Murmu inaugurated the Rashtrapati Garden in Dehradun on 29 December 2026. It will open to the public from 1 January 2027.",
+   "summary_gu": "રાષ્ટ્રપતિ દ્રૌપદી મુર્મુએ 29 ડિસેમ્બર 2026ને દેહેરાદૂનમાં રાષ્ટ્રપતિ ઉદ્યાનનું ઉદ્ઘાટન કર્યું. 1 જાન્યુઆરી 2027થી જનતા માટે ખુલ્લું રહેશે.",
+   "facts": [
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "President Droupadi Murmu",
+     "v_gu": "રાષ્ટ્રપતિ દ્રૌપદી મુર્મુ"
+    },
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "Inaugurated Rashtrapati Garden",
+     "v_gu": "રાષ્ટ્રપતિ ઉદ્યાનનું ઉદ્ઘાટન કર્યું"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "Dehradun, Uttarakhand",
+     "v_gu": "દેહરાદૂન, ઉત્તરાખંડ"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "29 December 2026",
+     "v_gu": "29 ડિસેમ્બર 2026"
+    },
+    {
+     "k_en": "Opening date",
+     "k_gu": "ખુલ્લા થવાનો દિવસ",
+     "v_en": "1 January 2027",
+     "v_gu": "1 જાન્યુઆરી 2027"
+    }
+   ],
+   "points_en": [
+    "Garden covers about 132 acres.",
+    "Entry fee is ₹20 per person.",
+    "Tickets can be booked online from 29 December 2026."
+   ],
+   "points_gu": [
+    "ઉદ્યાન લગભગ 132 એકર વિસ્તારનું છે.",
+    "પ્રવેશ ફી પ્રતિ વ્યક્તિ ₹20 છે.",
+    "ટિકિટો 29 ડિસેમ્બર 2026થી ઑનલાઇન બુક કરી શકાય છે."
+   ],
+   "context_en": "Rashtrapati Bhavan is the official residence of the President of India, located in New Delhi.",
+   "context_gu": "રાષ્ટ્રપતિ ભવન ભારતના રાષ્ટ્રપતિનું અધિકૃત નિવાસસ્થાન છે, જે ન્યૂ દિલ્હી માં છે.",
+   "remember_en": "President Murmu opened the garden on 29 Dec 2026; public entry starts 1 Jan 2027.",
+   "remember_gu": "રાષ્ટ્રપતિ મુર્મુએ 29 ડિસેમ્બર 2026ને ઉદ્યાનનું ઉદ્ઘાટન કર્યું; જનતા માટે 1 જાન્યુઆરી 2027થી ખુલ્લું રહેશે.",
+   "why_en": "Exam may ask about new public facilities and dates of opening.",
+   "why_gu": "પરીક્ષામાં નવા જાહેર સુવિધાઓ અને ખુલ્લા થવાના દિવસો વિશે પ્રશ્નો આવી શકે છે.",
+   "details_en": "On 29 December 2026, President Droupadi Murmu inaugurated the Rashtrapati Garden in Dehradun, Uttarakhand. The garden spans roughly 132 acres and focuses on sustainable conservation of native species and urban green spaces. It offers themed gardens, water bodies, fitness and yoga zones, and a children's area. Entry will be allowed from 1 January 2027 with a fee of ₹20 per person. Tickets can be booked online from the inauguration day or bought at designated ticket counters. Opening hours differ by season: 6 am‑8 pm in winter and 5 am‑9 pm in summer.",
+   "details_gu": "29 ડિસેમ્બર 2026ને, રાષ્ટ્રપતિ દ્રૌપદી મુર્મુએ ઉત્તરાખંડના દેહેરાદૂનમાં રાષ્ટ્રપતિ ઉદ્યાનનું ઉદ્ઘાટન કર્યું. ઉદ્યાન લગભગ 132 એકર વિસ્તારનું છે અને સ્થાનિક પ્રજાતિઓ અને શહેરી હરિયાળીનું ટકાઉ સંરક્ષણ કરે છે. તેમાં થીમેટિક બગીચા, જળાશય, ફિટનેસ અને યોગ ક્ષેત્ર, અને બાળકોનું ઉદ્યાન છે. 1 જાન્યુઆરી 2027થી પ્રવેશ માટે પ્રતિ વ્યક્તિ ₹20 ફી રહેશે. ટિકિટો ઉદ્ઘાટન દિવસે ઑનલાઇન બુક કરી શકાય છે અથવા નિર્ધારિત કાઉન્ટર પર ખરીદી શકાય છે. શિયાળામાં 6 વાજે‑8 વાજે અને ઉનાળામાં 5 વાજે‑9 વાજે ખુલ્લા રહેશે.",
+   "mcq": {
+    "q_en": "When will the Rashtrapati Garden in Dehradun open to the public?",
+    "q_gu": "દેહરાદૂનમાં રાષ્ટ્રપતિ ઉદ્યાન ક્યારે જનતા માટે ખુલ્લું થશે?",
+    "o_en": [
+     "29 December 2026",
+     "1 January 2027",
+     "15 January 2027",
+     "31 December 2026"
+    ],
+    "o_gu": [
+     "29 ડિસેમ્બર 2026",
+     "1 જાન્યુઆરી 2027",
+     "15 જાન્યુઆરી 2027",
+     "31 ડિસેમ્બર 2026"
+    ],
+    "a": 1,
+    "e_en": "The garden opens on 1 January 2027.",
+    "e_gu": "ઉદ્યાન 1 જાન્યુઆરી 2027ને ખુલ્લું થશે."
+   },
+   "id": "ca-president-droupadi-murmu-opens-rashtrapati-garden-in-dehradu",
+   "source": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356597",
+   "exam": {
+    "score": 7,
+    "why": "President inaugurates national park, notable event"
+   },
+   "sources": [
+    {
+     "name": "PIB, Government of India",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356597"
+    }
+   ],
+   "by": "groq"
+  },
+  {
+   "category": "schemes",
    "title_en": "Gujarat to upgrade 60 ITIs with Rs 3,000 crore",
    "title_gu": "ગુજરાતમાં 60 ITI ને 3,000 કરોડમાં અપગ્રેડ કરશે",
    "summary_en": "The state will modernise 60 industrial training institutes costing Rs 3,000 crore under the Navam Gujarat Skill Employment Mission.",
@@ -657,6 +821,184 @@
     {
      "name": "Google News: Gujarat government",
      "url": "https://deshgujarat.com/2026/12/28/72-of-gujarats-talukas-safe-in-groundwater-extraction-centre-replies-to-nathwani/"
+    }
+   ],
+   "by": "groq"
+  },
+  {
+   "category": "gujarat",
+   "title_en": "Gujarat to set up 59 special NDPS courts from Jan 1, 2027",
+   "title_gu": "ગुजरાતમાં 1 જાન્યુઆરી 2027થી 59 વિશેષ એનડીપીએસ કોર્ટો શરૂ",
+   "summary_en": "The state will create 59 exclusive courts under the NDPS Act to speed up drug trials.",
+   "summary_gu": "રાજ્ય 59 વિશેષ નાર્કોટિક ડ્રગ્સ અને સાયકોટ્રોપિક પદાર્થો (એનડીપીએસ) કોર્ટો સ્થાપી દ્રવ્યોના કેસો ઝડપથી નિકાલ કરશે.",
+   "facts": [
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "59 special NDPS courts",
+     "v_gu": "59 વિશેષ એનડીપીએસ કોર્ટો"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "From 1 January 2027",
+     "v_gu": "1 જાન્યુઆરી 2027થી"
+    },
+    {
+     "k_en": "Who announced",
+     "k_gu": "કોણે જાહેરાત કરી",
+     "v_en": "Deputy Chief Minister Harsh Sanghavi",
+     "v_gu": "ઉપમુખ्यमंत्री હર્ષ સંગવીએ"
+    },
+    {
+     "k_en": "Purpose",
+     "k_gu": "ઉદ્દેશ",
+     "v_en": "Fast‑track drug cases, make Gujarat drug‑free in 1,000 days",
+     "v_gu": "દ્રવ્યોના કેસો ઝડપી નિકાલ, 1,000 દિવસમાં ગુજરતને દ્રવ્યોમુક્ત બનાવવું"
+    },
+    {
+     "k_en": "Posts created",
+     "k_gu": "પદો",
+     "v_en": "590 judicial and administrative posts",
+     "v_gu": "590 ન્યાયિક અને પ્રશાસનિક પદો"
+    }
+   ],
+   "points_en": [
+    "Surat will have the most courts – six.",
+    "Ahmedabad City Civil Court gets five courts.",
+    "Backlog was 5,149 NDPS cases as of 15 Aug 2026."
+   ],
+   "points_gu": [
+    "સુરતમાં સૌથી વધુ – છ કોર્ટો.",
+    "અમદાવાદ સિટી સિવિલ કોર્ટને પાંચ કોર્ટો.",
+    "15 ઓગસ્ટ 2026 સુધી 5,149 કેસો બેકલોગ."
+   ],
+   "context_en": "The Narcotic Drugs and Psychotropic Substances (NDPS) Act, 1985 governs drug offences in India.",
+   "context_gu": "નાર્ખોટિક ડ્રગ્સ અને સાયકોટ્રોપિક પદાર્થો (એનડીપીએસ) અધિનિયમ, 1985 ભારતમાં દ્રવ્યોના ગુનાઓને નિયંત્રિત કરે છે.",
+   "remember_en": "59 courts start on 1 Jan 2027 to clear NDPS backlog.",
+   "remember_gu": "59 કોર્ટો 1 જાન્યુઆરી 2027થી શરૂ, એનડીપીએસ બેકલોગ સાફ કરવા.",
+   "why_en": "Exam may ask about new courts, dates, and purpose.",
+   "why_gu": "પરીક્ષામાં નવા કોર્ટો, તારીખો અને ઉદ્દેશ વિશે પ્રશ્નો આવી શકે.",
+   "details_en": "The Gujarat government will establish 59 exclusive special courts under the Narcotic Drugs and Psychotropic Substances Act from 1 January 2027. Deputy Chief Minister Harsh Sanghavi announced the move as part of a plan to make Gujarat drug‑free within 1,000 days. The courts will work under the Gujarat High Court and aim to reduce a backlog of 5,149 NDPS cases recorded on 15 August 2026. Surat will host six courts, Ahmedabad City Civil Court five, and Rajkot four. A total of 590 judicial and administrative posts, including 59 Additional District Judges, will be created to run the courts.",
+   "details_gu": "ગुજરાત સરકાર 1 જાન્યુઆરી 2027થી નાર્કોટિક ડ્રગ્સ અને સાયકોટ્રોપિક પદાર્થો (એનડીપીએસ) અધિનિયમ હેઠળ 59 વિશેષ કોર્ટો સ્થાપિત કરશે. ઉપમુખ्यमंत्री હર્ષ સંગવીએ આ પગલાને 1,000 દિવસમાં ગુજરતને દ્રવ્યોમુક્ત બનાવવા માટેની યોજનાનો ભાગ તરીકે જાહેર કર્યું. કોર્ટો ગુજરત હાઇ કોર્ટની દેખરેખ હેઠળ કામ કરશે અને 15 ઓગસ્ટ 2026 સુધી નોંધાયેલ 5,149 કેસોનું બેકલોગ ઘટાડવાનું લક્ષ્ય છે. સુરતમાં છ કોર્ટો, અમદાવાદ સિટી સિવિલ કોર્ટમાં પાંચ અને રાજકોટમાં ચાર કોર્ટો હશે. કોર્ટો ચલાવવા માટે 590 ન્યાયિક અને પ્રશાસનિક પદો, જેમાં 59 એડિશનલ જિલ્લા જજ શામેલ છે, બનાવવામાં આવશે.",
+   "mcq": {
+    "q_en": "How many special NDPS courts will Gujarat start on 1 January 2027?",
+    "q_gu": "ગुજરાત 1 જાન્યુઆરી 2027થી કેટલા વિશેષ એનડીપીએસ કોર્ટો શરૂ કરશે?",
+    "o_en": [
+     "45",
+     "59",
+     "72",
+     "84"
+    ],
+    "o_gu": [
+     "૪૫",
+     "૫૯",
+     "૭૨",
+     "૮૪"
+    ],
+    "a": 1,
+    "e_en": "The announcement specified 59 courts.",
+    "e_gu": "જાહેરાતમાં 59 કોર્ટો જણાવવામાં આવ્યા હતા."
+   },
+   "id": "ca-gujarat-to-set-up-59-special-ndps-courts-from-jan-1-2027",
+   "source": "https://deshgujarat.com/2026/12/29/gujarat-to-set-up-59-special-ndps-courts-from-january-1-to-fast-track-drug-cases/",
+   "exam": {
+    "score": 6,
+    "why": "59 NDPS courts, legal reform impact"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://deshgujarat.com/2026/12/29/gujarat-to-set-up-59-special-ndps-courts-from-january-1-to-fast-track-drug-cases/"
+    }
+   ],
+   "by": "groq"
+  },
+  {
+   "category": "schemes",
+   "title_en": "Gujarat launches Namo Lakshmi scheme for girls’ education",
+   "title_gu": "ગુજરાતમાં નમો લક્ષ્મી યોજના શરૂ, દીકરીઓની શિક્ષણ માટે",
+   "summary_en": "The Gujarat government started the Namo Lakshmi scheme to give financial aid to girls studying in classes 9‑12, up to ₹50,000 each.",
+   "summary_gu": "ગુજરાત સરકાર નમો લક્ષ્મી યોજના શરૂ કરી, ધોરણ 9‑12માં અભ્યાસ કરતી દીકરીઓને મહત્તમ ₹50,000 સુધી સહાય આપે છે.",
+   "facts": [
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "Namo Lakshmi scheme for girls’ education",
+     "v_gu": "નમો લક્ષ્મી યોજના"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "started in 2024",
+     "v_gu": "2024માં શરૂ"
+    },
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "Gujarat state government",
+     "v_gu": "ગુજરાત રાજ્ય સરકાર"
+    },
+    {
+     "k_en": "Amount",
+     "k_gu": "રકમ",
+     "v_en": "up to **₹50,000** per student",
+     "v_gu": "દર વિદ્યાર્થી માટે **₹50,000** સુધી"
+    },
+    {
+     "k_en": "Eligibility",
+     "k_gu": "પાત્રતા",
+     "v_en": "girls in classes 9‑12 from govt or recognised private schools, family income ≤ **₹6 lakh**",
+     "v_gu": "સરકારી/મંજૂર ખાનગી શાળાઓમાં ધોરણ 9‑12ની દીકરીઓ, પરિવારની આવક ≤ **₹6 લાખ**"
+    }
+   ],
+   "points_en": [
+    "Aid is paid in installments over four years",
+    "₹5,000 per year for classes 9‑10, ₹7,500 per year for classes 11‑12",
+    "Additional ₹10,000 after class 10 board, ₹15,000 after class 12 board"
+   ],
+   "points_gu": [
+    "સહાય ચાર વર્ષમાં કિસ્સાવાર મળે છે",
+    "ધોરણ 9‑10 માટે વર્ષમાં ₹5,000, ધોરણ 11‑12 માટે વર્ષમાં ₹7,500",
+    "ધોરણ 10 અને 12 બોર્ડ પાસ કર્યા પછી વધારાની રકમ મળે છે"
+   ],
+   "context_en": "The scheme is part of Gujarat’s effort to increase girl‑child enrolment in secondary education.",
+   "context_gu": "યોજનાનો હેતુ ગુજરાતમાં દીકરીઓની માધ્યમિક અને ઉચ્ચતર માધ્યમિક શિક્ષણમાં દાખલાત વધારવો છે.",
+   "remember_en": "Namo Lakshmi – ₹50,000 aid for girls class 9‑12.",
+   "remember_gu": "નમો લક્ષ્મી – ધોરણ 9‑12ની દીકરીઓને ₹50,000 સહાય.",
+   "why_en": "Exam may ask about scheme name, amount, eligibility and start year.",
+   "why_gu": "પરીક્ષામાં યોજના નામ, રકમ, પાત્રતા અને શરૂ વર્ષ પૂછાઈ શકે.",
+   "details_en": "The Gujarat state government launched the Namo Lakshmi scheme in 2024 under Chief Minister Bhupendra Patel. It aims to prevent girls from dropping out after class 8 by providing financial support up to **₹50,000** per student. Eligible girls studying in classes 9‑12 in government or recognised private schools receive monthly payments (₹500 for classes 9‑10, ₹750 for classes 11‑12) for ten months each year, plus a one‑time bonus after passing the class 10 and class 12 board exams. Families must have an annual income of **₹6 lakh** or less. The aid is transferred directly to the mother’s bank account, or to the student’s account if the mother is deceased. For the 2025‑26 financial year, the government earmarked **₹1,250 crore** to cover over 12 lakh beneficiaries, and by September 2025 more than 10.49 lakh girls had already received over **₹1,000 crore** in assistance.",
+   "details_gu": "ગુજરાત રાજ્ય સરકારે 2024માં મુખ્યમંત્રી ભૂપેન્દ્ર પટેલની દેખરેખ હેઠળ નમો લક્ષ્મી યોજના શરૂ કરી. ધોરણ 8 પછી દીકરીઓને અભ્યાસ છોડવો ન પડે એ માટે દરેક વિદ્યાર્થીને મહત્તમ **₹50,000** સુધી સહાય આપવામાં આવે છે. પાત્રતા ધરાવતી ધોરણ 9‑12ની દીકરીઓને મહિને ₹500 (ધોરણ 9‑10) અને ₹750 (ધોરણ 11‑12) દસ મહિના માટે મળે છે, તેમજ ધોરણ 10 અને ધોરણ 12ની બોર્ડ પરીક્ષા પાસ કર્યા પછી ક્રમશઃ ₹10,000 અને ₹15,000નું બોનસ મળે છે. પરિવારની વાર્ષિક આવક **₹6 લાખ** અથવા ઓછા હોવી જોઈએ. સહાય સીધી માતાની બેંક ખાતામાં (માતા ન હોય તો વિદ્યાર્થીની ખાતામાં) ટ્રાન્સફર થાય છે. 2025‑26 નાણાકીય વર્ષ માટે સરકારએ **₹1,250 કરોડ**ની સહાયની જોગવાઈ કરી, 12 લાખથી વધુ વિદ્યાર્થીને આવરી લેવા. સપ્ટેમ્બર 2025 સુધી 10.49 લાખથી વધુ દીકરીઓને **₹1,000 કરોડ**થી વધુ સહાય મળી છે.",
+   "mcq": {
+    "q_en": "What is the maximum financial assistance a girl can receive under Gujarat’s Namo Lakshmi scheme?",
+    "q_gu": "ગુજરાતની નમો લક્ષ્મી યોજનામાં દીકરીને મળતી મહત્તમ સહાય કેટલી છે?",
+    "o_en": [
+     "₹25,000",
+     "₹35,000",
+     "₹50,000",
+     "₹75,000"
+    ],
+    "o_gu": [
+     "₹25,000",
+     "₹35,000",
+     "₹50,000",
+     "₹75,000"
+    ],
+    "a": 2,
+    "e_en": "The scheme provides up to ₹50,000 per eligible student.",
+    "e_gu": "યોજનામાં દરેક પાત્ર વિદ્યાર્થીને મહત્તમ ₹50,000 સહાય મળે છે."
+   },
+   "id": "ca-gujarat-launches-namo-lakshmi-scheme-for-girls-education",
+   "source": "https://tv9gujarati.com/photo-gallery/gujarat-government-scheme-namo-lakshmi-yojana-gujarat-50000-assistance-eligibility-income-limit-dbt-1572865.html",
+   "exam": {
+    "score": 6,
+    "why": "Namo Lakshmi scholarship, major student scheme"
+   },
+   "sources": [
+    {
+     "name": "Google News (ગુજરાતી)",
+     "url": "https://tv9gujarati.com/photo-gallery/gujarat-government-scheme-namo-lakshmi-yojana-gujarat-50000-assistance-eligibility-income-limit-dbt-1572865.html"
     }
    ],
    "by": "groq"
