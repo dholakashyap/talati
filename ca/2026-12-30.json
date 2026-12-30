@@ -2,6 +2,103 @@
  "date": "2026-12-30",
  "items": [
   {
+   "category": "gujarat",
+   "title_en": "Gujarat records 0.9% unemployment and tops cyber‑fraud action",
+   "title_gu": "ગુજરાતે 0.9% બેરોજગારી અને સાયબર ઠગાઈમાં ટોચનું સ્થાન મેળવ્યું",
+   "summary_en": "Gujarat's unemployment fell to 0.9%, the lowest in India, and it led the nation in tackling cyber and financial fraud.",
+   "summary_gu": "ગુજરાતમાં બેરોજગારી 0.9% સુધી ઘટી, દેશમાં સૌથી નીચી, અને સાયબર‑વિત્તીય ઠગાઈમાં દેશની ટોચ પર.",
+   "facts": [
+    {
+     "k_en": "Unemployment rate",
+     "k_gu": "બેરોજગારી દર",
+     "v_en": "0.9 per cent",
+     "v_gu": "0.9 ટકા"
+    },
+    {
+     "k_en": "Cyber‑fraud ranking",
+     "k_gu": "સાયબર ઠગાઈમાં રેન્ક",
+     "v_en": "Top position nationally",
+     "v_gu": "દેશમાં ટોચનું સ્થાન"
+    },
+    {
+     "k_en": "Anganwadi recruitment",
+     "k_gu": "આંગણવાડી ભરતી",
+     "v_en": "12,000 posts filled",
+     "v_gu": "12,000 પદો ભરાયા"
+    },
+    {
+     "k_en": "Police recruitment",
+     "k_gu": "પોલીસ ભરતી",
+     "v_en": "12,000 posts filled",
+     "v_gu": "12,000 પદો ભરાયા"
+    },
+    {
+     "k_en": "Digital certificates issued",
+     "k_gu": "ડિજિટલ પ્રમાણપત્રો જારી",
+     "v_en": "2.75 lakh",
+     "v_gu": "2.75 લાખ"
+    },
+    {
+     "k_en": "Financial aid to farmers",
+     "k_gu": "કિસાનોને નાણાકીય સહાય",
+     "v_en": "Rs 10,000 crore",
+     "v_gu": "₹ 10,000 કરોડ"
+    }
+   ],
+   "points_en": [
+    "Gujarat's unemployment is the lowest among Indian states.",
+    "The state led the country in strict action against cyber and financial fraud.",
+    "12,000 Anganwadi and 12,000 police posts were recruited transparently.",
+    "2.75 lakh digital certificates help citizens access services faster."
+   ],
+   "points_gu": [
+    "ગુજરાતમાં બેરોજગારી ભારતની રાજ્યોમાં સૌથી નીચી છે.",
+    "સાઇબર અને નાણાકીય ઠગાઈમાં રાજ્યએ કડક પગલાં લીધા.",
+    "12,000 આંગણવાડી અને 12,000 પોલીસ પદો પારદર્શક રીતે ભરાયા.",
+    "2.75 લાખ ડિજિટલ પ્રમાણપત્રોથી સેવાઓ ઝડપી મળે છે."
+   ],
+   "context_en": "The Gujarat government reviews its four‑year performance under Chief Minister Bhupendra Patel.",
+   "context_gu": "ગુજરાત સરકાર મુખ્યમંત્રિ ભુપેન્દ્ર પટેલ હેઠળની ચાર વર્ષની કામગીરીની સમીક્ષા કરે છે.",
+   "remember_en": "Gujarat unemployment 0.9%, top in cyber‑fraud action.",
+   "remember_gu": "ગુજરાત બેરોજગારી 0.9%, સાયબર ઠગાઈમાં ટોચ.",
+   "why_en": "Exam may ask about Gujarat's unemployment rate and fraud‑control ranking.",
+   "why_gu": "પરીક્ષામાં ગુજરાતની બેરોજગારી અને ઠગાઈ નિયંત્રણ રેન્ક પૂછાઈ શકે.",
+   "details_en": "After a cabinet meeting in Gandhinagar, the state spokesperson said Gujarat's unemployment fell to 0.9 per cent, the lowest in India. The government also claimed the top national position for strict action against cyber and financial fraud. It completed transparent recruitment of 12,000 Anganwadi workers and 12,000 police personnel. Around 2.75 lakh digital certificates were issued to speed up citizen services. Additionally, the state provided Rs 10,000 crore to farmers for crop losses due to natural calamities.",
+   "details_gu": "ગાંધીનગરમાં કેબિનેટ બેઠક પછી રાજ્ય પ્રસારકએ જણાવ્યું કે ગુજરાતમાં બેરોજગારી 0.9 ટકા સુધી ઘટી, જે ભારતમાં સૌથી નીચી છે. રાજ્યએ સાયબર અને નાણાકીય ઠગાઈ સામે કડક પગલાં લીધા, જેના કારણે દેશમાં ટોચનું સ્થાન મેળવ્યું. 12,000 આંગણવાડી કર્મચારીઓ અને 12,000 પોલીસ પદો પારદર્શક રીતે ભરાયા. લગભગ 2.75 લાખ ડિજિટલ પ્રમાણપત્રો જારી કરીને નાગરિક સેવાઓ ઝડપી બની. additionally, કુદરતી આપત્તિથી થયેલ પાક નુકસાન માટે કિસાનોને 10,000 કરોડ રૂપિયાની સહાય આપવામાં આવી.",
+   "mcq": {
+    "q_en": "What was Gujarat's unemployment rate as reported after the cabinet meeting?",
+    "q_gu": "કેબિનેટ બેઠક પછી ગુજરાતની બેરોજગારી દર કેટલી હતી?",
+    "o_en": [
+     "0.5 per cent",
+     "0.9 per cent",
+     "1.2 per cent",
+     "1.5 per cent"
+    ],
+    "o_gu": [
+     "0.5 ટકા",
+     "0.9 ટકા",
+     "1.2 ટકા",
+     "1.5 ટકા"
+    ],
+    "a": 1,
+    "e_en": "The report stated the unemployment rate was 0.9 per cent.",
+    "e_gu": "રિપોર્ટમાં બેરોજગારી દર 0.9 ટકા જણાવાયો હતો."
+   },
+   "id": "ca-gujarat-records-0-9-unemployment-and-tops-cyber-fraud-action",
+   "source": "https://tennews.in/gujarat-reports-0-9-pc-unemployment-rate-tops-national-ranking-in-cyber-fraud-action/",
+   "exam": {
+    "score": 8,
+    "why": "Unemployment rate, cyber‑fraud ranking"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://tennews.in/gujarat-reports-0-9-pc-unemployment-rate-tops-national-ranking-in-cyber-fraud-action/"
+    }
+   ],
+   "by": "groq"
+  },
+  {
    "category": "schemes",
    "title_en": "Gujarat signs ₹4,000 crore solar and storage MoU with Solex Energy",
    "title_gu": "ગુજરાતે સોલેક્સ એનર્જી સાથે ૪,૦૦૦ કરોડનું સોલાર અને સ્ટોરેજ એમઓયુ કર્યું",
@@ -72,6 +169,188 @@
     {
      "name": "Google News: schemes, appointments, MoUs",
      "url": "https://scanx.trade/stock-market-news/companies/solex-energy-signs-4-000-crore-mou-with-gujarat-government-for-solar-manufacturing-and-bess-facilities/39267775"
+    }
+   ],
+   "by": "groq"
+  },
+  {
+   "category": "schemes",
+   "title_en": "Bondada Engineering wins ₹5,600.99 crore BharatNet order for Gujarat",
+   "title_gu": "બોન્ડાડા એન્જિનિયરિંગને ગુજરાત માટે ₹5,600.99 કોડિનું ભારતનેટ ઓર્ડર મળ્યો",
+   "summary_en": "Bondada Engineering Ltd received an advance work order of ₹5,600.99 crore for Phase III of the Gujarat Amended BharatNet Programme.",
+   "summary_gu": "બોન્ડાડા એન્જિનિયરિંગ લિમિટેડને ગુજરાત સુધારેલ ભારતનેટ પ્રોગ્રામ ત્રીજા તબક્કા માટે ₹5,600.99 કોડિનું અગ્રિમ કામનું ઓર્ડર મળ્યું.",
+   "facts": [
+    {
+     "k_en": "Company",
+     "k_gu": "કંપની",
+     "v_en": "Bondada Engineering Ltd",
+     "v_gu": "બોન્ડાડા એન્જિનિયરિંગ લિમિટેડ"
+    },
+    {
+     "k_en": "Order value",
+     "k_gu": "રકમ",
+     "v_en": "₹5,600.99 crore",
+     "v_gu": "₹5,600.99 કોડિ"
+    },
+    {
+     "k_en": "Programme",
+     "k_gu": "પ્રોગ્રામ",
+     "v_en": "Gujarat Amended BharatNet Programme Phase III",
+     "v_gu": "ગુજરાત સુધારેલ ભારતનેટ પ્રોગ્રામ ત્રીજો તબક્કો"
+    },
+    {
+     "k_en": "Issuing agency",
+     "k_gu": "જારી કરનાર એજન્સી",
+     "v_en": "Gujarat Fibre Grid Network Ltd on behalf of Digital Bharat Nidhi",
+     "v_gu": "ગુજરાત ફાઇબર ગ્રિડ નેટવર્ક લિમિટેડ, ડિજિટલ ભારત નిధિની તરફથી"
+    },
+    {
+     "k_en": "Date of announcement",
+     "k_gu": "તારીખ",
+     "v_en": "29 December 2026",
+     "v_gu": "૨૯ ડિસેમ્બર ૨૦૨૬"
+    }
+   ],
+   "points_en": [
+    "The order is the largest ever for Bondada Group.",
+    "It includes surveying, design, supply, installation and O&M of fibre infrastructure.",
+    "The project aims to boost digital connectivity across Gujarat."
+   ],
+   "points_gu": [
+    "આ ઓર્ડર બોન્ડાડા ગ્રુપ માટે સૌથી મોટો છે.",
+    "તેમાં સર્વે, ડિઝાઇન, સપ્લાય, ઇન્સ્ટોલેશન અને ઓપરેશન‑મેઇન્ટેનન્સ શામેલ છે.",
+    "પ્રોજેક્ટ ગુજરાતમાં ડિજિટલ કનેક્ટિવિટી વધારશે."
+   ],
+   "context_en": "BharatNet is a national scheme to provide high‑speed broadband to rural India, managed by the Department of Telecommunications.",
+   "context_gu": "ભારતનેટ ભારત સરકારનું ગ્રામિણ વિસ્તારોમાં હાઈ‑સ્પીડ બ્રોડબૅન્ડ પ્રદાન કરવાનું યોજના છે, જે ટેલિકોમ્યુનિકેશન્સ મંત્રાલય દ્વારા સંચાલિત છે.",
+   "remember_en": "Bondada Engineering got a ₹5,600.99 crore BharatNet order on 29 Dec 2026.",
+   "remember_gu": "બોન્ડાડા એન્જિનિયરિંગને ૨૯ ડિસે ૨૦૨૬એ ₹5,600.99 કોડિનું ભારતનેટ ઓર્ડર મળ્યું.",
+   "why_en": "Shows major private participation in India's rural broadband push.",
+   "why_gu": "ભારતની ગ્રામિણ બ્રોડબૅન્ડ પહેલમાં ખાનગી ક્ષેત્રની મોટી ભાગીદારી દર્શાવે છે.",
+   "details_en": "On 29 December 2026, Gujarat Fibre Grid Network Ltd issued an advance work order worth ₹5,600.99 crore to Bondada Engineering Ltd for Phase III of the Gujarat Amended BharatNet Programme. The contract, the biggest in Bondada Group’s history, covers surveying, designing, supplying, installing, testing, commissioning and later operations and maintenance of the fibre network. The work will be carried out by Bondada as part of a consortium of engineering, procurement and construction partners, strengthening digital connectivity across Gujarat under the national BharatNet initiative.",
+   "details_gu": "૨૯ ડિસેમ્બર ૨૦૨૬એ, ગુજરાત ફાઇબર ગ્રિડ નેટવર્ક લિમિટેડે બોન્ડાડા એન્જિનિયરિંગ લિમિટેડને ગુજરાત સુધારેલ ભારતનેટ પ્રોગ્રામ ત્રીજા તબક્કા માટે ₹5,600.99 કોડિનું અગ્રિમ કામનું ઓર્ડર આપ્યું. આ ઓર્ડર બોન્ડાડા ગ્રુપનો સૌથી મોટો છે અને તેમાં સર્વે, ડિઝાઇન, સપ્લાય, ઇન્સ્ટોલેશન, ટેસ્ટિંગ, કમિશનિંગ અને પછીની ઓપરેશન‑મેઇન્ટેનન્સ શામેલ છે. બોન્ડાડા અન્ય EPC ભાગીદારો સાથે કન્સોર્ટિયમમાં કામ કરશે, જે ભારતનેટ રાષ્ટ્રીય પહેલ હેઠળ ગુજરાતમાં ડિજિટલ કનેક્ટિવિટી મજબૂત કરશે.",
+   "mcq": {
+    "q_en": "Which company received a ₹5,600.99 crore order for Phase III of Gujarat's BharatNet programme?",
+    "q_gu": "કયા કંપનીને ગુજરાતના ભારતનેટ પ્રોગ્રામ ત્રીજા તબક્કા માટે ₹5,600.99 કોડિનું ઓર્ડર મળ્યું?",
+    "o_en": [
+     "Reliance Infrastructure Ltd",
+     "Larsen & Toubro Ltd",
+     "Bondada Engineering Ltd",
+     "Tata Projects Ltd"
+    ],
+    "o_gu": [
+     "રિલાયન્સ ઇન્ફ્રાસ્ટ્રક્ચર લિમિટેડ",
+     "લાર્સન એન્ડ ટુબ્રો લિમિટેડ",
+     "બોન્ડાડા એન્જિનિયરિંગ લિમિટેડ",
+     "ટાટા પ્રોજેક્ટ્સ લિમિટેડ"
+    ],
+    "a": 2,
+    "e_en": "Bondada Engineering Ltd was awarded the order.",
+    "e_gu": "બોન્ડાડા એન્જિનિયરિંગ લિમિટેડને ઓર્ડર મળ્યો."
+   },
+   "id": "ca-bondada-engineering-wins-5-600-99-crore-bharatnet-order-for-",
+   "source": "https://www.kotakneo.com/news/stocks/bondada-engineering-bags-rs-5601-crore-bharatnet-order-for-gujarat-project-shares-close-2-84-percent-higher/",
+   "exam": {
+    "score": 7,
+    "why": "BharatNet order, large connectivity project"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://www.kotakneo.com/news/stocks/bondada-engineering-bags-rs-5601-crore-bharatnet-order-for-gujarat-project-shares-close-2-84-percent-higher/"
+    }
+   ],
+   "by": "groq"
+  },
+  {
+   "category": "gujarat",
+   "title_en": "Gujarat CM orders steps to fix tribal drinking water gaps",
+   "title_gu": "ગુજરાતી મુખ્યમંત્રીએ જાતિ વિસ્તારોમાં પીવાના પાણીની ખામીઓ દૂર કરવા પગલાં આપ્યા",
+   "summary_en": "Chief Minister Bhupendra Patel told Water Supply and Panchayat departments to close gaps in tribal water supply and keep schemes running.",
+   "summary_gu": "મુખ્યમંત્રીએ ભુપેન્દ્ર પટેલે પાણી પુરવઠા અને પંચાયત વિભાગોને જાતિ વિસ્તારોમાં પાણીની ખામીઓ દૂર કરવા અને યોજનાઓ ચાલુ રાખવા કહ્યું.",
+   "facts": [
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "**Bhupendra Patel** (Chief Minister)",
+     "v_gu": "**ભુપેન્દ્ર પટેલ** (મુખ્યમંત્રિ)"
+    },
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "Directed departments to plug gaps in drinking water supply",
+     "v_gu": "પાણી પુરવઠા અને પંચાયત વિભાગોને પીવાના પાણીની ખામીઓ દૂર કરવા આદેશ આપ્યો"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "Gandhinagar, Gujarat",
+     "v_gu": "ગાંધીનગર, ગુજરાત"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "December 29, 2023",
+     "v_gu": "૨૯ ડિસેમ્બર ૨૦૨૩"
+    },
+    {
+     "k_en": "Numbers",
+     "k_gu": "સંખ્યા",
+     "v_en": "**16.23 lakh** tribal households have tap connections; **372** group schemes operational",
+     "v_gu": "**૧૬.૨૩ લાખ** જાતિ ઘરોએ નલ જોડાણ; **૩૭૨** જૂથ પાણી યોજના કાર્યરત"
+    }
+   ],
+   "points_en": [
+    "The meeting reviewed the 'Nal Se Jal' and 'Jal Jeevan Mission' programmes.",
+    "More than 16,000 villages get water from surface sources; 2,150 rely on groundwater.",
+    "Departments will survey hamlets, fix leaks, and build extra sumps and tanks."
+   ],
+   "points_gu": [
+    "'નળ સે જલ' અને 'જલ જીવન મિશન' યોજનાઓની સમીક્ષા થઈ.",
+    "૧૬,૦૦૦થી વધુ ગામો સપાટી પાણીથી, ૨,૧૫૦ ગામો ભૂગર્ભ પાણીથી પાણી મેળવે છે.",
+    "વિભાગો ગામોનું સર્વે, લીક સુધારણા અને વધારાના સમ્પ અને ટાંકા બનાવશે."
+   ],
+   "context_en": "Jal Jeevan Mission is a national scheme to provide tap water to rural households, launched in 2019.",
+   "context_gu": "જલ જીવન મિશન ૨૦૧૯માં શરૂ થયેલી રાષ્ટ્રીય યોજના છે, જે ગ્રામિણ ઘરોએ નલ પાણી આપવાનું લક્ષ્ય ધરાવે છે.",
+   "remember_en": "Bhupendra Patel ordered fixes for tribal water gaps on Dec 29, 2023.",
+   "remember_gu": "ભુપેન્દ્ર પટેલે ૨૯ ડિસેમ્બર ૨૦૨૩એ જાતિ પાણીની ખામીઓ સુધારવા આદેશ આપ્યો.",
+   "why_en": "Exam may ask about government actions on water supply and related figures.",
+   "why_gu": "પરીક્ષામાં પાણી પુરવઠા સંબંધિત સરકારની ક્રિયાઓ અને આંકડાઓ પૂછાઈ શકે.",
+   "details_en": "On December 29, 2023, Chief Minister Bhupendra Patel held a high‑level review in Gandhinagar. He instructed the Water Supply and Panchayat departments to work together to close gaps in drinking water distribution in tribal areas and keep schemes functional. The meeting examined the 'Nal Se Jal' and 'Jal Jeevan Mission' programmes, noting that 91.18 lakh rural households have tap connections, including 16.23 lakh in tribal regions. Over 16,000 villages receive surface water, 2,150 rely on groundwater, and 372 group schemes operate. Challenges include hilly terrain and weak internal networks. The department will conduct hamlet‑wise surveys, repair leaks, improve distribution, and add sumps and elevated tanks, while encouraging Gram Panchayats and water committees to maintain schemes.",
+   "details_gu": "૨૯ ડિસેમ્બર ૨૦૨૩એ મુખ્યમંત્રિ ભુપેન્દ્ર પટેલે ગાંધીનગરમાં ઉચ્ચ સ્તરની સમીક્ષા બેઠક યોજી. તેમણે પાણી પુરવઠા અને પંચાયત વિભાગોને જાતિ વિસ્તારોમાં પીવાના પાણીની વિતરણમાં ખામીઓ દૂર કરવા અને યોજનાઓ કાર્યરત રાખવા માટે સહકાર આપવાનો આદેશ આપ્યો. બેઠકમાં 'નળ સે જલ' અને 'જલ જીવન મિશન' યોજનાઓની સમીક્ષા થઈ, જેમાં ૯૧.૧૮ લાખ ગ્રામિણ ઘરોએ નલ જોડાણ મેળવ્યું, જેમાં ૧૬.૨૩ લાખ જાતિ વિસ્તારોમાં છે. ૧૬,૦૦૦થી વધુ ગામો સપાટી પાણીથી, ૨,૧૫૦ ગામો ભૂગર્ભ પાણીથી પાણી મેળવે છે, અને ૩૭૨ જૂથ યોજનાઓ કાર્યરત છે. હિલી અને જંગલવાળા પ્રદેશો, અને આંતરિક નેટવર્કની ખામીઓ મુખ્ય પડકારો છે. વિભાગો ગામોનું સર્વે, લીક સુધારણા, આંતરિક નેટવર્ક સુધારો, અને વધારાના સમ્પ અને ઊંચા ટાંકા બનાવશે, સાથે ગ્રામ પંચાયતો અને પાણી સમિતિઓને યોજનાઓની જાળવણી માટે પ્રોત્સાહિત કરશે.",
+   "mcq": {
+    "q_en": "Which two departments did the Gujarat Chief Minister ask to coordinate on tribal water supply?",
+    "q_gu": "ગુજરાત મુખ્યમંત્રીએ જાતિ વિસ્તારોમાં પાણી પુરવઠા માટે કયા બે વિભાગોનું સહકાર માંગ્યો?",
+    "o_en": [
+     "Health and Education",
+     "Water Supply and Panchayat",
+     "Agriculture and Rural Development",
+     "Finance and Tourism"
+    ],
+    "o_gu": [
+     "સ્વાસ્થ્ય અને શિક્ષણ",
+     "પાણી પુરવઠા અને પંચાયત",
+     "કૃષિ અને ગ્રામ વિકાસ",
+     "વિત્ત અને પર્યટન"
+    ],
+    "a": 1,
+    "e_en": "The Chief Minister directed the Water Supply and Panchayat departments.",
+    "e_gu": "મુખ્યમંત્રીએ પાણી પુરવઠા અને પંચાયત વિભાગોને આદેશ આપ્યો."
+   },
+   "id": "ca-gujarat-cm-orders-steps-to-fix-tribal-drinking-water-gaps",
+   "source": "https://www.thehansindia.com/news/national/gujarat-cm-directs-departments-to-plug-gaps-in-drinking-water-supply-in-tribal-areas-1157296",
+   "exam": {
+    "score": 7,
+    "why": "Drinking water in tribal areas, govt action"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://www.thehansindia.com/news/national/gujarat-cm-directs-departments-to-plug-gaps-in-drinking-water-supply-in-tribal-areas-1157296"
+    },
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://www.socialnews.xyz/2026/12/29/gujarat-cm-directs-departments-to-plug-gaps-in-drinking-water-supply-in-tribal-areas/?utm_source=rss&utm_medium=rss&utm_campaign=gujarat-cm-directs-departments-to-plug-gaps-in-drinking-water-supply-in-tribal-areas"
     }
    ],
    "by": "groq"
@@ -323,6 +602,81 @@
     {
      "name": "Google News: schemes, appointments, MoUs",
      "url": "https://www.caclubindia.com/notice_circulars/rbi-notification-no-rbi-2026-27-352-government-sponsored-credit-schemes-consolidated-guidelines-for-lenders-11872.asp"
+    }
+   ],
+   "by": "groq"
+  },
+  {
+   "category": "schemes",
+   "title_en": "ORA Group signs MoU with Gujarat government",
+   "title_gu": "ઓઆરએ ગ્રુપે ગુજરાત સરકાર સાથે એમઓયુ પર હસ્તાક્ષર કર્યા",
+   "summary_en": "ORA Group and the Government of Gujarat signed a memorandum of understanding before the Vibrant Gujarat Global Summit 2027.",
+   "summary_gu": "ઓઆરએ ગ્રુપ અને ગુજરાત સરકારએ વૈબ્રન્ટ ગુજરાત ગ્લોબલ સમિટ ૨૦૨૭ પહેલાં એમઓયુ પર હસ્તાક્ષર કર્યા.",
+   "facts": [
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "ORA Group",
+     "v_gu": "ઓઆરએ ગ્રુપ"
+    },
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "Government of Gujarat",
+     "v_gu": "ગુજરાત સરકાર"
+    },
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "Memorandum of Understanding signed",
+     "v_gu": "એમઓયુ પર હસ્તાક્ષર"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "Ahead of Vibrant Gujarat Global Summit 2027",
+     "v_gu": "વૈબ્રન્ટ ગુજરાત ગ્લોબલ સમિટ ૨૦૨૭ પહેલાં"
+    }
+   ],
+   "points_en": [],
+   "points_gu": [],
+   "context_en": "Vibrant Gujarat Global Summit is a biennial trade and investment event organized by Gujarat.",
+   "context_gu": "વૈબ્રન્ટ ગુજરાત ગ્લોબલ સમિટ ગુજરાત દ્વારા આયોજિત દ્વિવાર્ષિક વેપાર અને રોકાણ સમારોહ છે.",
+   "remember_en": "ORA Group MoU with Gujarat before 2027 summit.",
+   "remember_gu": "ઓઆરએ ગ્રુપનું ગુજરાત સાથેનું એમઓયુ ૨૦૨૭ સમિટ પહેલાં.",
+   "why_en": "Shows Gujarat’s push for private‑sector partnerships.",
+   "why_gu": "ગુજરાતની ખાનગી ક્ષેત્ર સાથેની ભાગીદારીને દર્શાવે છે.",
+   "details_en": "",
+   "details_gu": "",
+   "mcq": {
+    "q_en": "Which company signed an MoU with the Government of Gujarat before the Vibrant Gujarat Global Summit 2027?",
+    "q_gu": "વૈબ્રન્ટ ગુજરાત ગ્લોબલ સમિટ ૨૦૨૭ પહેલાં ગુજરાત સરકાર સાથે એમઓયુ પર હસ્તાક્ષર કરનાર કંપની કઈ હતી?",
+    "o_en": [
+     "ORA Group",
+     "Tata Motors",
+     "Reliance Industries",
+     "Adani Group"
+    ],
+    "o_gu": [
+     "ઓઆરએ ગ્રુપ",
+     "ટાટા મોટર્સ",
+     "રિલાયન્સ ઇન્ડસ્ટ્રીઝ",
+     "અદાની ગ્રુપ"
+    ],
+    "a": 0,
+    "e_en": "The news states ORA Group signed the MoU.",
+    "e_gu": "સમાચાર મુજબ ઓઆરએ ગ્રુપએ એમઓયુ પર હસ્તાક્ષર કર્યા."
+   },
+   "id": "ca-ora-group-signs-mou-with-gujarat-government",
+   "source": "https://www.prlog.org/13193011-ora-group-signs-mou-with-government-of-gujarat-ahead-of-vibrant-gujarat-global-summit-2027.html",
+   "exam": {
+    "score": 6,
+    "why": "New MoUs hint at investment boost"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://www.prlog.org/13193011-ora-group-signs-mou-with-government-of-gujarat-ahead-of-vibrant-gujarat-global-summit-2027.html"
     }
    ],
    "by": "groq"
