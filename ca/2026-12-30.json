@@ -1,0 +1,80 @@
+{
+ "date": "2026-12-30",
+ "items": [
+  {
+   "category": "economy",
+   "title_en": "Vibrant Gujarat Summit 2027 aims for jobs and Viksit Bharat",
+   "title_gu": "વાઇબ્રન્ટ ગુજરાત સમિટ ૨૦૨૭ નોકરીઓ અને વિકસિત ભારત માટે",
+   "summary_en": "The Vibrant Gujarat Summit scheduled for 2027 will focus on turning investment promises into jobs and a stronger India by 2047.",
+   "summary_gu": "વાઇબ્રન્ટ ગુજરાત સમિટ ૨૦૨૭માં રોકાણના વચનોને નોકરીઓમાં અને ૨૦૪૭ સુધી વિકસિત ભારતમાં રૂપાંતરિત કરવા પર ધ્યાન આપશે.",
+   "facts": [
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "Vibrant Gujarat Summit 2027",
+     "v_gu": "વાઇબ્રન્ટ ગુજરાત સમિટ ૨૦૨૭"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "Gujarat, India",
+     "v_gu": "ગુજરાત, ભારત"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "2027",
+     "v_gu": "૨૦૨૭"
+    },
+    {
+     "k_en": "Goal",
+     "k_gu": "લક્ષ્ય",
+     "v_en": "Create jobs and achieve Viksit Bharat by 2047",
+     "v_gu": "નોકરીઓ સર્જી અને ૨૦૪૭ સુધી વિકસિત ભારત હાંસલ કરવું"
+    }
+   ],
+   "points_en": [],
+   "points_gu": [],
+   "context_en": "Vibrant Gujarat is a biennial global investor summit organized by the Gujarat government.",
+   "context_gu": "વાઇબ્રન્ટ ગુજરાત ગુજરાત સરકાર દ્વારા આયોજિત દ્વિવાર્ષિક વૈશ્વિક રોકાણ સમિટ છે.",
+   "remember_en": "Vibrant Gujarat Summit 2027 focuses on jobs and Viksit Bharat.",
+   "remember_gu": "વાઇબ્રન્ટ ગુજરાત સમિટ ૨૦૨૭ નોકરીઓ અને વિકસિત ભારત પર કેન્દ્રિત છે.",
+   "why_en": "Exam may ask about upcoming summit goals and timelines.",
+   "why_gu": "પરીક્ષામાં આવનારી સમિટના લક્ષ્યો અને સમયસીમા વિશે પ્રશ્નો હોઈ શકે.",
+   "details_en": "",
+   "details_gu": "",
+   "mcq": {
+    "q_en": "What is the main aim of the Vibrant Gujarat Summit scheduled for 2027?",
+    "q_gu": "૨૦૨૭માં યોજાનારી વાયબ્રન્ટ ગુજરાત સમિટનું મુખ્ય લક્ષ્ય શું છે?",
+    "o_en": [
+     "Promote tourism in Gujarat",
+     "Turn investment promises into jobs and Viksit Bharat by 2047",
+     "Launch a new agricultural scheme",
+     "Celebrate Gujarat's cultural heritage"
+    ],
+    "o_gu": [
+     "ગુજરાતમાં પ્રવાસનને પ્રોત્સાહન આપવું",
+     "રોકાણના વચનોને નોકરીઓમાં અને ૨૦૪૭ સુધી વિકસિત ભારતમાં રૂપાંતરિત કરવું",
+     "નવું કૃષિ યોજના શરૂ કરવું",
+     "ગુજરાતની સાંસ્કૃતિક વારસો ઉજવવું"
+    ],
+    "a": 1,
+    "e_en": "The summit aims to convert investment promises into jobs and a stronger India by 2047.",
+    "e_gu": "સમિટનું લક્ષ્ય રોકાણના વચનોને નોકરીઓમાં અને ૨૦૪૭ સુધી મજબૂત ભારતમાં રૂપાંતરિત કરવું છે."
+   },
+   "id": "ca-vibrant-gujarat-summit-2027-aims-for-jobs-and-viksit-bharat",
+   "source": "https://government.economictimes.indiatimes.com/blog/can-vibrant-gujarat-summit-2027-turn-investment-promises-into-jobs-and-a-strong-viksit-bharat-by-2047/137144722",
+   "exam": {
+    "score": 6,
+    "why": "Vibrant Gujarat summit impact on jobs"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://government.economictimes.indiatimes.com/blog/can-vibrant-gujarat-summit-2027-turn-investment-promises-into-jobs-and-a-strong-viksit-bharat-by-2047/137144722"
+    }
+   ],
+   "by": "groq"
+  }
+ ]
+}
