@@ -27315,6 +27315,76 @@
   },
   {
    "category": "schemes",
+   "title_en": "Gujarat Bio‑Gas Policy sets 12% Jantri land lease",
+   "title_gu": "ગુજરાત બાયો‑ગેસ નીતિમાં 12% જાન્ટ્રી જમીન ભાડું",
+   "summary_en": "The Gujarat Compressed Bio‑Gas Policy 2026 fixes land lease at 12% Jantri rate.",
+   "summary_gu": "ગુજરાત કમ્પ્રેસ્ડ બાયો‑ગેસ નીતિ 2026 માં જમીન ભાડું 12% જાન્ટ્રી દરે નક્કી કરે છે.",
+   "facts": [
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "Land lease at 12% Jantri rate",
+     "v_gu": "જમીન ભાડું 12% જાન્ટ્રી દર"
+    },
+    {
+     "k_en": "Scheme",
+     "k_gu": "યોજનાનું નામ",
+     "v_en": "Gujarat Compressed Bio‑Gas Policy 2026",
+     "v_gu": "ગુજરાત કમ્પ્રેસ્ડ બાયો‑ગેસ નીતિ 2026"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "Gujarat, India",
+     "v_gu": "ગુજરાત, ભારત"
+    }
+   ],
+   "points_en": [],
+   "points_gu": [],
+   "context_en": "Gujarat state government promotes renewable energy through bio‑gas projects.",
+   "context_gu": "ગુજરાત રાજ્ય સરકાર બાયો‑ગેસ પ્રોજેક્ટો દ્વારા નવિનીકરણીય ઊર્જા પ્રોત્સાહિત કરે છે.",
+   "remember_en": "12% Jantri rate is the lease cost under the 2026 bio‑gas policy.",
+   "remember_gu": "12% જાન્ટ્રી દર 2026 બાયો‑ગેસ નીતિ હેઠળનું ભાડું છે.",
+   "why_en": "Exam may ask lease terms in Gujarat’s renewable‑energy schemes.",
+   "why_gu": "પરીક્ષામાં ગુજરાતની નવિનીકરણીય યોજનાઓમાં ભાડા શરતો પૂછાઈ શકે છે.",
+   "details_en": "",
+   "details_gu": "",
+   "mcq": {
+    "q_en": "What lease rate does the Gujarat Compressed Bio‑Gas Policy 2026 prescribe?",
+    "q_gu": "ગુજરાત કમ્પ્રેસ્ડ બાયો‑ગેસ નીતિ 2026 કયો ભાડા દર નક્કી કરે છે?",
+    "o_en": [
+     "10% Jantri",
+     "12% Jantri",
+     "15% Market",
+     "20% Fixed"
+    ],
+    "o_gu": [
+     "10% જાન્ટ્રી",
+     "12% જાન્ટ્રી",
+     "15% માર્કેટ",
+     "20% નિશ્ચિત"
+    ],
+    "a": 1,
+    "e_en": "The policy fixes the lease at 12% Jantri rate.",
+    "e_gu": "નિતિ જમીન ભાડું 12% જાન્ટ્રી દરે નક્કી કરે છે."
+   },
+   "id": "ca-gujarat-bio-gas-policy-sets-12-jantri-land-lease",
+   "source": "https://cmogujarat.gov.in/gu/news-clip/gujarat-compressed-bio-gas-policy-2026-cbg-land-lease",
+   "exam": {
+    "score": 7,
+    "why": "New CBG policy incentives"
+   },
+   "sources": [
+    {
+     "name": "Google News (ગુજરાતી)",
+     "url": "https://cmogujarat.gov.in/gu/news-clip/gujarat-compressed-bio-gas-policy-2026-cbg-land-lease"
+    }
+   ],
+   "by": "groq",
+   "date": "2026-12-31"
+  },
+  {
+   "category": "schemes",
    "title_en": "Rajesh Power signs ₹3,436.74 crore power‑infrastructure MoU with Gujarat",
    "title_gu": "રાજેશ પાવરે ગુજરાત સાથે ₹3,436.74 કરોડની વીજ‑મૂળભૂત કરાર કર્યો",
    "summary_en": "On 31 December 2026 Rajesh Power Services Ltd signed a MoU with the Gujarat government for proposed power‑infrastructure projects worth ₹3,436.74 crore, creating about 3,000 jobs.",
@@ -27828,6 +27898,96 @@
     {
      "name": "Google News: Gujarat government",
      "url": "https://www.lokmattimes.com/national/gujarat-signs-mous-with-ignou-to-train-govt-staff-in-land-governance-disaster-management-a001-w02/"
+    }
+   ],
+   "by": "groq",
+   "date": "2026-12-31"
+  },
+  {
+   "category": "economy",
+   "title_en": "Gujarat leaves over ₹267 crore central funds unused",
+   "title_gu": "ગુજરાતમાં કેન્દ્રનાં ₹267 કરોડ ન ઉપયોગમાં",
+   "summary_en": "The state received ₹703.19 crore for development (2023‑26) but spent only ₹435.82 crore, leaving ₹267.37 crore idle.",
+   "summary_gu": "રાજ્યને ૨૦૨૩‑૨૬ માટે વિકાસ માટે ₹703.19 કરોડ મળ્યા, પરંતુ માત્ર ₹435.82 કરોડ ખર્ચી, ₹267.37 કરોડ બાકી રહ્યા.",
+   "facts": [
+    {
+     "k_en": "Amount sanctioned",
+     "k_gu": "મંજૂર રકમ",
+     "v_en": "₹703.19 crore",
+     "v_gu": "₹703.19 કરોડ"
+    },
+    {
+     "k_en": "Amount spent",
+     "k_gu": "ખર્ચેલી રકમ",
+     "v_en": "₹435.82 crore",
+     "v_gu": "₹435.82 કરોડ"
+    },
+    {
+     "k_en": "Unutilised funds",
+     "k_gu": "બિનઉપયોગી રકમ",
+     "v_en": "₹267.37 crore",
+     "v_gu": "₹267.37 કરોડ"
+    },
+    {
+     "k_en": "Approved project value",
+     "k_gu": "મંજૂર પ્રોજેક્ટ મૂલ્ય",
+     "v_en": "₹573.84 crore",
+     "v_gu": "₹573.84 કરોડ"
+    },
+    {
+     "k_en": "Financial years",
+     "k_gu": "વિત્તીય વર્ષો",
+     "v_en": "2023‑24 to 2025‑26",
+     "v_gu": "૨૦૨૩‑૨૪ થી ૨૦૨૫‑૨૬"
+    }
+   ],
+   "points_en": [
+    "Unspent funds are about 38% of the total sanctioned amount.",
+    "2024‑25 saw the highest unused share, ₹105.45 crore.",
+    "Project spending lagged behind approvals by ₹138 crore."
+   ],
+   "points_gu": [
+    "બિનઉપયોગી રકમ કુલ મંજૂર રકમનું લગભગ ૩૮% છે.",
+    "૨૦૨૪‑૨૫માં સૌથી વધુ બાકી, ₹105.45 કરોડ.",
+    "પ્રોજેક્ટ ખર્ચ મંજૂરી કરતાં ₹138 કરોડ ઓછો."
+   ],
+   "context_en": "The Union Ministry of Statistics and Programme Implementation tracks central assistance to states.",
+   "context_gu": "કેન્દ્રિય આંકડા અને કાર્યક્રમ અમલ મંત્રાલય રાજ્યોને કેન્દ્રિય સહાયની દેખરેખ રાખે છે.",
+   "remember_en": "Gujarat used only 62% of central development funds (2023‑26).",
+   "remember_gu": "ગુજરાતે ૨૦૨૩‑૨૬માં કેન્દ્રિય વિકાસ ફંડનું માત્ર ૬૨% જ ઉપયોગ કર્યું.",
+   "why_en": "Shows how fund utilisation affects development assessment in exams.",
+   "why_gu": "પરીક્ષામાં વિકાસ મૂલ્યાંકન માટે ફંડ ઉપયોગ的重要તા દર્શાવે છે.",
+   "details_en": "Between 2023‑24 and 2025‑26 the Union Ministry of Statistics and Programme Implementation reported that Gujarat was allotted ₹703.19 crore for development projects. The state government actually spent ₹435.82 crore, leaving about ₹267.37 crore unutilised. Projects approved during the period were worth ₹573.84 crore, but expenditure matched only ₹435.82 crore, creating a shortfall of roughly ₹138 crore. In 2023‑24 the state received ₹330.11 crore, spent ₹233.74 crore and left ₹96.37 crore unused. In 2024‑25, out of ₹191.10 crore sanctioned, only ₹85.65 crore was spent, leaving ₹105.45 crore idle.",
+   "details_gu": "૨૦૨૩‑૨૪ થી ૨૦૨૫‑૨૬ સુધી યુનિયન આંકડા અને કાર્યક્રમ અમલ મંત્રાલય મુજબ ગુજરાતને વિકાસ પ્રોજેક્ટ માટે ₹703.19 કરોડ ફાળવવામાં આવ્યા. રાજ્યએ માત્ર ₹435.82 કરોડ ખર્ચ્યા, જેથી લગભગ ₹267.37 કરોડ બાકી રહ્યા. આ સમયગાળામાં મંજૂર પ્રોજેક્ટનું મૂલ્ય ₹573.84 કરોડ હતું, પરંતુ ખર્ચ માત્ર ₹435.82 કરોડ, એટલે ₹138 કરોડનું અંતર. ૨૦૨૩‑૨૪માં રાજ્યને ₹330.11 કરોડ મળ્યા, ખર્ચ ₹233.74 કરોડ અને બાકી ₹96.37 કરોડ. ૨૦૨૪‑૨૫માં મંજૂર ₹191.10 કરોડમાંથી માત્ર ₹85.65 કરોડ ખર્ચી, બાકી ₹105.45 કરોડ રહ્યા.",
+   "mcq": {
+    "q_en": "How much central development money remained unspent in Gujarat for the 2023‑26 period?",
+    "q_gu": "૨૦૨૩‑૨૬ સમયગાળામાં ગુજરાતમાં કેટલું કેન્દ્રિય વિકાસ નાણાં બાકી રહ્યા?",
+    "o_en": [
+     "₹267.37 crore",
+     "₹703.19 crore",
+     "₹435.82 crore",
+     "₹138 crore"
+    ],
+    "o_gu": [
+     "₹267.37 કરોડ",
+     "₹703.19 કરોડ",
+     "₹435.82 કરોડ",
+     "₹138 કરોડ"
+    ],
+    "a": 0,
+    "e_en": "The report states ₹267.37 crore was unutilised.",
+    "e_gu": "રિપોર્ટમાં બિનઉપયોગી રકમ ₹267.37 કરોડ દર્શાવવામાં આવી છે."
+   },
+   "id": "ca-gujarat-leaves-over-267-crore-central-funds-unused",
+   "source": "https://www.vibesofindia.com/gujarat-leaves-rs-267-crore-central-development-funds-unspent/",
+   "exam": {
+    "score": 6,
+    "why": "Unspent central funds, exam relevance"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://www.vibesofindia.com/gujarat-leaves-rs-267-crore-central-development-funds-unspent/"
     }
    ],
    "by": "groq",
