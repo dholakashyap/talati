@@ -91,6 +91,89 @@
    "by": "groq"
   },
   {
+   "category": "appointments",
+   "title_en": "Justice Manash Ranjan Pathak appointed Gujarat High Court Chief Justice",
+   "title_gu": "જસ્ટિસ માનશ રંજન પાઠકને ગુજરાત હાઈકોર્ટના મુખ્ય ન્યાયાધીશ તરીકે નિમણૂક",
+   "summary_en": "The central government announced on 31 December 2026 that Justice Manash Ranjan Pathak is the new permanent Chief Justice of the Gujarat High Court.",
+   "summary_gu": "કેન્દ્ર સરકારએ 31 ડિસેમ્બર 2026ને જાહેર કર્યું કે જસ્ટિસ માનશ રંજન પાઠક ગુજરાત હાઈકોર્ટના નવા કાયમી મુખ્ય ન્યાયાધીશ બનશે.",
+   "facts": [
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "Justice Manash Ranjan Pathak",
+     "v_gu": "જસ્ટિસ માનશ રંજન પાઠક"
+    },
+    {
+     "k_en": "Post",
+     "k_gu": "પદ",
+     "v_en": "Chief Justice of Gujarat High Court",
+     "v_gu": "ગુજરાત હાઈકોર્ટના મુખ્ય ન્યાયાધીશ"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "31 December 2026 (announcement)",
+     "v_gu": "31 ડિસેમ્બર 2026 (જાહેરાત)"
+    },
+    {
+     "k_en": "Ministry",
+     "k_gu": "મંત્રાલય",
+     "v_en": "Law Ministry, Minister Arjun Ram Meghwal",
+     "v_gu": "કાયદા મંત્રાલય, મંત્રી અર્જુન રામ મેઘવાલ"
+    }
+   ],
+   "points_en": [
+    "He was previously the acting chief justice of Gujarat High Court.",
+    "Five high courts received new chief justices on the same day.",
+    "His appointment follows the elevation of former chief Justice Sunita Agarwal to the Supreme Court."
+   ],
+   "points_gu": [
+    "તે પહેલાં ગુજરાત હાઈકોર્ટમાં કાર્યકારી મુખ્ય ન્યાયાધીશ હતા.",
+    "એક જ દિવસે પાંચ હાઈકોર્ટને નવા મુખ્ય ન્યાયાધીશ મળ્યા.",
+    "પહેલાં મુખ્ય ન્યાયાધીશ સુનીતા અગ્રવાલની સુપ્રીમ કોર્ટમાં બઢતી પછી આ ખાલી પદ બન્યું."
+   ],
+   "context_en": "The Gujarat High Court, headquartered in Ahmedabad, is one of India's 25 high courts.",
+   "context_gu": "ગુજરાત હાઈકોર્ટનું મુખ્યાલય અમદાવાદમાં છે અને ભારતની 25 હાઈકોર્ટમાંની એક છે.",
+   "remember_en": "Manash Ranjan Pathak – Gujarat High Court chief justice, 31 Dec 2026.",
+   "remember_gu": "માનશ રંજન પાઠક – ગુજરાત હાઈકોર્ટ મુખ્ય ન્યાયાધીશ, 31 ડિસેમ્બર 2026.",
+   "why_en": "Chief justice appointments affect court leadership and case management for exams.",
+   "why_gu": "મુખ્ય ન્યાયાધીશની નિમણૂક કોર્ટની નેતૃત્વ અને કેસ વ્યવસ્થાપનને અસર કરે છે.",
+   "details_en": "On Thursday, 31 December 2026, the central government announced that Justice Manash Ranjan Pathak, who had been serving as the acting chief justice of the Gujarat High Court, is now the permanent chief justice. Law Minister Arjun Ram Meghwal shared the news on the social media platform X after the President consulted with the Chief Justice of India. This appointment coincides with similar changes in four other high courts, marking a significant reshuffle in the country's judicial hierarchy.",
+   "details_gu": "ગુરુવાર, 31 ડિસેમ્બર 2026ને કેન્દ્ર સરકારએ જાહેર કર્યું કે જસ્ટિસ માનશ રંજન પાઠક, જે અગાઉ ગુજરાત હાઈકોર્ટમાં કાર્યકારી મુખ્ય ન્યાયાધીશ તરીકે સેવા આપતા હતા, હવે કાયમી મુખ્ય ન્યાયાધીશ બનશે. કાયદા મંત્રી અર્જુન રામ મેઘવાલે સોશિયલ મીડિયા પ્લેટફોર્મ X પર આ માહિતી આપી, જ્યારે રાષ્ટ્રપતિએ ભારતના મુખ્ય ન્યાયાધીશ સાથે પરામર્શ કર્યા બાદ નિમણૂક કરી. આ નિમણૂક અન્ય ચાર હાઈકોર્ટમાં નવા મુખ્ય ન્યાયાધીશોની નિમણૂક સાથે સમકાલીન છે, જે દેશની ન્યાયિક વ્યવસ્થામાં મહત્વપૂર્ણ ફેરફાર દર્શાવે છે.",
+   "mcq": {
+    "q_en": "When was Justice Manash Ranjan Pathak announced as the permanent Chief Justice of Gujarat High Court?",
+    "q_gu": "જસ્ટિસ માનશ રંજન પાઠકને ગુજરાત હાઈકોર્ટના કાયમી મુખ્ય ન્યાયાધીશ તરીકે ક્યારે જાહેર કરવામાં આવ્યા?",
+    "o_en": [
+     "30 December 2026",
+     "31 December 2026",
+     "1 January 2027",
+     "15 December 2026"
+    ],
+    "o_gu": [
+     "30 ડિસેમ્બર 2026",
+     "31 ડિસેમ્બર 2026",
+     "1 જાન્યુઆરી 2027",
+     "15 ડિસેમ્બર 2026"
+    ],
+    "a": 1,
+    "e_en": "The announcement was made on 31 December 2026.",
+    "e_gu": "જાહેરાત 31 ડિસેમ્બર 2026ને કરવામાં આવી હતી."
+   },
+   "id": "ca-justice-manash-ranjan-pathak-appointed-gujarat-high-court-ch",
+   "source": "https://gujaratvandan.com/Maru-gujarat/justice-manash-ranjan-pathak-appointed-gujarat-high-court-chief-justice",
+   "exam": {
+    "score": 9,
+    "why": "Chief Justice appointment, high GK importance"
+   },
+   "sources": [
+    {
+     "name": "Google News (ગુજરાતી)",
+     "url": "https://gujaratvandan.com/Maru-gujarat/justice-manash-ranjan-pathak-appointed-gujarat-high-court-chief-justice"
+    }
+   ],
+   "by": "groq"
+  },
+  {
    "category": "gujarat",
    "title_en": "State signs MoUs with 53 firms before Vibrant Gujarat Summit",
    "title_gu": "વાયબ્રન્ટ ગુજરાત સમિટ પહેલાં ૫૩ કંપનીઓ સાથે રાજ્યએ MOU કર્યા",
@@ -511,6 +594,87 @@
     {
      "name": "Google News (ગુજરાતી)",
      "url": "https://cmogujarat.gov.in/gu/news-clip/gujarat-compressed-bio-gas-policy-2026-cbg-land-lease"
+    }
+   ],
+   "by": "groq"
+  },
+  {
+   "category": "days",
+   "title_en": "Vibrant Gujarat Global Summit held Jan 10-12, 2027",
+   "title_gu": "વાઇબ્રન્ટ ગુજરાત ગ્લોબલ સમિટ 10‑12 જાન્યુઆરી, 2027માં યોજાઈ",
+   "summary_en": "The Gujarat government and FICCI organised the Vibrant Gujarat Global Summit in Gandhinagar from 10 to 12 January 2027.",
+   "summary_gu": "ગુજરાત સરકાર અને FICCIએ ગાંધીનગરમાં 10‑12 જાન્યુઆરી, 2027 સુધી વાઇબ્રન્ટ ગુજરાત ગ્લોબલ સમિટનું આયોજન કર્યું.",
+   "facts": [
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "Vibrant Gujarat Global Summit",
+     "v_gu": "વાઇબ્રન્ટ ગુજરાત ગ્લોબલ સમિટ"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "10‑12 January 2027",
+     "v_gu": "10‑12 જાન્યુઆરી 2027"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "Gandhinagar, Gujarat",
+     "v_gu": "ગાંધીનગર, ગુજરાત"
+    },
+    {
+     "k_en": "Organizer",
+     "k_gu": "આયોજક",
+     "v_en": "Gujarat government and Federation of Indian Chambers of Commerce and Industry",
+     "v_gu": "ગુજરાત સરકાર અને ફેડરેશન ઓફ ઇન્ડિયન ચેમ્બર્‍સ ઓફ કોમર્સ એન્ડ ઇન્ડસ્ટ્રી"
+    }
+   ],
+   "points_en": [
+    "International investors and entrepreneurs were invited.",
+    "Focus was on global partnerships, new industries and job creation."
+   ],
+   "points_gu": [
+    "વિશ્વભરના રોકાણકારો અને ઉદ્યોગપતિઓને આમંત્રિત કરવામાં આવ્યા.",
+    "વૈશ્વિક ભાગીદારી, નવા ઉદ્યોગો અને રોજગારી પર ભાર મૂકાયો."
+   ],
+   "context_en": "Vibrant Gujarat is a biennial summit started in 2003 to promote investment in Gujarat.",
+   "context_gu": "વાઇબ્રન્ટ ગુજરાત 2003માં શરૂ થયેલ દ્વિવાર્ષિક સમિટ છે, જે ગુજરાતમાં રોકાણને પ્રોત્સાહિત કરે છે.",
+   "remember_en": "Vibrant Gujarat Global Summit, 10‑12 Jan 2027, Gandhinagar.",
+   "remember_gu": "વાઇબ્રન્ટ ગુજરાત ગ્લોબલ સમિટ, 10‑12 જાન્યુઆરી 2027, ગાંધીનગર.",
+   "why_en": "Exam may ask dates, venue and organisers of major Gujarat events.",
+   "why_gu": "પરીક્ષામાં મુખ્ય ગુજરાત કાર્યક્રમોની તારીખ, સ્થળ અને આયોજકો પૂછાઈ શકે.",
+   "details_en": "From 10 to 12 January 2027, the Gujarat government together with the Federation of Indian Chambers of Commerce and Industry (FICCI) hosted the Vibrant Gujarat Global Summit in Gandhinagar. The three‑day event invited business leaders and investors from India and abroad. Organisers highlighted global partnerships, the launch of new industries and the creation of employment opportunities for the state.",
+   "details_gu": "10 થી 12 જાન્યુઆરી 2027 સુધી, ગુજરાત સરકાર અને ફેડરેશન ઓફ ઇન્ડિયન ચેમ્બર્‍સ ઓફ કોમર્સ એન્ડ ઇન્ડસ્ટ્રી (FICCI)એ ગાંધીનગરમાં વાઇબ્રન્ટ ગુજરાત ગ્લોબલ સમિટનું આયોજન કર્યું. ત્રણ દિવસની આ સમિટમાં ભારત અને વિદેશના ઉદ્યોગપતિઓ અને રોકાણકારો ભાગ લીધા. આયોજકો વૈશ્વિક ભાગીદારી, નવા ઉદ્યોગો અને રોજગારીની તકો પર ભાર મૂક્યો.",
+   "mcq": {
+    "q_en": "When was the Vibrant Gujarat Global Summit held in 2027?",
+    "q_gu": "વાઇબ્રન્ટ ગુજરાત ગ્લોબલ સમિટ 2027માં ક્યારે યોજાયો?",
+    "o_en": [
+     "5‑7 Jan",
+     "10‑12 Jan",
+     "15‑17 Jan",
+     "20‑22 Jan"
+    ],
+    "o_gu": [
+     "5‑7 જાન્યુઆરી",
+     "10‑12 જાન્યુઆરી",
+     "15‑17 જાન્યુઆરી",
+     "20‑22 જાન્યુઆરી"
+    ],
+    "a": 1,
+    "e_en": "The summit took place from 10 to 12 January 2027.",
+    "e_gu": "સમિટ 10‑12 જાન્યુઆરી 2027 સુધી યોજાઈ."
+   },
+   "id": "ca-vibrant-gujarat-global-summit-held-jan-10-12-2027",
+   "source": "https://sandesh.com/gujarat/news/world/major-events-in-2027--vibrant-gujarat-summit--elections-and-world-cups",
+   "exam": {
+    "score": 7,
+    "why": "Major 2027 events, exam‑relevant"
+   },
+   "sources": [
+    {
+     "name": "Google News (ગુજરાતી)",
+     "url": "https://sandesh.com/gujarat/news/world/major-events-in-2027--vibrant-gujarat-summit--elections-and-world-cups"
     }
    ],
    "by": "groq"
