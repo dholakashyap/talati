@@ -712,6 +712,253 @@
     }
    ],
    "by": "groq"
+  },
+  {
+   "category": "schemes",
+   "title_en": "IIT Gandhinagar to mentor Gujarat CM Fellows",
+   "title_gu": "આઇઆઇટી ગાંધીનગર ગૂજરાત સીએમ ફેલોઝને માર્ગદર્શન આપશે",
+   "summary_en": "Indian Institute of Technology Gandhinagar will mentor 47 Gujarat Chief Minister Fellows.",
+   "summary_gu": "ઇન્ડિયન ઇન્સ્ટિટ્યુટ ઓફ ટેકનોલોજી (IIT) ગાંધીનગર 47 ગૂજરાત મુખ્યમંત્રી ફેલોઝને માર્ગદર્શન આપશે.",
+   "facts": [
+    {
+     "k_en": "Institution",
+     "k_gu": "સંસ્થા",
+     "v_en": "Indian Institute of Technology Gandhinagar",
+     "v_gu": "ઇન્ડિયન ઇન્સ્ટિટ્યુટ ઓફ ટેકનોલોજી (IIT) ગાંધીનગર"
+    },
+    {
+     "k_en": "Number of Fellows",
+     "k_gu": "ફેલોઝની સંખ્યા",
+     "v_en": "47",
+     "v_gu": "૪૭"
+    },
+    {
+     "k_en": "Program",
+     "k_gu": "કાર્યક્રમ",
+     "v_en": "Gujarat Chief Minister Fellows mentorship",
+     "v_gu": "ગૂજરાત મુખ્યમંત્રી ફેલોઝ માર્ગદર્શન"
+    }
+   ],
+   "points_en": [],
+   "points_gu": [],
+   "context_en": "IIT Gandhinagar is a premier engineering institute in Gujarat, India.",
+   "context_gu": "IIT ગાંધીનગર ગૂજરાત, ભારતનું પ્રખ્યાત એન્જિનિયરિંગ સંસ્થા છે.",
+   "remember_en": "IIT Gandhinagar mentors 47 CM Fellows.",
+   "remember_gu": "IIT ગાંધીનગર 47 સીએમ ફેલોઝને માર્ગદર્શન આપે છે.",
+   "why_en": "Shows government‑academic collaboration for leadership training.",
+   "why_gu": "સરકાર‑વિદ્યાપીઠ સહકાર દ્વારા નેતૃત્વ તાલીમ દર્શાવે છે.",
+   "details_en": "",
+   "details_gu": "",
+   "mcq": {
+    "q_en": "Which institute will mentor the Gujarat Chief Minister Fellows?",
+    "q_gu": "કયું સંસ્થા ગૂજરાત મુખ્યમંત્રી ફેલોઝને માર્ગદર્શન આપશે?",
+    "o_en": [
+     "IIT Bombay",
+     "IIT Delhi",
+     "IIT Gandhinagar",
+     "IIT Madras"
+    ],
+    "o_gu": [
+     "IIT બોમ્બે",
+     "IIT દિલ્હી",
+     "IIT ગાંધીનગર",
+     "IIT મદ્રાસ"
+    ],
+    "a": 2,
+    "e_en": "The news states IIT Gandhinagar will mentor the fellows.",
+    "e_gu": "સમાચાર મુજબ IIT ગાંધીનગર ફેલોઝને માર્ગદર્શન આપશે."
+   },
+   "id": "ca-iit-gandhinagar-to-mentor-gujarat-cm-fellows",
+   "source": "https://theblunttimes.in/iit-gandhinagar-to-mentor-47-gujarat-cm-fellows/80443/",
+   "exam": {
+    "score": 6,
+    "why": "IIT mentorship for CM Fellows, skill‑building scheme"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://theblunttimes.in/iit-gandhinagar-to-mentor-47-gujarat-cm-fellows/80443/"
+    }
+   ],
+   "by": "groq"
+  },
+  {
+   "category": "appointments",
+   "title_en": "Satish Chandra Sharma appointed chair of Fifth Delimitation Commission",
+   "title_gu": "સતિશ ચંદ્ર શર્મા ને પાંચમી વિભાજન કમિશનના અધ્યક્ષ તરીકે નિમણૂક",
+   "summary_en": "Former Supreme Court judge Satish Chandra Sharma took charge as chairperson of the Fifth Delimitation Commission on 31 December 2026.",
+   "summary_gu": "સુપ્રીમ કોર્ટના નિવૃત્ત ન્યાયાધીશ સતિશ ચંદ્ર શર્મા ૩૧ ડિસેમ્બર ૨૦૨૬ ના દિવસે પાંચમી વિભાજન કમિશનના અધ્યક્ષ તરીકે શપથ લીધો.",
+   "facts": [
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "**Satish Chandra Sharma**",
+     "v_gu": "**સતિશ ચંદ્ર શર્મા**"
+    },
+    {
+     "k_en": "Post",
+     "k_gu": "પદ",
+     "v_en": "**Chairperson** of the **Fifth Delimitation Commission**",
+     "v_gu": "**પાંચમી વિભાજન કમિશન** ના **અધ્યક્ષ**"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "**31 December 2026**",
+     "v_gu": "**૩૧ ડિસેમ્બર ૨૦૨૬**"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "Nirvachan Sadan, Election Commission of India headquarters",
+     "v_gu": "નિર્વાચન સદન, ભારતની ચૂંટણી કમિશનનું મુખ્યાલય"
+    },
+    {
+     "k_en": "Tenure",
+     "k_gu": "સમયગાળો",
+     "v_en": "Two years from **30 December 2026**",
+     "v_gu": "**૩૦ ડિસેમ્બર ૨૦૨૬** થી બે વર્ષ"
+    }
+   ],
+   "points_en": [
+    "Chief Election Commissioner Gyanesh Kumar will be an ex‑officio member.",
+    "The commission must redraw constituency boundaries and reserve one‑third of seats for women.",
+    "It will work on increasing Lok Sabha seats from 543 to 824."
+   ],
+   "points_gu": [
+    "મુખ્ય ચૂંટણી કમિશનર ગ્યાને​શ કુમાર એક્સ‑ઓફિશિયો સભ્ય રહેશે.",
+    "કમિશનને સીમાઓ ફરીથી ગોઠવવી અને સ્ત્રીઓ માટે એક‑તૃતીયાંશ સીટો આરક્ષિત કરવી પડશે.",
+    "લોકસભા સીટો ૫૪૩ થી ૮૨૪ સુધી વધશે."
+   ],
+   "context_en": "The Delimitation Commission redraws electoral boundaries and adjusts seat numbers as per the Delimitation Act, 2026.",
+   "context_gu": "વિભાજન કમિશન ચૂંટણીની સીમાઓ ફરી ગોઠવે છે અને ૨૦૨૬ ના વિભાજન અધિનિયમ મુજબ સીટોની સંખ્યા સમાયોજિત કરે છે.",
+   "remember_en": "Satish Chandra Sharma became chair on 31 Dec 2026.",
+   "remember_gu": "સતિશ ચંદ્ર શર્મા ૩૧ ડિસેમ્બર ૨૦૨૬ ને અધ્યક્ષ બન્યા.",
+   "why_en": "Exam may ask who leads the current delimitation exercise and its start date.",
+   "why_gu": "પરીક્ષામાં હાલની વિભાજન પ્રક્રિયાના અધ્યક્ષ અને શરૂઆતની તારીખ પૂછાઈ શકે.",
+   "details_en": "On 31 December 2026, former Supreme Court judge Satish Chandra Sharma took oath as chairperson of the Fifth Delimitation Commission at the Election Commission of India's headquarters, Nirvachan Sadan. The commission, headed by Sharma, has a two‑year mandate starting 30 December 2026 to redraw constituency boundaries, increase Lok Sabha seats from 543 to 824, and reserve one‑third of seats for women. Chief Election Commissioner Gyanesh Kumar will serve as an ex‑officio member, along with state election commissioners and nominated MPs and MLAs.",
+   "details_gu": "૩૧ ડિસેમ્બર ૨૦૨૬ ના દિવસે, પૂર્વ સુપ્રીમ કોર્ટ ન્યાયાધીશ સતિશ ચંદ્ર શર્મા ચૂંટણી કમિશનના મુખ્યાલય નિર્વાચન સદન માં શપથ લઈને પાંચમી વિભાજન કમિશનના અધ્યક્ષ બન્યા. શર્મા નેતૃત્વમાં કમિશનને ૩૦ ડિસેમ્બર ૨૦૨૬ થી બે વર્ષનો સમય મળે છે, જેમાં સીમાઓ ફરી ગોઠવવી, લોકસભા સીટો ૫૪૩ થી ૮૨૪ સુધી વધારવી અને સ્ત્રીઓ માટે એક‑તૃતીયાંશ સીટો આરક્ષિત કરવી સામેલ છે. મુખ્ય ચૂંટણી કમિશનર ગ્યાને​શ કુમાર એક્સ‑ઓફિશિયો સભ્ય તરીકે, રાજ્ય ચૂંટણી કમિશનરો અને નિમણૂક કરાયેલા MPs અને MLAs સાથે રહેશે.",
+   "mcq": {
+    "q_en": "Who was appointed chairperson of the Fifth Delimitation Commission on 31 December 2026?",
+    "q_gu": "૩૧ ડિસેમ્બર ૨૦૨૬ ના દિવસે પાંચમી વિભાજન કમિશનના અધ્યક્ષ તરીકે કોણને નિમણૂક કરવામાં આવી?",
+    "o_en": [
+     "Satish Chandra Sharma",
+     "Gyanesh Kumar",
+     "Rahul Gandhi",
+     "Narendra Modi"
+    ],
+    "o_gu": [
+     "સતિશ ચંદ્ર શર્મા",
+     "ગ્યાને​શ કુમાર",
+     "રાહુલ ગાંધી",
+     "નરેન્દ્ર મોદી"
+    ],
+    "a": 0,
+    "e_en": "Satish Chandra Sharma was appointed chairperson.",
+    "e_gu": "સતિશ ચંદ્ર શર્મા ને અધ્યક્ષ તરીકે નિમણૂક કરવામાં આવી."
+   },
+   "id": "ca-satish-chandra-sharma-appointed-chair-of-fifth-delimitation-",
+   "source": "https://www.thehindu.com/news/national/delimitation-commission-rahul-gandhi-slams-modi-shah-gyanesh-justice-sharma/article71875767.ece",
+   "exam": {
+    "score": 6,
+    "why": "Justice Sharma heading Delimitation Commission"
+   },
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/delimitation-commission-rahul-gandhi-slams-modi-shah-gyanesh-justice-sharma/article71875767.ece"
+    }
+   ],
+   "by": "groq"
+  },
+  {
+   "category": "schemes",
+   "title_en": "Gujarat signs MoUs with IGNOU for land and disaster training",
+   "title_gu": "ગુજરાતે ઇગ્નૂ સાથે જમીન અને આપત્તિ તાલીમ માટે કરાર કર્યા",
+   "summary_en": "The Gujarat government signed MoUs with Indira Gandhi National Open University to create about 20 training modules for staff in land governance and disaster management.",
+   "summary_gu": "ગુજરાત સરકારે ઇન્દિરા ગાંધી નેશનલ ઓપન યુનિવર્સિટી સાથે જમીન વ્યવસ્થાપન અને આપત્તિ વ્યવસ્થાપન માટે લગભગ 20 તાલીમ મોડ્યુલો બનાવવા માટે કરારો કર્યા.",
+   "facts": [
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "**MoUs signed** with **IGNOU**",
+     "v_gu": "**ઇગ્નૂ** સાથે **મેમોરેન્ડમ ઓફ અન્ડરસ્ટેન્ડિંગ** સહી"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "**31 December 2026**",
+     "v_gu": "**૩૧ ડિસેમ્બર ૨૦૨૬**"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "**Gandhinagar**",
+     "v_gu": "**ગાંધીનગર**"
+    },
+    {
+     "k_en": "How many",
+     "k_gu": "કેટલા",
+     "v_en": "**around 20** training modules",
+     "v_gu": "**લગભગ ૨૦** તાલીમ મોડ્યુલો"
+    },
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "Chief Minister **Bhupendra Patel**",
+     "v_gu": "મુખ્‍यમંત્રીએ **ભુપેન્દ્ર પટેલ**"
+    }
+   ],
+   "points_en": [
+    "Modules cover disaster management, revenue administration and land governance.",
+    "IGNOU will design curricula, give academic credit and certify trainees.",
+    "SPIPA and the Revenue Department will provide trainers and infrastructure."
+   ],
+   "points_gu": [
+    "મોડ્યુલો આપત્તિ વ્યવસ્થાપન, આવક પ્રશાસન અને જમીન ગવર્નન્સને આવરી લે છે.",
+    "ઇગ્નૂ પાઠ્યક્રમ તૈયાર કરશે, શૈક્ષણિક ક્રેડિટ આપશે અને પ્રમાણપત્ર આપશે.",
+    "એસપીઆઇપીએ અને આવક વિભાગ તાલીમકારો અને સુવિધાઓ પૂરી પાડશે."
+   ],
+   "context_en": "Indira Gandhi National Open University (IGNOU) is a central open university headquartered in New Delhi, offering distance education.",
+   "context_gu": "ઇન્દિરા ગાંધી નેશનલ ઓપન યુનિવર્સિટી (ઇગ્નૂ) નવી દિલ્હી માં મુખ્યાલય ધરાવતી કેન્દ્રિય ખુલ્લી યુનિવર્સિટી છે, જે દૂરસ્થ શિક્ષણ આપે છે.",
+   "remember_en": "Gujarat signed MoUs with IGNOU on 31 Dec 2026 in Gandhinagar.",
+   "remember_gu": "ગુજરાતે ૩૧ ડિસેમ્બર ૨૦૨૬ ને ગાંધીનગરમાં ઇગ્નૂ સાથે કરારો કર્યા.",
+   "why_en": "Exam may ask about new training schemes for government staff.",
+   "why_gu": "પરીક્ષામાં સરકાર કર્મચારીઓ માટે的新 તાલીમ યોજનાઓ વિશે પ્રશ્નો હોઈ શકે.",
+   "details_en": "On 31 December 2026, Chief Minister Bhupendra Patel presided over the signing of MoUs between the Gujarat government and Indira Gandhi National Open University in Gandhinagar. The agreements involve the Sardar Patel Institute of Public Administration and the Revenue Department. About twenty training modules will be created to upgrade skills of staff handling disaster management, revenue administration and land governance. IGNOU will design the curriculum, provide academic credit and issue certificates, while SPIPA will supply trainers and facilities. The Centre of Excellence for Land Administration and Management will add technical expertise. The scheme aims to boost administrative capacity and improve public service delivery.",
+   "details_gu": "૩૧ ડિસેમ્બર ૨૦૨૬ ના રોજ, મુખ્યમંત્રીએ ભુપેન્દ્ર પટેલ ગાંધીનગરમાં ગુજરાત સરકાર અને ઇન્દિરા ગાંધી નેશનલ ઓપન યુનિવર્સિટી વચ્ચે કરારો પર હસ્તાક્ષર કર્યા. આ કરારોમાં સરદાર પટેલ ઇન્સ્ટિટ્યુટ ઓફ પબ્લિક એડમિનિસ્ટ્રેશન અને આવક વિભાગ સામેલ છે. લગભગ ૨૦ તાલીમ મોડ્યુલો બનાવવામાં આવશે જેથી આપત્તિ વ્યવસ્થાપન, આવક પ્રશાસન અને જમીન ગવર્નન્સમાં કામ કરતા કર્મચારીઓની કૌશલ્યમાં સુધારો થાય. ઇગ્નૂ પાઠ્યક્રમ તૈયાર કરશે, શૈક્ષણિક ક્રેડિટ આપશે અને પ્રમાણપત્ર જારી કરશે, જ્યારે એસપીઆઇપીએ તાલીમકારો અને સુવિધાઓ પૂરી પાડશે. જમીન વ્યવસ્થાપન માટેનું સેન્ટર ટેકનિકલ નિષ્ણાતી આપશે. આ યોજના પ્રશાસકીય ક્ષમતા વધારવા અને જાહેર સેવા સુધારવા માટે છે.",
+   "mcq": {
+    "q_en": "How many training modules were planned under the Gujarat‑IGNOU agreement?",
+    "q_gu": "ગુજરાત‑ઇગ્નૂ કરારમાં કેટલા તાલીમ મોડ્યુલોની યોજના હતી?",
+    "o_en": [
+     "10",
+     "15",
+     "**20",
+     "25"
+    ],
+    "o_gu": [
+     "૧૦",
+     "૧૫",
+     "**૨૦",
+     "૨૫"
+    ],
+    "a": 2,
+    "e_en": "The agreement mentioned around 20 modules.",
+    "e_gu": "કારારમાં લગભગ ૨૦ મોડ્યુલોની વાત હતી."
+   },
+   "id": "ca-gujarat-signs-mous-with-ignou-for-land-and-disaster-training",
+   "source": "https://www.lokmattimes.com/national/gujarat-signs-mous-with-ignou-to-train-govt-staff-in-land-governance-disaster-management-a001-w02/",
+   "exam": {
+    "score": 6,
+    "why": "IGNOU MoUs for land & disaster training"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://www.lokmattimes.com/national/gujarat-signs-mous-with-ignou-to-train-govt-staff-in-land-governance-disaster-management-a001-w02/"
+    }
+   ],
+   "by": "groq"
   }
  ]
 }
