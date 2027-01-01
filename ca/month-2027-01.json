@@ -798,6 +798,178 @@
    ],
    "by": "groq",
    "date": "2027-01-01"
+  },
+  {
+   "category": "appointments",
+   "title_en": "Gujarat promotes 29 IAS officers on New Year's Day",
+   "title_gu": "ગુજરાતે નવું વર્ષના દિવસે ૨૯ IAS અધિકારીઓને પ્રમોશન આપ્યું",
+   "summary_en": "On January 1, Gujarat promoted 29 Indian Administrative Service officers, including five to ACS grade and three to Principal Secretary level.",
+   "summary_gu": "૧ જાન્યુઆરીએ, ગુજરાતે ૨૯ IAS અધિકારીઓને પ્રમોશન આપ્યું, જેમાં પાંચને ACS ગ્રેડ અને ત્રણને પ્રિન્સિપલ સેક્રેટરી સ્તર મળ્યું.",
+   "facts": [
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "January 1 (New Year's Day)",
+     "v_gu": "૧ જાન્યુઆરી (નવું વર્ષનું દિવસ)"
+    },
+    {
+     "k_en": "Where",
+     "k_gu": "ક્યાં",
+     "v_en": "Gujarat state, India",
+     "v_gu": "ગુજરાત, ભારત"
+    },
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "Promotion of 29 IAS officers",
+     "v_gu": "૨૯ IAS અધિકારીઓનું પ્રમોશન"
+    },
+    {
+     "k_en": "How many to ACS grade",
+     "k_gu": "ACS ગ્રેડમાં કેટલા",
+     "v_en": "5 officers",
+     "v_gu": "૫ અધિકારીઓ"
+    },
+    {
+     "k_en": "How many to Principal Secretary level",
+     "k_gu": "પ્રિન્સિપલ સેક્રેટરી સ્તરે કેટલા",
+     "v_en": "3 officers",
+     "v_gu": "૩ અધિકારીઓ"
+    }
+   ],
+   "points_en": [],
+   "points_gu": [],
+   "context_en": "IAS stands for Indian Administrative Service, the premier civil service of India.",
+   "context_gu": "IAS એટલે ઈન્ડિયન એડમિનિસ્ટ્રેટિવ સર્વિસ, ભારતની મુખ્ય નાગરિક સેવા.",
+   "remember_en": "Five got ACS grade; three became Principal Secretaries on Jan 1.",
+   "remember_gu": "પાંચને ACS ગ્રેડ, ત્રણને પ્રિન્સિપલ સેક્રેટરી, ૧ જાન્યુઆરીએ.",
+   "why_en": "Shows Gujarat's administrative upgrades and seniority structure.",
+   "why_gu": "ગુજરાતની પ્રશાસનિક પ્રગતિ અને ઉચ્ચ સ્તરની રચના દર્શાવે છે.",
+   "details_en": "",
+   "details_gu": "",
+   "mcq": {
+    "q_en": "How many IAS officers were promoted to the Principal Secretary level in Gujarat on New Year's Day?",
+    "q_gu": "નવું વર્ષના દિવસે ગુજરાતમાં કેટલા IAS અધિકારીઓને પ્રિન્સિપલ સેક્રેટરી સ્તરે પ્રમોશન મળ્યું?",
+    "o_en": [
+     "2",
+     "3",
+     "5",
+     "7"
+    ],
+    "o_gu": [
+     "૨",
+     "૩",
+     "૫",
+     "૭"
+    ],
+    "a": 1,
+    "e_en": "Three officers were promoted to Principal Secretary level.",
+    "e_gu": "ત્રણ અધિકારીઓને પ્રિન્સિપલ સેક્રેટરી સ્તરે પ્રમોશન મળ્યું."
+   },
+   "id": "ca-gujarat-promotes-29-ias-officers-on-new-year-s-day",
+   "source": "https://www.bhaskarenglish.in/local/gujarat/news/gujarat-ias-officers-promotion-list-new-year-transfer-140162236.html",
+   "exam": {
+    "score": 6,
+    "why": "IAS promotions, useful for admin GK"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://www.bhaskarenglish.in/local/gujarat/news/gujarat-ias-officers-promotion-list-new-year-transfer-140162236.html"
+    }
+   ],
+   "by": "groq",
+   "date": "2027-01-01"
+  },
+  {
+   "category": "schemes",
+   "title_en": "Small savings scheme rates unchanged for 11th quarter",
+   "title_gu": "નાના બચત યોજનાઓનાં વ્યાજ દર ૧૧મા ત્રિમાસમાં અપરિવર્તિત",
+   "summary_en": "The Finance Ministry kept interest rates on all small savings schemes the same from Jan‑Mar 2027, marking the 11th straight quarter of no change.",
+   "summary_gu": "વિત્ત મંત્રાલયએ જાન્યુઆરી‑માર્ચ ૨૦૨૭ માટે તમામ નાના બચત યોજનાઓનાં વ્યાજ દરો અપરિવર્તિત રાખ્યા, જે ૧૧મા સતત ત્રિમાસ છે.",
+   "facts": [
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "Interest rates unchanged",
+     "v_gu": "વ્યાજ દરો અપરિવર્તિત"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "January‑March 2027",
+     "v_gu": "જાન્યુઆરી‑માર્ચ ૨૦૨૭"
+    },
+    {
+     "k_en": "How many quarters",
+     "k_gu": "કેટલા ત્રિમાસ",
+     "v_en": "11 consecutive quarters",
+     "v_gu": "૧૧ સતત ત્રિમાસ"
+    },
+    {
+     "k_en": "Which schemes",
+     "k_gu": "કઈ યોજનાઓ",
+     "v_en": "PPF, NSC, SCSS and others",
+     "v_gu": "પીપીએફ, એનએસસી, એસસીએસ અને અન્ય"
+    },
+    {
+     "k_en": "Who announced",
+     "k_gu": "કોણે જાહેરાત કરી",
+     "v_en": "Finance Ministry",
+     "v_gu": "વિત્ત મંત્રાલય"
+    }
+   ],
+   "points_en": [
+    "Rates stay same as those for Oct‑Dec 2026.",
+    "Last change was in Q4 FY 2023‑24.",
+    "Rates are linked to government securities yields."
+   ],
+   "points_gu": [
+    "દરો ઓક્ટોબર‑ડિસેમ્બર ૨૦૨૬ જેવા જ છે.",
+    "છેલ્લો ફેરફાર FY ૨૦૨૩‑૨૪ ના Q4 માં થયો.",
+    "દરો સરકારની સુરક્ષાઓની યિલ્ડ સાથે જોડાયેલા છે."
+   ],
+   "context_en": "Small savings schemes are government‑backed investment options managed by post offices and banks.",
+   "context_gu": "નાના બચત યોજનાઓ સરકાર દ્વારા સમર્થિત રોકાણ વિકલ્પો છે, જે પોસ્ટ ઓફિસો અને બેંકો દ્વારા ચલાવવામાં આવે છે.",
+   "remember_en": "11th straight quarter of unchanged small‑savings rates from Jan 2027.",
+   "remember_gu": "જાન્યુઆરી ૨૦૨૭ થી ૧૧મા સતત ત્રિમાસમાં નાના બચત દરો અપરિવર્તિત.",
+   "why_en": "Exam may ask about rate stability and its link to government securities.",
+   "why_gu": "પરીક્ષામાં દરની સ્થિરતા અને સરકારની સુરક્ષાઓ સાથેનું સંબંધ પૂછાઈ શકે.",
+   "details_en": "On December 31, the Finance Ministry issued a notification that interest rates for all small savings schemes, including Public Provident Fund (PPF), National Savings Certificate (NSC) and Senior Citizens Savings Scheme (SCSS), will remain the same for the fourth quarter of FY 2026‑27, i.e., January 1 to March 31, 2027. This is the 11th consecutive quarter with no change, the longest streak since the rates were last altered in the fourth quarter of FY 2023‑24. Rates are reviewed each quarter and are tied to government securities yields, but the government can decide the final rates, so changes in yields do not automatically alter the savings returns.",
+   "details_gu": "31 ડિસેમ્બરે, વિત્ત મંત્રાલયએ સૂચના આપી કે બધા નાના બચત યોજનાઓ, જેમ કે પબ્લિક પ્રોવિડન્ટ ફંડ (PPF), નેશનલ સેવિંગ્સ સર્ટિફિકેટ (NSC) અને સિનિયર સિટિઝન સેવિંગ્સ સ્કીમ (SCSS) માટે FY 2026‑27 ના ચોથી ત્રિમાસ, એટલે 1 જાન્યુઆરીથી 31 માર્ચ 2027 સુધી, વ્યાજ દરો અપરિવર્તિત રહેશે. આ 11મા સતત ત્રિમાસમાં કોઈ ફેરફાર ન થયો, જે FY 2023‑24 ના ચોથી ત્રિમાસમાં છેલ્લો બદલાવ થયો હતો. દરો દરેક ત્રિમાસમાં સમીક્ષા થાય છે અને સરકારની સુરક્ષાઓની યિલ્ડ સાથે જોડાયેલા હોય છે, પરંતુ અંતિમ દરો સરકાર નક્કી કરે છે, તેથી યિલ્ડમાં ફેરફાર આપમેળે બચત દરો બદલતા નથી.",
+   "mcq": {
+    "q_en": "For which quarter in 2027 did the Finance Ministry keep small savings rates unchanged?",
+    "q_gu": "2027 ના કયા ત્રિમાસ માટે વિત્ત મંત્રાલયએ નાના બચત દરો અપરિવર્તિત રાખ્યા?",
+    "o_en": [
+     "January‑March",
+     "April‑June",
+     "July‑September",
+     "October‑December"
+    ],
+    "o_gu": [
+     "જાન્યુઆરી‑માર્ચ",
+     "એપ્રિલ‑જૂન",
+     "જુલાઈ‑સપ્ટેમ્બર",
+     "ઓક્ટોબર‑ડિસેમ્બર"
+    ],
+    "a": 0,
+    "e_en": "The rates were unchanged for the January‑March 2027 quarter.",
+    "e_gu": "દરો જાન્યુઆરી‑માર્ચ 2027 ત્રિમાસ માટે અપરિવર્તિત રહ્યા."
+   },
+   "id": "ca-small-savings-scheme-rates-unchanged-for-11th-quarter",
+   "source": "https://upstox.com/news/personal-finance/investing/small-savings-scheme-interest-rates-for-january-march-2027-announcement-on-december-31/article-205785/",
+   "exam": {
+    "score": 6,
+    "why": "small‑savings rates, financial GK"
+   },
+   "sources": [
+    {
+     "name": "Google News: schemes, appointments, MoUs",
+     "url": "https://upstox.com/news/personal-finance/investing/small-savings-scheme-interest-rates-for-january-march-2027-announcement-on-december-31/article-205785/"
+    }
+   ],
+   "by": "groq",
+   "date": "2027-01-01"
   }
  ]
 }
