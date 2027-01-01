@@ -2,6 +2,95 @@
  "date": "2027-01-01",
  "items": [
   {
+   "category": "science",
+   "title_en": "ISRO invites proposals for XPoSat observations 2027",
+   "title_gu": "ઇસરોએ ૨૦૨૭ માટે XPoSat અવલોકન પ્રસ્તાવો આમંત્રિત કર્યા",
+   "summary_en": "ISRO opened its third Announcement of Opportunity for XPoSat data, with proposals due by 31 January 2027.",
+   "summary_gu": "ઇસરોએ XPoSat ડેટા માટે ત્રીજો અવસર જાહેર કર્યો, પ્રસ્તાવો ૩૧ જાન્યુઆરી ૨૦૨૭ સુધી આપવાના.",
+   "facts": [
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "XPoSat Observation AO",
+     "v_gu": "XPoSat અવલોકન AO"
+    },
+    {
+     "k_en": "When",
+     "k_gu": "ક્યારે",
+     "v_en": "Announcement on 1 Jan 2027",
+     "v_gu": "જાહેરાત ૧ જાન્યુઆરી ૨૦૨૭"
+    },
+    {
+     "k_en": "Deadline",
+     "k_gu": "મર્યાદા",
+     "v_en": "31 Jan 2027",
+     "v_gu": "૩૧ જાન્યુઆરી ૨૦૨૭"
+    },
+    {
+     "k_en": "Observation period",
+     "k_gu": "અવલોકન સમય",
+     "v_en": "Apr–Sep 2027",
+     "v_gu": "એપ્રિલ‑સપ્ટેમ્બર ૨૦૨૭"
+    },
+    {
+     "k_en": "Indian time share",
+     "k_gu": "ભારતીય સમય હિસ્સો",
+     "v_en": "60 %",
+     "v_gu": "૬૦ %"
+    }
+   ],
+   "points_en": [
+    "60 % of time for Indian scientists, 30 % for non‑Indian, 10 % for ToO/calibration.",
+    "XPoSat carries OLIX polarimeter and XSPECT spectrometer.",
+    "The satellite orbits at 650 km altitude with 6° inclination."
+   ],
+   "points_gu": [
+    "૬૦ % સમય ભારતીય વૈજ્ઞાનિકો માટે, ૩૦ % વિદેશી માટે, ૧૦ % ToO/કેલિબ્રેશન માટે.",
+    "XPoSatમાં OLIX પોલરિમિટર અને XSPECT સ્પેક્ટ્રોમીટર છે.",
+    "સેટેલાઇટ ૬૫૦ કિ.મી. ઊંચાઈ અને ૬° કક્ષામાં છે."
+   ],
+   "context_en": "Indian Space Research Organisation (ISRO) is India's national space agency, headquartered in Bengaluru.",
+   "context_gu": "ઇન્ડિયન સ્પેસ રિસર્ચ ઓર્ગેનાઇઝેશન (ઇસરો) ભારતની રાષ્ટ્રીય અવકાશ એજન્સી છે, મુખ્યાલય બેંગલોરમાં.",
+   "remember_en": "XPoSat AO deadline: 31 January 2027.",
+   "remember_gu": "XPoSat AOની મર્યાદા: ૩૧ જાન્યુઆરી ૨૦૨૭.",
+   "why_en": "Shows ISRO’s open data policy and international collaboration opportunities.",
+   "why_gu": "ઇસરોની ખુલ્લી ડેટા નીતિ અને આંતરરાષ્ટ્રીય સહકારની તક દર્શાવે છે.",
+   "details_en": "Three years after its launch on 1 January 2024, the X‑ray Polarimeter Satellite (XPoSat) entered its third observation cycle. ISRO released an Announcement of Opportunity on 1 January 2027, inviting Indian and international astronomers to propose observations. Proposals must be submitted by 31 January 2027, and the observing window runs from April to September 2027. Sixty percent of the time is reserved for Indian researchers, thirty percent for non‑Indian scientists, and ten percent for Target of Opportunity and calibration proposals. The satellite carries the OLIX polarimeter and XSPECT spectrometer and orbits at 650 km with a 6‑degree inclination.",
+   "details_gu": "લૉન્ચ પછી ત્રણ વર્ષ, ૧ જાન્યુઆરી ૨૦૨૪ને X‑રે પોલરિમિટર સેટેલાઇટ (XPoSat) ત્રીજા અવલોકન ચક્રમાં પ્રવેશી. ઇસરોએ ૧ જાન્યુઆરી ૨૦૨૭ને અવસરની જાહેરાત કરી, ભારતીય અને આંતરરાષ્ટ્રીય ખગોળવિજ્ઞાનોને પ્રસ્તાવો આપવા આમંત્રિત કર્યા. પ્રસ્તાવો ૩૧ જાન્યુઆરી ૨૦૨૭ સુધી આપવાના, અને અવલોકન સમય એપ્રિલ‑સપ્ટેમ્બર ૨૦૨૭ છે. ૬૦ % સમય ભારતીયો માટે, ૩૦ % વિદેશી માટે, ૧૦ % ToO અને કેલિબ્રેશન માટે છે. સેટેલાઇટમાં OLIX પોલરિમિટર અને XSPECT સ્પેક્ટ્રોમીટર છે, કક્ષા ૬૫૦ કિ.મી. ઊંચાઈ અને ૬° ઢોળાવ ધરાવે છે.",
+   "mcq": {
+    "q_en": "When is the deadline for XPoSat observation proposals in the 2027 AO?",
+    "q_gu": "XPoSat અવલોકન પ્રસ્તાવો માટે ૨૦૨૭ AOની મર્યાદા ક્યારે છે?",
+    "o_en": [
+     "15 January 2027",
+     "31 January 2027",
+     "15 February 2027",
+     "31 March 2027"
+    ],
+    "o_gu": [
+     "૧૫ જાન્યુઆરી ૨૦૨૭",
+     "૩૧ જાન્યુઆરી ૨૦૨૭",
+     "૧૫ ફેબ્રુઆરી ૨૦૨૭",
+     "૩૧ માર્ચ ૨૦૨૭"
+    ],
+    "a": 1,
+    "e_en": "The proposal deadline is 31 January 2027.",
+    "e_gu": "પ્રસ્તાવની મર્યાદા ૩૧ જાન્યુઆરી ૨૦૨૭ છે."
+   },
+   "id": "ca-isro-invites-proposals-for-xposat-observations-2027",
+   "source": "https://www.thehindu.com/sci-tech/science/isro-invites-proposals-to-study-data-from-xposat-mission/article71879459.ece",
+   "exam": {
+    "score": 8,
+    "why": "ISRO XPoSat data open to researchers"
+   },
+   "sources": [
+    {
+     "name": "The Hindu (Science)",
+     "url": "https://www.thehindu.com/sci-tech/science/isro-invites-proposals-to-study-data-from-xposat-mission/article71879459.ece"
+    }
+   ],
+   "by": "groq"
+  },
+  {
    "category": "economy",
    "title_en": "RBI new consumer protection rules start Jan 1 2027",
    "title_gu": "RBIનાં નવા ગ્રાહક સુરક્ષા નિયમો ૧ જાન્યુઆરી 2027થી લાગુ",
@@ -264,6 +353,75 @@
     {
      "name": "PIB, Government of India",
      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358063"
+    }
+   ],
+   "by": "groq"
+  },
+  {
+   "category": "gujarat",
+   "title_en": "Gujarat launches ten drone labs and trains 470 people",
+   "title_gu": "ગુજરાતે શરૂ કર્યા દસ ડ્રોન લેબ અને 470 લોકોને તાલીમ આપી",
+   "summary_en": "The Gujarat government set up ten drone laboratories and trained 470 individuals in modern technology.",
+   "summary_gu": "ગુજરાત સરકારે દસ ડ્રોન લેબ સ્થાપિત કર્યા અને 470 લોકોને નવું ટેકનોલોજી શીખવ્યું.",
+   "facts": [
+    {
+     "k_en": "What",
+     "k_gu": "શું",
+     "v_en": "10 drone labs",
+     "v_gu": "દસ ડ્રોન લેબ"
+    },
+    {
+     "k_en": "Who",
+     "k_gu": "કોણ",
+     "v_en": "Gujarat government",
+     "v_gu": "ગુજરાત સરકાર"
+    },
+    {
+     "k_en": "How many",
+     "k_gu": "કેટલા",
+     "v_en": "470 trainees",
+     "v_gu": "૪૭૦ તાલીમાર્થીઓ"
+    }
+   ],
+   "points_en": [],
+   "points_gu": [],
+   "context_en": "",
+   "context_gu": "",
+   "remember_en": "Gujarat set up ten drone labs, training 470 people.",
+   "remember_gu": "ગુજરાતે દસ ડ્રોન લેબ અને 470 લોકોને તાલીમ આપી.",
+   "why_en": "Shows Gujarat's push for modern technology skills.",
+   "why_gu": "ગુજરાતની આધુનિક ટેકનોલોજી કૌશલ્યોમાં વધારો દર્શાવે છે.",
+   "details_en": "",
+   "details_gu": "",
+   "mcq": {
+    "q_en": "How many drone labs did Gujarat set up?",
+    "q_gu": "ગુજરાતે કેટલા ડ્રોન લેબ સ્થાપિત કર્યા?",
+    "o_en": [
+     "5",
+     "8",
+     "10",
+     "12"
+    ],
+    "o_gu": [
+     "૫",
+     "૮",
+     "૧૦",
+     "૧૨"
+    ],
+    "a": 2,
+    "e_en": "The news states ten drone labs were set up.",
+    "e_gu": "સમાચાર મુજબ દસ ડ્રોન લેબ સ્થાપિત થયા."
+   },
+   "id": "ca-gujarat-launches-ten-drone-labs-and-trains-470-people",
+   "source": "https://theblunttimes.in/gujarat-sets-up-10-drone-labs-trains-470-in-new-age-technology/80571/",
+   "exam": {
+    "score": 6,
+    "why": "drone labs training, tech push"
+   },
+   "sources": [
+    {
+     "name": "Google News: Gujarat government",
+     "url": "https://theblunttimes.in/gujarat-sets-up-10-drone-labs-trains-470-in-new-age-technology/80571/"
     }
    ],
    "by": "groq"
